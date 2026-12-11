@@ -3,7 +3,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { dirname } from 'node:path'
 import ts from 'typescript'
-import { loadEnv } from 'vite'
+import { createServer, loadEnv } from 'vite'
 const site = JSON.parse(readFileSync('src/site.json', 'utf8'))
 const env = { ...loadEnv('production', process.cwd(), ''), ...process.env }
 const base = new URL(env.VITE_SITE_URL || site.origin)
@@ -35,6 +35,14 @@ const list=items=>`<ul class="mt-5 grid gap-3 sm:grid-cols-2">${items.map(x=>`<l
 const paragraphs=values=>values.map(p).join('')
 const safeJson=v=>JSON.stringify(v).replace(/</g,'\\u003c')
 const template=readFileSync('dist/client/index.html','utf8')
+const renderer = await createServer({ configFile: false, server: { middlewareMode: true, hmr: false, ws: false, watch: null }, optimizeDeps: { noDiscovery: true }, appType: 'custom', esbuild: { jsx: 'automatic' } })
+let homeMarkup
+try {
+ const { renderHome } = await renderer.ssrLoadModule('/scripts/render-home.tsx')
+ homeMarkup = renderHome()
+} finally {
+ await renderer.close()
+}
 const publisher={ '@type':'Organization','@id':origin+'/#publisher',name:'Prayers With Promises',url:origin+'/',sameAs:[content.brand.youtube] }
 const website={ '@type':'WebSite','@id':origin+'/#website',name:site.name,alternateName:'prayerswithpromises.com',url:origin+'/',publisher:{'@id':publisher['@id']},inLanguage:'en' }
 const routes=new Map()
@@ -54,12 +62,13 @@ function add(path,title,description,body,{type='website',noindex=false,canonical
  html=html.replaceAll(site.origin,origin)
  html=html.replace(/<script type="application\/ld\+json" id="publisher-schema">[\s\S]*?<\/script>/,`<script type="application/ld+json" id="publisher-schema">${safeJson({'@context':'https://schema.org','@graph':[publisher,website]})}</script><script type="application/ld+json" data-page="schema">${safeJson({'@context':'https://schema.org','@graph':graph.slice(2)})}</script>`)
  const markup=`<header class="border-b border-line bg-paper"><nav aria-label="Main" class="mx-auto flex max-w-[1140px] flex-wrap items-center gap-5 px-5 py-6"><a href="/" class="font-display text-[21px] font-medium text-ink">${e(site.name)}</a>${[['/prayers','Prayers'],['/songs','Songs'],['/bible','Bible'],['/quizzes','Quizzes'],['/kids','Kids'],['/about','About']].map(([href,label])=>link(href,label)).join(' ')}</nav></header><main id="main" class="mx-auto max-w-[1140px] px-5 py-14 sm:px-8"><p class="text-[12px] uppercase tracking-[0.14em] text-gold-ink">Prayers With Promises</p><h1 class="mt-3 font-display text-[44px] font-medium leading-[1.1] text-ink">${e(title)}</h1>${p(description)}${body}</main><footer class="border-t border-line px-5 py-10 text-center text-[14px] text-muted">${link(content.brand.youtube,'Prayers With Promises on YouTube')} · ${link('/read','Bible Reader')} · ${link('/about','Sources and privacy')}</footer>`
- html=html.replace('<div id="root"></div>',`<div id="root">${markup}</div>`)
+ html=html.replace('<div id="root"></div>',`<div id="root">${path==='/'?homeMarkup:markup}</div>`)
  const out=path==='/'?'dist/client/index.html':`dist/client${decodeURIComponent(path)}.html`
  mkdirSync(dirname(out),{recursive:true});writeFileSync(out,html)
  routes.set(path,{title,description,noindex,canonical})
 }
-add('/','Prayers With Promises — Prayers, Songs & Bible',content.brand.description,h('A prayer for your day')+paragraphs([prayers[0].prayer])+list(prayers.map(x=>({title:x.title,href:'/prayers/'+x.slug})))+h('Malayalam Christian songs')+list(channelSongs.map(x=>({title:x.title,href:'/songs/'+x.slug})))+h('Read, learn and share')+list([{title:'Complete KJV Bible',href:'/bible'},{title:'Bible quizzes with answers',href:'/quizzes'},{title:'Bible reading plans',href:'/plans'},{title:'Free family activities',href:'/activities'}]))
+add('/','Prayers With Promises — Prayers, Songs & Bible',content.brand.description,'')
+
 add('/prayers','Christian prayers for everyday life','Complete original prayers with Scripture, reflection and practical steps. No account or email required.',list(prayers.map(x=>({title:x.title,href:'/prayers/'+x.slug}))))
 for(const x of prayers)add('/prayers/'+x.slug,x.title,x.summary,h('Pray')+p(x.prayer)+h('Scripture to reflect on')+p(x.scripture.text)+link(`/bible/${x.scripture.book}/${x.scripture.chapter}#v${x.scripture.verse}`,x.scripture.ref+' · KJV')+p(x.reflection)+h('One small step')+p(x.practice)+h('More prayers')+list(prayers.filter(y=>y!==x).slice(0,4).map(y=>({title:y.title,href:'/prayers/'+y.slug}))),{type:'article'})
 add('/songs','Christian songs with lyrics and public-domain hymns','Malayalam lyric videos from Prayers With Promises, original Scripture reflections and complete public-domain hymn texts.',h('From our channel')+list(channelSongs.map(x=>({title:x.title,href:'/songs/'+x.slug})))+h('Public-domain hymns')+list(content.songs.map(x=>({title:x.title,href:'/songs/'+x.slug}))))

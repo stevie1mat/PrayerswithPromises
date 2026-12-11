@@ -8,11 +8,12 @@ import xml.etree.ElementTree as ET
 class Inspect(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.links=[]; self.canonical=[]; self.descriptions=[]; self.h1=0
+        self.links=[]; self.images=[]; self.canonical=[]; self.descriptions=[]; self.h1=0
         self.schema=False; self.buf=''; self.schemas=[]; self.robots=''
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag=='a': self.links.append(a.get('href',''))
+        if tag=='img': self.images.append(a)
         if tag=='link' and a.get('rel')=='canonical': self.canonical.append(a['href'])
         if tag=='meta' and a.get('name')=='description': self.descriptions.append(a.get('content',''))
         if tag=='meta' and a.get('name')=='robots': self.robots=a.get('content','')
@@ -43,6 +44,15 @@ for route,meta in manifest.items():
     assert 'href="/saved"' not in html,(route,'retired saved-page link')
     assert 'type="file"' not in html,(route,'file upload control')
     page=Inspect(); page.feed(html)
+    if route=='/':
+        for heading in ['Go deeper than a verse.', 'Begin where you are.', 'Read freely. Return when you need.']:
+            assert heading in html,('homepage section missing from initial HTML',heading)
+        assert len(page.images)==2,'Homepage photographs missing from initial HTML'
+        for image in page.images:
+            assert image.get('alt','').strip(),'Homepage image needs descriptive alt text'
+            assert image.get('width') and image.get('height'),'Homepage image dimensions missing'
+            assert (root/image['src'].lstrip('/')).is_file(),('Missing homepage image',image['src'])
+        assert 'opacity:0' not in html,'Initial homepage content must be visible without JavaScript'
     assert urlsplit(page.canonical[0]).netloc=='prayerswithpromises.com',(route,'incorrect canonical domain')
     publisher_graph=page.schemas[0]['@graph']
     assert next(x for x in publisher_graph if x['@type']=='WebSite')['name']==site['name'],(route,'incorrect site identity')

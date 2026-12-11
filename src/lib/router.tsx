@@ -19,6 +19,7 @@ function normalise(path: string) {
 }
 
 let cached: Location | null = null
+const serverLocation: Location = { path: '/', hash: '', search: '' }
 function snapshot(): Location {
   const next = { path: normalise(window.location.pathname), hash: window.location.hash, search: window.location.search }
   if (!cached || cached.path !== next.path || cached.hash !== next.hash || cached.search !== next.search) cached = next
@@ -35,7 +36,7 @@ function subscribe(cb: () => void) {
 }
 
 export function useLocation(): Location {
-  return useSyncExternalStore(subscribe, snapshot, snapshot)
+  return useSyncExternalStore(subscribe, snapshot, () => serverLocation)
 }
 
 export function navigate(to: string, { replace = false }: { replace?: boolean } = {}) {

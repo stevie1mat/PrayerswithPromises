@@ -24,6 +24,9 @@ app.use('*', async (c, next) => {
   c.header('X-Frame-Options', 'DENY')
   c.header('Permissions-Policy', 'camera=(), microphone=(), geolocation=()')
   if (c.req.path.startsWith('/api/')) noStore(c)
+  if (c.res.headers.get('content-type')?.includes('text/html')) {
+    c.header('Content-Type', 'text/html; charset=utf-8')
+  }
   if (import.meta.env.PROD && c.res.headers.get('content-type')?.includes('text/html')) {
     c.header('Content-Security-Policy', [
       "default-src 'self'",

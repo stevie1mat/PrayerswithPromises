@@ -18,7 +18,7 @@ export const brand = {
   readerName: site.readerName,
   blurb: 'A quiet place to read Scripture, learn the old songs, test what you know and share the stories with the children in your life.',
   description:
-    'Prayers With Promises brings complete Christian prayers, Malayalam devotional songs, the KJV Bible, reading plans, quizzes and family activities together. No login required.',
+    'Read Christian prayers, explore the KJV Bible, enjoy Malayalam devotional songs and play Bible quizzes. Free, with no login required.',
 }
 
 export const nav = [
@@ -87,8 +87,8 @@ export const footer = {
 }
 
 export const images = {
-  hero: '/images/hero.jpg',
-  kids: '/images/kids.jpg',
+  hero: '/images/hero.webp',
+  kids: '/images/kids.webp',
 }
 
 /* ------------------------------------------------------------------ */
