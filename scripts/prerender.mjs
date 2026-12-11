@@ -36,12 +36,14 @@ const paragraphs=values=>values.map(p).join('')
 const safeJson=v=>JSON.stringify(v).replace(/</g,'\\u003c')
 const template=readFileSync('dist/client/index.html','utf8')
 const renderer = await createServer({ configFile: false, server: { middlewareMode: true, hmr: false, ws: false, watch: null }, optimizeDeps: { noDiscovery: true }, appType: 'custom', esbuild: { jsx: 'automatic' } })
-let homeMarkup, renderSongLanguage, renderArchiveSong, renderChannelSongs, renderChannelCompanion
+let homeMarkup, renderSongLanguage, renderArchiveSong, renderChannelSongs, renderChannelCompanion, renderPolicy, renderAbout
 try {
  const rendered = await renderer.ssrLoadModule('/scripts/render-home.tsx')
  const { renderHome } = rendered
  renderSongLanguage = rendered.renderSongLanguage
  renderArchiveSong = rendered.renderArchiveSong
+ renderPolicy = rendered.renderPolicy
+ renderAbout = rendered.renderAbout
  renderChannelSongs = rendered.renderChannelSongs
  renderChannelCompanion = rendered.renderChannelCompanion
  homeMarkup = renderHome()
@@ -130,7 +132,9 @@ for(const [slug,letter] of Object.entries(index)){
  add('/dictionary/'+encodeURIComponent(slug),entry.term+' — Bible dictionary',entry.body.slice(0,155),p('From Easton’s historical Bible Dictionary. Interpretations and language reflect the period of the source.')+paragraphs(entry.body.split(/\n+/))+link('/dictionary','All dictionary entries'))
 }
 add('/map','Bible map — places in Scripture','Explore biblical places and their Scripture references. The interactive map loads in your browser.',link('/books','Explore places through the Bible book guides')+link('/read','Open the reader and its map panel'))
-add('/about','About Prayers With Promises','Our Christian songs, original prayers, free Bible tools and content sources.',p('Prayers With Promises shares Malayalam and Hindi Christian songs and short prayers on YouTube. This is the official Prayers With Promises website. Our Bible Reader is part of the same free library. The Bible, prayers, quizzes, song companions and family resources are open without login.')+h('Sources and privacy')+p('Bible quotations use the King James Version. Hymns identify their authors. Original prayers and companion reflections are published by Prayers With Promises. Historical commentary and dictionary resources reflect their period. Read full Scripture passages in context.')+p('Reading notes and progress stay in your browser. YouTube players load when you choose to load them. There is no account registration or public prayer-request form. Contact the channel through its published contact information for corrections.')+link(content.brand.youtube,'Visit our channel'))
+const { policies } = await importTs('src/policies.ts')
+for (const [kind, policy] of Object.entries(policies)) add('/'+kind,policy.title,policy.description,'',{fullMarkup:renderPolicy(kind)})
+add('/about','About Prayers With Promises','Meet Prayers With Promises and learn about our free Christian resources, optional Google accounts, content sources and privacy.','',{fullMarkup:renderAbout()})
 add('/activities','Free family Bible activities and printables','A gratitude activity, Bible story discussions, memory verse practice and family quizzes. No email or login needed.',h('A week of noticing good gifts')+p('Read Psalm 103:1–5 together. Each day, name one gift, thank one person, and choose one act of kindness. Print this page with your browser, or save it as a PDF.')+list(['Someone who helped me','Something in the world I noticed','A skill I am learning','A meal or place I am thankful for','A difficult moment someone helped me through','Something I can share','One kindness I want to keep practising'].map((title,i)=>({title:`Day ${i+1}: ${title}`,href:'/bible/psalms/103'})))+h('One story, three questions')+p('What happened? What surprised you? What is one kind or courageous thing we can do after reading?')+list(content.stories.map(x=>({title:x.title,href:'/kids/'+x.slug}))))
 const studyBlocks=blocks=>blocks.map(b=>{
  if(b.t==='ul'||b.t==='ol')return `<${b.t} class="mt-4 grid gap-2 pl-5 ${b.t==='ol'?'list-decimal':'list-disc'}">${b.items.map(i=>`<li>${e(i)}</li>`).join('')}</${b.t}>`

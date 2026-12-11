@@ -1,5 +1,39 @@
 # Project instructions
 
+## Google OAuth production — December 11, 2026
+
+The user explicitly requested Google Cloud Console production publishing.
+Project prayerswithpromises (229378871953), external OAuth app Prayers With
+Promises, is now **In production**. Confirmed on the Audience page after a
+fresh reload. The three configured scopes remain openid, userinfo.email and
+userinfo.profile; Google lists no sensitive/restricted scopes and says data
+access verification is not required. Do not interpret the generic user-cap
+panel as a new sensitive-scope request.
+
+Completed missing Branding links: homepage https://prayerswithpromises.com/,
+privacy https://prayerswithpromises.com/privacy, terms
+https://prayerswithpromises.com/terms. Published factual policy pages describing
+optional Google identity/account storage, cookies, Cloudflare, YouTube thumbnails
+and click-to-load players, retention and support requests. Added homepage footer
+links. The About initial HTML incorrectly claimed no accounts; it now renders
+from the actual About component. Theme/fonts remain. Supporting Worker version:
+0c16f045-feff-4a35-8609-3b01bb263b54. Build, typecheck, SEO/security checks passed;
+both public policy pages were confirmed available without signing in.
+
+Separate branding verification was attempted. Google rejected ownership proof:
+"The website of your home page URL ... is not registered to you." The Console
+instructs verifying homepage ownership and waiting 24 hours before retrying.
+Prior Search Console Domain verification remains recorded, but its relationship
+to the current Cloud/OAuth account was not confirmed. Do not claim the brand is
+verified, its name is shown to users, or that simply waiting will resolve this.
+The app remains In production; this branding issue does not reverse publishing.
+
+No Google OAuth credentials/callbacks/scopes changed, no real-account sign-in
+test occurred, no logo was uploaded, and no DNS records or Search Console
+ownership were changed. Evidence: channel-audit/google-oauth-production.json.
+Earlier notes saying OAuth is Testing are superseded. Future real-account
+sign-in tests still require explicit user approval.
+
 @/Users/stevenmathew/.codex/RTK.md
 
 Read `CHAT-HISTORY.md` before continuing work in this project. It records the conversation, final decisions, completed changes, verification evidence, domain ownership and unfinished work. Preserve the current theme/fonts/layout and keep core content accessible without login.

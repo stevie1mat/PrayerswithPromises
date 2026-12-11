@@ -1,0 +1,26 @@
+{
+  "project": "prayerswithpromises",
+  "projectNumber": "229378871953",
+  "appName": "Prayers With Promises",
+  "publishingStatus": "In production",
+  "audience": "External",
+  "verifiedAfterRefresh": true,
+  "scopes": [
+    "openid",
+    "https://www.googleapis.com/auth/userinfo.email",
+    "https://www.googleapis.com/auth/userinfo.profile"
+  ],
+  "sensitiveScopes": [],
+  "restrictedScopes": [],
+  "homepage": "https://prayerswithpromises.com/",
+  "privacy": "https://prayerswithpromises.com/privacy",
+  "terms": "https://prayerswithpromises.com/terms",
+  "authorizedDomains": [
+    "prayerswithpromises.com"
+  ],
+  "brandingVerification": "Failed domain-ownership check; production publishing remains enabled",
+  "supportingSiteWorkerVersion": "0c16f045-feff-4a35-8609-3b01bb263b54",
+  "realAccountSignInTest": false,
+  "credentialsChanged": false,
+  "brandingIssue": "Google reports homepage domain is not registered to this account. Verify ownership and wait 24 hours before retrying, per the Console. Prior Search Console verification is recorded, but current account ownership could not be confirmed."
+}

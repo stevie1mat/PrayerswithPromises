@@ -18,6 +18,7 @@ export function Footer() {
               Prayers With Promises on YouTube
             </a>
           </p>
+          <nav aria-label="Legal" className="flex flex-wrap gap-4 text-[14px] text-muted"><Link href="/privacy" className="hover:text-flame-ink">Privacy policy</Link><Link href="/terms" className="hover:text-flame-ink">Terms of use</Link></nav>
           <p className="max-w-[280px] text-[14.5px] leading-relaxed text-muted">{footer.blurb}</p>
           <p className="reading-sm mt-1 max-w-[280px] text-[15px] italic text-flame-ink">“Thy word is a lamp unto my feet.”</p>
         </div>

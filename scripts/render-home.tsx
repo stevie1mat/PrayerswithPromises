@@ -23,3 +23,9 @@ import { ChannelSongsView } from '../src/pages/ChannelSongsPage'
 import { ChannelSongPage } from '../src/pages/ChannelSongPage'
 export const renderChannelSongs = () => shell(<ChannelSongsView />)
 export const renderChannelCompanion = (slug: string) => shell(<ChannelSongPage slug={slug} />)
+
+import { PolicyView } from '../src/pages/PolicyPage'
+import { AboutPage } from '../src/pages/AboutPage'
+import type { PolicyKind } from '../src/policies'
+export const renderPolicy = (kind: PolicyKind) => shell(<PolicyView kind={kind} />)
+export const renderAbout = () => shell(<AboutPage />)
