@@ -1,9 +1,8 @@
 // Read-only public audit of the Prayers With Promises channel.
-// Uses YouTube's public web data only. No cookies, no account access.
+// Uses YouTube's public web data only. No API key, cookies or account access.
 // Writes channel-audit/website-audit/public-backup.json
 import { writeFile, mkdir } from "node:fs/promises";
 
-const KEY = "AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8";
 const CHANNEL = "UCLYAvOLIC0vYV9mnIaqXLXQ";
 const CTX = {
   client: {
@@ -19,7 +18,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function browse(body, tries = 4) {
   for (let a = 1; a <= tries; a++) {
     try {
-      const r = await fetch(`https://www.youtube.com/youtubei/v1/browse?key=${KEY}`, {
+      const r = await fetch(`https://www.youtube.com/youtubei/v1/browse`, {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ context: CTX, ...body }),
@@ -114,7 +113,7 @@ async function collectTab(params, browseId = CHANNEL) {
 async function details(id) {
   for (let a = 1; a <= 4; a++) {
     try {
-      const r = await fetch(`https://www.youtube.com/youtubei/v1/player?key=${KEY}`, {
+      const r = await fetch(`https://www.youtube.com/youtubei/v1/player`, {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ context: CTX, videoId: id }),
