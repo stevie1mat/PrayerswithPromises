@@ -8,3 +8,18 @@ import { Footer } from '../src/sections/Footer'
 export function renderHome() {
   return renderToString(<AccountProvider><Nav /><main id="main"><Home /></main><Footer /></AccountProvider>)
 }
+
+import { SongLanguageView, ArchiveSongView } from '../src/pages/SongArchivePages'
+import type { SongLanguage, ArchiveSong, ArchiveSongMeta } from '../src/songCatalog'
+const shell = (children: React.ReactNode) => renderToString(<AccountProvider><Nav /><main id="main">{children}</main><Footer /></AccountProvider>)
+export function renderSongLanguage(language: SongLanguage, items: ArchiveSongMeta[], page: number) {
+ return shell(<SongLanguageView language={language} items={items} page={page} onQuery={() => {}} />)
+}
+export function renderArchiveSong(song: ArchiveSong, related: ArchiveSongMeta[]) {
+ return shell(<ArchiveSongView song={song} related={related} />)
+}
+
+import { ChannelSongsView } from '../src/pages/ChannelSongsPage'
+import { ChannelSongPage } from '../src/pages/ChannelSongPage'
+export const renderChannelSongs = () => shell(<ChannelSongsView />)
+export const renderChannelCompanion = (slug: string) => shell(<ChannelSongPage slug={slug} />)

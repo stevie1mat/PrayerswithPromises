@@ -2,6 +2,31 @@
 
 Saved December 10, 2026. Workspace: `/Users/stevenmathew/Downloads/Lampstand`.
 
+## Song language SEO pages — December 11, 2026 (local)
+
+Added `/songs/malayalam`, `/songs/english` and `/songs/hindi`, with searchable,
+paginated catalogs and 2,097 complete song pages (475 Malayalam, 481 English,
+1,141 Hindi). Imported committed text datasets from quiz-master-admin-boost;
+152 incomplete, mislabeled or unstructured records were excluded and 226
+repeated records merged. See SONG-IMPORT-AUDIT.md and the private per-record
+manifest `.import/song-import-manifest.json`. Existing hymn/channel URLs remain.
+
+Malayalam-script and same-record Manglish text are retained where supplied.
+Unrelated secondary cross-language translations are omitted. Do not claim all
+archive lyrics are public domain or that source recordings are from our channel.
+No author/date/translation is fabricated. Supplied recordings are ordinary
+YouTube links; no audio is downloaded or embedded automatically.
+
+Catalog and detail HTML is rendered from the same React components used in the
+browser. Added metadata, language labels, breadcrumb/CreativeWork structured
+data, related songs, sitemap entries and a full lyric-preservation check.
+Generated song JSON is committed under `public/song-library/`; normal builds
+read it and do not need the private source checkout. Re-import uses
+`npm run import:songs`. Theme, fonts and no-login access are retained.
+
+Implementation is local, not deployed. Final verification is recorded below
+when complete. No real sign-in test or external account change was performed.
+
 ## Content import from quiz-master-admin-boost — December 11, 2026
 
 User asked to import their original content from

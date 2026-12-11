@@ -6,6 +6,7 @@ import { Container } from '../components/Container'
 import { EmptyState } from '../components/EmptyState'
 import { brand, songThemes, songs } from '../content'
 import discover from '../discover.json'
+import { LanguageLinks } from './SongArchivePages'
 import { Link } from '../lib/router'
 
 export function SongsPage() {
@@ -36,13 +37,14 @@ export function SongsPage() {
               </h1>
             </div>
             <p className="max-w-[420px] text-[15.5px] leading-[1.7] text-muted">
-              Malayalam Christian lyric videos from our channel, with original Scripture reflections and related prayers. Explore Hindi songs on the channel, or read the complete public-domain hymn collection below. No login required.
+              Browse Malayalam, English and Hindi Christian song lyrics, explore our channel’s Scripture reflections, or read the public-domain hymn collection. No login required.
             </p>
           </div>
         </Container>
       </section>
 
       <Container className="pt-10">
+        <section aria-label="Browse songs by language" className="mb-10"><h2 className="mb-5 font-display text-[28px] text-ink">Christian songs by language</h2><LanguageLinks /></section>
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex flex-wrap gap-2">
             <Chip active={theme === 'All'} onClick={() => setTheme('All')} count={songs.length + discover.channelSongs.length}>
@@ -68,7 +70,7 @@ export function SongsPage() {
         </div>
 
         <section aria-labelledby="channel-songs-title" className="mt-10">
-          <h2 id="channel-songs-title" className="font-display text-[28px] font-medium text-ink">From the Prayers With Promises channel</h2>
+          <Link href="/songs/channel" className="mb-4 inline-block text-[14px] text-flame-ink">All songs from our YouTube channel →</Link><h2 id="channel-songs-title" className="font-display text-[28px] font-medium text-ink">From the Prayers With Promises channel</h2>
           <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{channelVisible.map(song => <Link key={song.slug} href={`/songs/${song.slug}`} className="rounded-[16px] border border-line bg-card p-6 shadow-card hover:border-line-strong"><p className="text-[11.5px] uppercase tracking-[0.12em] text-gold-ink">{song.language} · {song.theme}</p><h3 className="mt-4 font-display text-[23px] font-medium leading-[1.15] text-ink">{song.title}</h3><p lang="ml" className="mt-3 text-[16px] leading-relaxed text-body">{song.nativeTitle}</p><p className="mt-3 text-[14px] leading-relaxed text-muted">{song.summary}</p><p className="mt-4 text-[13px] text-flame-ink">Watch and reflect →</p></Link>)}</div>
           {!channelVisible.length && <p role="status" className="mt-4 text-muted">No channel songs match these filters.</p>}
           <a href={brand.youtube} className="mt-6 inline-block text-[14px] text-flame-ink hover:underline">Explore Malayalam and Hindi songs on YouTube →</a>
@@ -119,7 +121,7 @@ export function SongsPage() {
         )}
 
         <p className="mt-14 max-w-[720px] border-t border-line pt-6 text-[13px] leading-relaxed text-faint">
-          All of these texts are in the public domain. Where a hymn has a refrain, it is printed with each verse so the
+          The hymn texts in the collection above are in the public domain. Archive songs on the language pages may have separate rights. Where a hymn has a refrain, it is printed with each verse so the
           page can be read or sung straight through.
         </p>
       </Container>

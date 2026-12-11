@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "deploy": "npm run build && wrangler deploy --config dist/prayers_with_promises/wrangler.json",
     "typecheck": "tsc --noEmit",
-    "check:content": "node scripts/check-content.mjs && node scripts/check-topics.mjs && node scripts/check-import.mjs",
+    "check:content": "node scripts/check-content.mjs && node scripts/check-topics.mjs && node scripts/check-import.mjs && python3 scripts/check-songs.py",
     "check:import": "node scripts/check-import.mjs",
     "import:quiz-master": "node scripts/import-quizmaster.mjs",
     "check:seo": "python3 scripts/check-seo.py",
@@ -18,7 +18,10 @@
     "check:account": "node scripts/check-account.mjs",
     "check:storage": "node scripts/check-storage.mjs",
     "db:local": "wrangler d1 migrations apply DB --local",
-    "db:remote": "wrangler d1 migrations apply DB --remote"
+    "db:remote": "wrangler d1 migrations apply DB --remote",
+    "import:songs": "node scripts/import-songs.mjs && node scripts/link-channel-songs.mjs",
+    "check:songs": "python3 scripts/check-songs.py",
+    "link:channel-songs": "node scripts/link-channel-songs.mjs"
   },
   "dependencies": {
     "hono": "^4.13.0",

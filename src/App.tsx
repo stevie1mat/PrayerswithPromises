@@ -32,6 +32,9 @@ const BiblePage = page(() => import('./pages/BiblePage'), 'BiblePage')
 const ChapterPage = page(() => import('./pages/ChapterPage'), 'ChapterPage')
 const QuizzesPage = page(() => import('./pages/QuizzesPage'), 'QuizzesPage')
 const QuizPage = page(() => import('./pages/QuizPage'), 'QuizPage')
+const SongLanguagePage = page(() => import('./pages/SongArchivePages'), 'SongLanguagePage')
+const ArchiveSongPage = page(() => import('./pages/SongArchivePages'), 'ArchiveSongPage')
+const ChannelSongsPage = page(() => import('./pages/ChannelSongsPage'), 'ChannelSongsPage')
 const SongsPage = page(() => import('./pages/SongsPage'), 'SongsPage')
 const SongPage = page(() => import('./pages/SongPage'), 'SongPage')
 const KidsPage = page(() => import('./pages/KidsPage'), 'KidsPage')
@@ -85,6 +88,12 @@ const routes: Route[] = [
   { path: '/quizzes', title: 'Quizzes', render: () => <QuizzesPage /> },
   { path: '/quizzes/:slug', title: (p) => quizBySlug(p.slug)?.title ?? importedQuizTitle(p.slug), render: (p) => <QuizPage key={p.slug} slug={p.slug} /> },
   { path: '/songs', title: 'Hymns and songs', render: () => <SongsPage /> },
+  { path: '/songs/channel', title: 'Songs from our YouTube channel', render: () => <ChannelSongsPage /> },
+  ...['malayalam', 'english', 'hindi'].flatMap(language => [
+    { path: `/songs/${language}`, title: `${language} Christian songs`, render: () => <SongLanguagePage key={language} slug={language} /> },
+    { path: `/songs/${language}/page/:page`, title: `${language} Christian songs`, render: (p: Record<string,string>) => <SongLanguagePage key={`${language}-${p.page}`} slug={`${language}/${p.page}`} /> },
+    { path: `/songs/${language}/:slug`, title: 'Christian song lyrics', render: (p: Record<string,string>) => <ArchiveSongPage key={`${language}-${p.slug}`} slug={`${language}/${p.slug}`} /> },
+  ]),
   { path: '/songs/:slug', title: (p) => discover.channelSongs.find(s => s.slug === p.slug)?.title ?? songBySlug(p.slug)?.title ?? null, render: (p) => discover.channelSongs.some(s => s.slug === p.slug) ? <ChannelSongPage key={p.slug} slug={p.slug} /> : <SongPage key={p.slug} slug={p.slug} /> },
   { path: '/kids', title: 'Kids’ corner', render: () => <KidsPage /> },
   { path: '/kids/:slug', title: (p) => storyBySlug(p.slug)?.title ?? importedStoryTitle(p.slug), render: (p) => <StoryPage key={p.slug} slug={p.slug} /> },
