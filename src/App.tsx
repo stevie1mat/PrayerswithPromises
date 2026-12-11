@@ -2,8 +2,12 @@ import { lazy, Suspense, useEffect, useRef } from 'react'
 import type { ComponentType, ReactNode } from 'react'
 
 import { labelFromSlug } from './bible'
+import { AuthNotice, SaveNotifier } from './components/AccountFeedback'
 import { ToastProvider } from './components/Toast'
 import { brand, devotionBySlug, quizBySlug, songBySlug, storyBySlug } from './content'
+import { metaTitle, applyPageMeta, pageTitle } from './lib/meta'
+import { routeMetadata } from './lib/routeMetadata'
+import discover from './discover.json'
 import { match, scrollToHash, useLocation } from './lib/router'
 import { Home } from './pages/Home'
 import { NotFound } from './pages/NotFound'
@@ -13,6 +17,12 @@ import { Nav } from './sections/Nav'
 // Inner pages load on demand; the home page ships on its own.
 const page = <K extends string>(load: () => Promise<Record<K, ComponentType<{ slug?: string }>>>, name: K) =>
   lazy(() => load().then((m) => ({ default: m[name] })))
+
+const PrayersPage = page(() => import('./pages/PrayerPages'), 'PrayersPage')
+const PrayerPage = page(() => import('./pages/PrayerPages'), 'PrayerPage')
+const ChannelSongPage = page(() => import('./pages/ChannelSongPage'), 'ChannelSongPage')
+const AboutPage = page(() => import('./pages/AboutPage'), 'AboutPage')
+const ActivitiesPage = page(() => import('./pages/ActivitiesPage'), 'ActivitiesPage')
 
 const BiblePage = page(() => import('./pages/BiblePage'), 'BiblePage')
 const ChapterPage = page(() => import('./pages/ChapterPage'), 'ChapterPage')
@@ -25,6 +35,15 @@ const StoryPage = page(() => import('./pages/StoryPage'), 'StoryPage')
 const DevotionsPage = page(() => import('./pages/DevotionsPage'), 'DevotionsPage')
 const DevotionPage = page(() => import('./pages/DevotionPage'), 'DevotionPage')
 const ReadPage = page(() => import('./pages/ReadPage'), 'ReadPage')
+const TopicsPage = page(() => import('./pages/TopicsPage'), 'TopicsPage')
+const TopicPage = page(() => import('./pages/TopicPage'), 'TopicPage')
+const PlansPage = page(() => import('./pages/PlansPage'), 'PlansPage')
+const PlanPage = page(() => import('./pages/PlanPage'), 'PlanPage')
+const BooksPage = page(() => import('./pages/BooksPage'), 'BooksPage')
+const BookPage = page(() => import('./pages/BookPage'), 'BookPage')
+const MapPage = page(() => import('./pages/MapPage'), 'MapPage')
+const DictionaryPage = page(() => import('./pages/DictionaryPage'), 'DictionaryPage')
+const DictionaryTermPage = page(() => import('./pages/DictionaryTermPage'), 'DictionaryTermPage')
 
 /*
   The route table. Add a page with a line here and a link in `nav` or
@@ -38,14 +57,27 @@ type Route = {
 
 const routes: Route[] = [
   { path: '/', title: brand.name, render: () => <Home /> },
+  { path: '/prayers', title: 'Christian prayers', render: () => <PrayersPage /> },
+  { path: '/prayers/:slug', title: p => discover.prayers.find(x => x.slug === p.slug)?.title ?? null, render: p => <PrayerPage key={p.slug} slug={p.slug} /> },
+  { path: '/about', title: 'About Prayers With Promises', render: () => <AboutPage /> },
+  { path: '/activities', title: 'Family Bible activities', render: () => <ActivitiesPage /> },
   { path: '/bible', title: 'Read the Bible', render: () => <BiblePage /> },
   { path: '/read', title: 'Reader', render: () => <ReadPage /> },
   { path: '/read/:book/:chapter', title: (p) => labelFromSlug(p.book, p.chapter), render: (p) => <ReadPage key={`read-${p.book}${p.chapter}`} slug={`${p.book}/${p.chapter}`} /> },
   { path: '/bible/:book/:chapter', title: (p) => labelFromSlug(p.book, p.chapter), render: (p) => <ChapterPage key={p.book + p.chapter} slug={`${p.book}/${p.chapter}`} /> },
+  { path: '/topics', title: 'Bible verses by topic', render: () => <TopicsPage /> },
+  { path: '/topics/:slug', title: 'Bible verses by topic', render: (p) => <TopicPage key={p.slug} slug={p.slug} /> },
+  { path: '/plans', title: 'Bible reading plans', render: () => <PlansPage /> },
+  { path: '/plans/:slug', title: 'Bible reading plan', render: (p) => <PlanPage key={p.slug} slug={p.slug} /> },
+  { path: '/books', title: 'Books of the Bible', render: () => <BooksPage /> },
+  { path: '/books/:book', title: 'Book guide', render: (p) => <BookPage key={p.book} slug={p.book} /> },
+  { path: '/map', title: 'Bible map', render: () => <MapPage /> },
+  { path: '/dictionary', title: "Easton's Bible Dictionary", render: () => <DictionaryPage /> },
+  { path: '/dictionary/:term', title: 'Bible dictionary', render: (p) => <DictionaryTermPage key={p.term} slug={p.term} /> },
   { path: '/quizzes', title: 'Quizzes', render: () => <QuizzesPage /> },
   { path: '/quizzes/:slug', title: (p) => quizBySlug(p.slug)?.title ?? null, render: (p) => <QuizPage key={p.slug} slug={p.slug} /> },
   { path: '/songs', title: 'Hymns and songs', render: () => <SongsPage /> },
-  { path: '/songs/:slug', title: (p) => songBySlug(p.slug)?.title ?? null, render: (p) => <SongPage key={p.slug} slug={p.slug} /> },
+  { path: '/songs/:slug', title: (p) => discover.channelSongs.find(s => s.slug === p.slug)?.title ?? songBySlug(p.slug)?.title ?? null, render: (p) => discover.channelSongs.some(s => s.slug === p.slug) ? <ChannelSongPage key={p.slug} slug={p.slug} /> : <SongPage key={p.slug} slug={p.slug} /> },
   { path: '/kids', title: 'Kids’ corner', render: () => <KidsPage /> },
   { path: '/kids/:slug', title: (p) => storyBySlug(p.slug)?.title ?? null, render: (p) => <StoryPage key={p.slug} slug={p.slug} /> },
   { path: '/devotions', title: 'Devotions', render: () => <DevotionsPage /> },
@@ -70,9 +102,23 @@ export function App() {
   const lastPath = useRef<string | null>(null)
   const title = hit ? hit.title : 'Page not found'
 
+  // The page's own title (set after its data loads) wins over the route's.
   useEffect(() => {
-    document.title = title === brand.name ? `${brand.name} — ${brand.tagline}` : `${title} | ${brand.name}`
-  }, [title])
+    const custom = metaTitle(path)
+    const fallback = routeMetadata(path, String(title))
+    if (!custom) applyPageMeta(fallback, false)
+    document.title = custom ?? pageTitle(fallback.title)
+    let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]')
+    if (!canonical) {
+      canonical = document.createElement('link')
+      canonical.rel = 'canonical'
+      document.head.appendChild(canonical)
+    }
+    canonical.href = `https://${brand.domain}${path.startsWith('/read/') ? path.replace('/read/', '/bible/') : path}`
+    let robots = document.head.querySelector<HTMLMetaElement>('meta[name=robots]')
+    if (!robots) { robots = document.createElement('meta'); robots.name = 'robots'; document.head.appendChild(robots) }
+    robots.content = !hit ? 'noindex,follow' : 'index,follow'
+  }, [title, path])
 
   // On navigation: jump to the hash target (after the page renders) or the
   // top, and move focus to <main> so screen readers announce the new page.
@@ -104,6 +150,8 @@ export function App() {
         Skip to content
       </a>
       <Nav />
+      <AuthNotice />
+      <SaveNotifier />
       <main id="main" ref={main} tabIndex={-1} className="outline-none">
         <Suspense fallback={<div className="min-h-screen" />}>{hit ? hit.route.render(hit.params) : <NotFound />}</Suspense>
       </main>

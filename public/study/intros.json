@@ -1,0 +1,860 @@
+{
+  "genesis": {
+    "title": "Genesis",
+    "genre": "Narrative (Torah)",
+    "author": "Traditionally Moses; the text does not name its author",
+    "date": "Events from the beginning; written form dated c. 1445–1405 BC, with later editing",
+    "setting": "Starts before any nation exists and ends with Jacob's family settled in Egypt, tracing the ancient Near Eastern world from creation to the patriarchs.",
+    "overview": "Genesis sets the stage for everything after it: God makes a good world, humanity fractures it, and God answers by calling Abraham and binding himself to one family. Through Abraham, Isaac, Jacob and Joseph the promises of land, descendants and blessing are tested by famine, rivalry and exile, and the book closes with the family preserved in Egypt.",
+    "themes": [
+      "Creation and order",
+      "Promise and covenant",
+      "Blessing for the nations"
+    ]
+  },
+  "exodus": {
+    "title": "Exodus",
+    "genre": "Narrative and law",
+    "author": "Traditionally Moses",
+    "date": "Exodus dated c. 1446 BC (or the 13th century BC on the alternative chronology)",
+    "setting": "Egypt under a Pharaoh who does not know Joseph, then the wilderness of Sinai where a freed people learn to live under covenant.",
+    "overview": "Exodus tells how the family of Jacob became a nation: enslaved in Egypt, delivered through Moses, and bound to God at Sinai. The plagues, the Passover and the crossing of the sea show God acting for a helpless people; the law, the tabernacle and the golden calf show what it costs to live as his people.",
+    "themes": [
+      "Redemption from slavery",
+      "Covenant and law",
+      "God's presence with his people"
+    ]
+  },
+  "leviticus": {
+    "title": "Leviticus",
+    "genre": "Law and ritual",
+    "author": "Traditionally Moses",
+    "date": "c. 1445 BC, at Sinai",
+    "setting": "Instructions given at the tabernacle, where a holy God has chosen to live among an unholy people.",
+    "overview": "Leviticus is the manual for worship at the tabernacle: offerings, priesthood, purity, feasts and the Day of Atonement. Its laws assume a holy God living among an unholy people, and its central command — be holy, for I am holy — shapes Israel's whole life. Chapter 16 and the holiness code of chapters 17–26 carry the book's heart.",
+    "themes": [
+      "Holiness",
+      "Atonement",
+      "Worship and purity"
+    ]
+  },
+  "numbers": {
+    "title": "Numbers",
+    "genre": "Narrative and law",
+    "author": "Traditionally Moses",
+    "date": "c. 1445–1405 BC, in the wilderness",
+    "setting": "From Mount Sinai to the plains of Moab, across forty years of wandering in the desert.",
+    "overview": "Numbers follows Israel from Sinai to Moab, and the journey is mostly failure: the people grumble, the spies lose their nerve, the nation refuses to enter the land, and a generation dies in the desert. Two censuses frame the story, marking those who fell and those who will inherit. Balaam's oracles and the bronze serpent shine through the judgment.",
+    "themes": [
+      "Wilderness testing",
+      "Faithfulness and grumbling",
+      "God's patience"
+    ]
+  },
+  "deuteronomy": {
+    "title": "Deuteronomy",
+    "genre": "Law and covenant sermons",
+    "author": "Traditionally Moses, with a closing epilogue",
+    "date": "c. 1405 BC, on the plains of Moab",
+    "setting": "Israel camped east of the Jordan, about to enter Canaan, listening to their aged leader's last words.",
+    "overview": "Deuteronomy is Moses' farewell: three sermons that retell the law for a generation that did not stand at Sinai. It insists that love for God shows itself in obedience, justice and care for the poor, and it sets blessing and curse before the people. Its covenant patterns shape the rest of the Old Testament.",
+    "themes": [
+      "Love and obedience",
+      "Remembering",
+      "Justice for the vulnerable"
+    ]
+  },
+  "joshua": {
+    "title": "Joshua",
+    "genre": "Narrative",
+    "author": "Anonymous; tradition associates it with Joshua",
+    "date": "Events c. 1400–1370 BC",
+    "setting": "The crossing of the Jordan, the campaigns in Canaan and the allotment of land among the tribes.",
+    "overview": "Joshua narrates the entry into Canaan: the Jordan crossed, Jericho fallen, the south and north subdued, and the land divided. It is a book of fulfilment and unease, mixing decisive victories with unfinished conquest and uneasy alliances. It ends with a covenant renewal at Shechem and a plain choice: whom will you serve?",
+    "themes": [
+      "Promise fulfilled",
+      "Courage",
+      "Wholehearted allegiance"
+    ]
+  },
+  "judges": {
+    "title": "Judges",
+    "genre": "Narrative",
+    "author": "Anonymous",
+    "date": "Events c. 1375–1050 BC",
+    "setting": "The centuries between Joshua and the monarchy, when Israel had no king and the tribes were loosely joined.",
+    "overview": "Judges covers the years when everyone did what was right in their own eyes. A cycle repeats: sin, oppression, a cry for help, a deliverer, and relapse. Deborah, Gideon, Jephthah and Samson are vivid and deeply flawed, and the book's final chapters show how far a society can fall when no one is accountable.",
+    "themes": [
+      "Cycles of failure",
+      "Reluctant deliverers",
+      "Social collapse"
+    ]
+  },
+  "ruth": {
+    "title": "Ruth",
+    "genre": "Narrative",
+    "author": "Anonymous",
+    "date": "Set during the period of the judges",
+    "setting": "Bethlehem during a famine, seen from the perspective of two widows and a farmer with land to spare.",
+    "overview": "Ruth is a quiet story of loyalty: a Moabite widow binds herself to her Israelite mother-in-law and to Israel's God, gleans in a field, and is redeemed by Boaz. Kindness and providence carry the plot rather than miracles, and the closing genealogy places the foreign widow in the line of David, and of Jesus.",
+    "themes": [
+      "Loyal love",
+      "Providence",
+      "The outsider welcomed"
+    ]
+  },
+  "1-samuel": {
+    "title": "1 Samuel",
+    "genre": "Narrative",
+    "author": "Anonymous",
+    "date": "Events c. 1100–1010 BC",
+    "setting": "Israel's transition from tribal judges to a monarchy, under pressure from the Philistines.",
+    "overview": "First Samuel traces the move from judges to kings through three lives: Samuel the prophet, Saul the king who loses his nerve, and David the shepherd anointed but not yet enthroned. It is a study in how God chooses, how power corrodes, and how friendship and jealousy can live in the same heart.",
+    "themes": [
+      "God's choice",
+      "Kingship",
+      "Jealousy and friendship"
+    ]
+  },
+  "2-samuel": {
+    "title": "2 Samuel",
+    "genre": "Narrative",
+    "author": "Anonymous",
+    "date": "Events c. 1010–970 BC",
+    "setting": "David's reign, from Hebron to Jerusalem and the wars that secured the kingdom.",
+    "overview": "Second Samuel follows David from his rise in Judah to his deathbed, and it refuses to flatter him. The ark comes to Jerusalem, an everlasting dynasty is promised, and then the story unravels into Bathsheba, Amnon, Absalom and civil war. Grace and consequence run together to the last verse.",
+    "themes": [
+      "Covenant dynasty",
+      "Sin and consequence",
+      "A divided house"
+    ]
+  },
+  "1-kings": {
+    "title": "1 Kings",
+    "genre": "Narrative",
+    "author": "Anonymous",
+    "date": "Events c. 970–853 BC",
+    "setting": "Solomon's empire, the split into two kingdoms, and the rise of the prophets in the north.",
+    "overview": "First Kings begins with Solomon's wisdom and the temple, and ends with Ahab and Jezebel on Israel's throne. The kingdom splits, prophecy becomes the conscience of the nation, and Elijah stands alone on Carmel. Every king is measured by one question: did he keep covenant with God?",
+    "themes": [
+      "Temple and worship",
+      "Divided loyalty",
+      "Prophetic courage"
+    ]
+  },
+  "2-kings": {
+    "title": "2 Kings",
+    "genre": "Narrative",
+    "author": "Anonymous",
+    "date": "Events c. 853–560 BC",
+    "setting": "The last two centuries of both kingdoms, under Assyrian and then Babylonian pressure.",
+    "overview": "Second Kings carries both kingdoms to their end: Samaria falls to Assyria in 722 BC, Jerusalem to Babylon in 586 BC. Elisha's miracles, Hezekiah's deliverance and Josiah's reform interrupt the decline, but the verdict is exile. The book explains the disaster as covenant unfaithfulness and closes with a flicker of hope for Jehoiachin.",
+    "themes": [
+      "Exile",
+      "Reform and relapse",
+      "The word of the prophet"
+    ]
+  },
+  "1-chronicles": {
+    "title": "1 Chronicles",
+    "genre": "Narrative and genealogy",
+    "author": "Anonymous, compiled for the returned exiles",
+    "date": "Compiled c. 400 BC, covering events from Adam to David",
+    "setting": "Written after the exile for a small community rebuilding around a ruined temple and a remembered king.",
+    "overview": "First Chronicles retells Israel's story for the exiles, opening with nine chapters of genealogy and then concentrating almost entirely on David. It passes over his worst failures and gives him the temple, the singers and the ordering of worship. Its message is reassurance: the line, the city and the promises still stand.",
+    "themes": [
+      "Continuity after exile",
+      "David and the temple",
+      "Worship"
+    ]
+  },
+  "2-chronicles": {
+    "title": "2 Chronicles",
+    "genre": "Narrative",
+    "author": "Anonymous, compiled for the returned exiles",
+    "date": "Covers Solomon to Cyrus, compiled c. 400 BC",
+    "setting": "The temple in Jerusalem as the measure of every reign, from its dedication to its destruction.",
+    "overview": "Second Chronicles runs from Solomon's temple to Cyrus' decree, judging each king by his attitude to the temple and to the prophets. Revivals under Asa, Jehoshaphat, Hezekiah and Josiah alternate with apostasy. It ends not with ruin but with a decree inviting the exiles home.",
+    "themes": [
+      "Temple-centred worship",
+      "Repentance and revival",
+      "Hope of return"
+    ]
+  },
+  "ezra": {
+    "title": "Ezra",
+    "genre": "Narrative",
+    "author": "Anonymous; tradition links it with Ezra the scribe",
+    "date": "Events c. 538–450 BC",
+    "setting": "Persian-ruled Judah, where returning exiles rebuild a temple and then a community.",
+    "overview": "Ezra tells of the return from Babylon, the rebuilding of the temple under Zerubbabel, and the later mission of Ezra to teach the law. Opposition, delay and compromise mark the work, and the book closes with a painful account of reform. It is a book about starting again with imperfect people.",
+    "themes": [
+      "Restoration",
+      "Scripture and obedience",
+      "Mixed motives"
+    ]
+  },
+  "nehemiah": {
+    "title": "Nehemiah",
+    "genre": "Memoir",
+    "author": "Nehemiah, cupbearer to the Persian king",
+    "date": "c. 445–430 BC",
+    "setting": "Jerusalem, still a broken provincial town inside the Persian empire.",
+    "overview": "Nehemiah is a first-person memoir of one man's determination to rebuild Jerusalem's walls in fifty-two days despite mockery and threats. Half narrative, half prayer and administration, it shows leadership as work, watchfulness and generosity, then shows how quickly a rebuilt city can drift into old habits.",
+    "themes": [
+      "Prayer and planning",
+      "Leadership under opposition",
+      "Covenant renewal"
+    ]
+  },
+  "esther": {
+    "title": "Esther",
+    "genre": "Narrative",
+    "author": "Anonymous",
+    "date": "Set c. 483–473 BC in Persia",
+    "setting": "The court of the Persian king, where a Jewish minority lives far from the land and its temple.",
+    "overview": "Esther is set in the Persian court, where a Jewish orphan becomes queen and a private grudge becomes a plot to destroy her people. God is never named, but providence is everywhere: a sleepless night, a well-timed banquet, a gallows turned on its builder. The book explains the feast of Purim.",
+    "themes": [
+      "Hidden providence",
+      "Courage",
+      "Deliverance"
+    ]
+  },
+  "job": {
+    "title": "Job",
+    "genre": "Wisdom poetry",
+    "author": "Anonymous",
+    "date": "Ancient setting; composition date uncertain",
+    "setting": "A distant, pastoral world of herdsmen and elders, framed by a heavenly conversation the characters cannot see.",
+    "overview": "Job is a poem that argues with the simple equation of suffering and sin. A righteous man loses everything, three friends explain it away, and he demands a hearing from God. What he receives is a whirlwind of questions about creation rather than an explanation, and that is enough for him.",
+    "themes": [
+      "Suffering",
+      "Honest lament",
+      "The limits of wisdom"
+    ]
+  },
+  "psalms": {
+    "title": "Psalms",
+    "genre": "Poetry and prayer",
+    "author": "Many, chiefly David",
+    "date": "c. 1000–400 BC",
+    "setting": "Israel's worship across centuries: temple, pilgrimage, exile and return.",
+    "overview": "The Psalms are Israel's prayer book: one hundred and fifty songs of praise, lament, complaint, thanksgiving and trust, gathered into five books. They give voice to fear, anger, guilt and delight, and keep pushing the reader toward the God who hears. The final psalms turn everything into praise.",
+    "themes": [
+      "Honest prayer",
+      "Praise and lament",
+      "God's steadfast love"
+    ]
+  },
+  "proverbs": {
+    "title": "Proverbs",
+    "genre": "Wisdom poetry",
+    "author": "Solomon and other named sages",
+    "date": "c. 950–400 BC",
+    "setting": "Household, court and street, wherever a young person learns how to live.",
+    "overview": "Proverbs is practical wisdom in short, memorable sayings about speech, work, money, friendship, desire and the fear of the LORD. It offers two paths rather than a system of guarantees, and its closing poem pictures wisdom as a woman building a house. It reads best slowly, a few verses at a time.",
+    "themes": [
+      "The fear of the LORD",
+      "Words and character",
+      "Two paths"
+    ]
+  },
+  "ecclesiastes": {
+    "title": "Ecclesiastes",
+    "genre": "Wisdom",
+    "author": "The Preacher, traditionally identified with Solomon",
+    "date": "c. 950 BC, with later reflection",
+    "setting": "A wealthy, observant mind testing everything under the sun and finding it out of reach.",
+    "overview": "Ecclesiastes is the most searching book in the wisdom literature: vapour, or breath, is its verdict on everything under the sun. Death comes to all, work is worn down by time, and yet the writer commands joy in food, drink and labour as gifts from God. It ends by calling the reader to remember the Creator.",
+    "themes": [
+      "Mortality",
+      "Vanity of striving",
+      "Joy as gift"
+    ]
+  },
+  "song-of-solomon": {
+    "title": "Song of Solomon",
+    "genre": "Poetry",
+    "author": "Traditionally Solomon",
+    "date": "c. 950 BC",
+    "setting": "Gardens, vineyards and city streets where two lovers meet, lose and find one another.",
+    "overview": "A collection of love poems in which two lovers praise one another, wait, search and delight in each other. God is not named, which is why the church has read the book both as romantic love in its own right and as a picture of God's delight in his people.",
+    "themes": [
+      "Desire",
+      "Faithfulness",
+      "Delight"
+    ]
+  },
+  "isaiah": {
+    "title": "Isaiah",
+    "genre": "Prophecy",
+    "author": "Isaiah of Jerusalem, with later material in the book",
+    "date": "8th century BC onward, edited over centuries",
+    "setting": "Jerusalem under the threat of Assyria, then the exile in Babylon, then the return.",
+    "overview": "Isaiah is the longest prophetic book and the most quoted in the New Testament. It moves from judgment on Judah and Assyria, through comfort for exiles, to the servant who suffers for others and a new heavens and earth. Its songs of the servant and its vision of God's holiness have shaped worship ever since.",
+    "themes": [
+      "Holiness",
+      "The servant",
+      "Comfort and restoration"
+    ]
+  },
+  "jeremiah": {
+    "title": "Jeremiah",
+    "genre": "Prophecy",
+    "author": "Jeremiah, written with his scribe Baruch",
+    "date": "c. 627–580 BC",
+    "setting": "Jerusalem's last four decades before Babylon destroys it, with the prophet under house arrest and in a cistern.",
+    "overview": "Jeremiah preaches through the collapse of his nation, and almost nobody listens. His confessions show what that costs him, while his temple sermon and the promise of a new covenant carry the book's hope. It is the most personal of the prophets, written while a country refused to face its end.",
+    "themes": [
+      "Judgment",
+      "A new covenant",
+      "The prophet's cost"
+    ]
+  },
+  "lamentations": {
+    "title": "Lamentations",
+    "genre": "Poetry and lament",
+    "author": "Traditionally Jeremiah",
+    "date": "Soon after 586 BC",
+    "setting": "The ruins of Jerusalem after the Babylonian siege, with survivors sorting through the wreckage.",
+    "overview": "Five poems of grief over a destroyed city. The acrostic form barely holds the chaos together, and the imagery of famine, siege and abandoned children is unsparing. In the middle a single confession interrupts the wreckage: his mercies are new every morning.",
+    "themes": [
+      "Grief",
+      "Judgment acknowledged",
+      "Mercy in ruins"
+    ]
+  },
+  "ezekiel": {
+    "title": "Ezekiel",
+    "genre": "Prophecy and visions",
+    "author": "Ezekiel, a priest carried into exile",
+    "date": "c. 593–571 BC",
+    "setting": "Babylonian exile, among the deportees by the river Chebar, while Jerusalem still stands and then falls.",
+    "overview": "Ezekiel is a priest taken to Babylon, and his visions are strange and physical: a chariot of wheels, bones in a valley, a temple measured with a rod. He explains why the glory left Jerusalem, promises a new heart and a new spirit, and ends with the city restored under the name the LORD is there.",
+    "themes": [
+      "God's glory",
+      "Exile and restoration",
+      "A new heart"
+    ]
+  },
+  "daniel": {
+    "title": "Daniel",
+    "genre": "Narrative and apocalyptic visions",
+    "author": "Traditions about Daniel, compiled and edited over time",
+    "date": "Set in the 6th century BC; the book reached its final form later",
+    "setting": "The courts of Babylon and Persia, where faithful exiles serve pagan kings and visions reach the end of empires.",
+    "overview": "Daniel alternates stories and visions. The stories put four young exiles in royal courts where faithfulness is tested by food, fire and a pit. The visions move through empires pictured as beasts and metals, and end with one like a son of man receiving a kingdom that does not end.",
+    "themes": [
+      "Faithfulness under pressure",
+      "Empires and the kingdom",
+      "Prayer"
+    ]
+  },
+  "hosea": {
+    "title": "Hosea",
+    "genre": "Prophecy",
+    "author": "Hosea, son of Beeri",
+    "date": "8th century BC",
+    "setting": "The northern kingdom of Israel before Assyria destroyed it, in an age of prosperity and religious confusion.",
+    "overview": "Hosea's marriage to Gomer becomes the book's message: God's people have been unfaithful, and the wound is personal rather than merely legal. Judgment on Israel is announced without softening, but chapters 11 and 14 show a father who cannot finally abandon his child.",
+    "themes": [
+      "Unfaithfulness",
+      "God's wounded love",
+      "Return"
+    ]
+  },
+  "joel": {
+    "title": "Joel",
+    "genre": "Prophecy",
+    "author": "Joel, son of Pethuel",
+    "date": "Disputed: anywhere from the 9th to the 5th century BC",
+    "setting": "Judah after a devastating locust plague, with the day of the LORD as the horizon.",
+    "overview": "Joel begins with a locust plague and a call to lament, then widens into a promise that God will restore what the swarm has eaten and pour out his Spirit on everyone. Peter quoted its central promise at Pentecost, and its closing chapters picture judgment in the valley of decision.",
+    "themes": [
+      "Day of the LORD",
+      "Repentance",
+      "The Spirit poured out"
+    ]
+  },
+  "amos": {
+    "title": "Amos",
+    "genre": "Prophecy",
+    "author": "Amos, a shepherd from Tekoa",
+    "date": "c. 760–750 BC",
+    "setting": "A prosperous northern kingdom that felt safe, addressed by a southerner with no prophetic credentials.",
+    "overview": "Amos arrives from Judah with a blunt message for wealthy Israel: their worship is noise because their courts are unjust. The book opens with judgments on the surrounding nations, then closes the trap on Israel itself. Its call to let justice roll down like waters is among the sharpest lines in Scripture.",
+    "themes": [
+      "Justice",
+      "Empty religion",
+      "Judgment"
+    ]
+  },
+  "obadiah": {
+    "title": "Obadiah",
+    "genre": "Prophecy",
+    "author": "Obadiah",
+    "date": "Uncertain; often placed after 586 BC",
+    "setting": "The mountain stronghold of Edom, gloating over the fall of Jerusalem.",
+    "overview": "The shortest book in the Old Testament is a single oracle against Edom for profiting from Jerusalem's disaster. It warns about the pride of a fortress city and the danger of watching a brother fall, and it ends with the LORD reigning on Mount Zion.",
+    "themes": [
+      "Pride",
+      "Judgment on violence",
+      "Zion's deliverance"
+    ]
+  },
+  "jonah": {
+    "title": "Jonah",
+    "genre": "Narrative",
+    "author": "Anonymous, about Jonah son of Amittai",
+    "date": "Set in the 8th century BC",
+    "setting": "A ship on the sea, the belly of a fish, and the vast Assyrian city of Nineveh.",
+    "overview": "Jonah is a comedy with a sting: a prophet runs from a mission, is swallowed and saved, preaches to Nineveh, and is furious that God forgives. The book leaves its reader with the question God puts to Jonah about mercy.",
+    "themes": [
+      "Reluctance",
+      "God's mercy",
+      "Second chances"
+    ]
+  },
+  "micah": {
+    "title": "Micah",
+    "genre": "Prophecy",
+    "author": "Micah of Moresheth",
+    "date": "c. 735–700 BC",
+    "setting": "A small town in the Judean foothills, watching Samaria and Jerusalem fall under Assyrian pressure.",
+    "overview": "Micah speaks for small towns and poor farmers against leaders who devour their people. Its three great texts — the mountain of the LORD, the ruler from Bethlehem, and the call to do justly, love mercy and walk humbly — have outgrown the book itself.",
+    "themes": [
+      "Justice",
+      "True worship",
+      "Hope beyond ruin"
+    ]
+  },
+  "nahum": {
+    "title": "Nahum",
+    "genre": "Prophecy",
+    "author": "Nahum of Elkosh",
+    "date": "7th century BC, after the fall of Thebes in 663 BC",
+    "setting": "Nineveh, the Assyrian capital that had crushed the northern kingdom, now under threat itself.",
+    "overview": "Nahum is a single poem about the fall of Nineveh. It announces justice to the nations Assyria had crushed, and it holds together the patience and the power of God: slow to anger, and great in power.",
+    "themes": [
+      "Divine justice",
+      "The fall of empire",
+      "Refuge in trouble"
+    ]
+  },
+  "habakkuk": {
+    "title": "Habakkuk",
+    "genre": "Prophecy",
+    "author": "Habakkuk",
+    "date": "Late 7th century BC",
+    "setting": "Judah watching Babylon rise, asking why God seems silent about violence.",
+    "overview": "Habakkuk argues with God: how long will violence go unpunished, and why use Babylon to punish Judah? The answer — the just shall live by his faith — became one of the most quoted lines in the New Testament, and the book ends with a psalm that counts its losses and still rejoices.",
+    "themes": [
+      "Faith under pressure",
+      "Waiting on God",
+      "Lament and trust"
+    ]
+  },
+  "zephaniah": {
+    "title": "Zephaniah",
+    "genre": "Prophecy",
+    "author": "Zephaniah, a descendant of Hezekiah",
+    "date": "c. 630 BC",
+    "setting": "Judah before Josiah's reform, with old idolatry still in the streets of Jerusalem.",
+    "overview": "Zephaniah announces the coming day of the LORD with unusual intensity, sweeping from the whole earth to Judah to the surrounding nations. Judgment is thorough, but the last verses are tender: God will quiet his people with his love and rejoice over them with singing.",
+    "themes": [
+      "Day of the LORD",
+      "Judgment and mercy",
+      "The humble remnant"
+    ]
+  },
+  "haggai": {
+    "title": "Haggai",
+    "genre": "Prophecy",
+    "author": "Haggai",
+    "date": "520 BC",
+    "setting": "Post-exilic Jerusalem, where a returned community has built houses for itself and left the temple in ruins.",
+    "overview": "Four short messages delivered over four months to a people who had stopped building. Haggai explains their disappointing harvests and challenges them to finish the house, promising a greater glory ahead. It is prophetic encouragement measured in months rather than centuries.",
+    "themes": [
+      "Priorities",
+      "Rebuilding",
+      "God's presence"
+    ]
+  },
+  "zechariah": {
+    "title": "Zechariah",
+    "genre": "Prophecy and visions",
+    "author": "Zechariah, son of Berechiah",
+    "date": "520–518 BC, with later chapters added",
+    "setting": "The rebuilding of the temple in Jerusalem under a Persian governor and a high priest.",
+    "overview": "Zechariah gives the returning exiles eight night visions of a restored temple and city, then oracles about a coming king, a rejected shepherd and one who is pierced. Its imagery is dense, its horizon reaches the whole earth, and the Gospel writers quote it freely.",
+    "themes": [
+      "Restoration",
+      "The coming king",
+      "Cleansing and renewal"
+    ]
+  },
+  "malachi": {
+    "title": "Malachi",
+    "genre": "Prophecy",
+    "author": "Anonymous; tradition gives the name Malachi",
+    "date": "c. 430 BC",
+    "setting": "A weary post-exilic community going through the motions of worship and doubting that it matters.",
+    "overview": "The last prophet of the Old Testament speaks to a people grown cynical: careless worship, broken marriages, withheld tithes, and the complaint that serving God is pointless. Its answer is a coming messenger, a refiner's fire, and the return of Elijah before the great day.",
+    "themes": [
+      "Covenant faithfulness",
+      "Sincere worship",
+      "The coming messenger"
+    ]
+  },
+  "matthew": {
+    "title": "Matthew",
+    "genre": "Gospel",
+    "author": "Traditionally Matthew the tax collector; the text does not name its author",
+    "date": "c. AD 60–70, possibly the 80s",
+    "setting": "Written for a mainly Jewish-Christian readership weighing the claims of Jesus against the law, the prophets and the temple.",
+    "overview": "Matthew traces Jesus as the fulfilment of Israel's hopes: son of David, new Moses, the one who fills the Law and the Prophets. Five great sermons are woven into the story, and the book ends on a mountain with a commission and a promise. Its concern for the kingdom of heaven runs from the first beatitude to the last parable.",
+    "themes": [
+      "Fulfilment of Scripture",
+      "The kingdom of heaven",
+      "Discipleship"
+    ]
+  },
+  "mark": {
+    "title": "Mark",
+    "genre": "Gospel",
+    "author": "Traditionally Mark, companion of Peter",
+    "date": "c. AD 55–65",
+    "setting": "Likely written in Rome for Gentile believers, during or just before a time of persecution.",
+    "overview": "Mark is fast and blunt, driving from scene to scene and turning on the question of who Jesus is. A full third of the book follows him to the cross, where a centurion finally names him. Disciples misunderstand, demons obey, and the abrupt ending sends the reader back to the beginning.",
+    "themes": [
+      "The suffering Messiah",
+      "Who is Jesus?",
+      "Costly discipleship"
+    ]
+  },
+  "luke": {
+    "title": "Luke",
+    "genre": "Gospel",
+    "author": "Luke, a physician and companion of Paul",
+    "date": "c. AD 60–80",
+    "setting": "A careful account written for a Gentile patron and readership, from a prologue of research to a risen walk to Emmaus.",
+    "overview": "Luke writes an ordered history of Jesus with an eye for the overlooked: women, outsiders, the poor and the sampler of prayers. Joy and prayer carry its tone, and its sequel continues the story in Acts. It is the longest book in the New Testament and the most attentive to song.",
+    "themes": [
+      "Salvation for all",
+      "Good news to the poor",
+      "Prayer and joy"
+    ]
+  },
+  "john": {
+    "title": "John",
+    "genre": "Gospel",
+    "author": "Traditionally John, the beloved disciple; the text itself is anonymous",
+    "date": "c. AD 85–95",
+    "setting": "Written late in the first century for believers and seekers alike, with long discourses set around Jerusalem's feasts.",
+    "overview": "Where the other Gospels move quickly, John slows and reflects. Seven signs, seven I am sayings and long conversations reveal Jesus as the Word made flesh, and the book turns on belief and unbelief. Its purpose is stated plainly: that readers may believe and have life in his name.",
+    "themes": [
+      "Belief and unbelief",
+      "Light and life",
+      "The Father revealed"
+    ]
+  },
+  "acts": {
+    "title": "Acts",
+    "genre": "Narrative history",
+    "author": "Luke",
+    "date": "Events c. AD 30–62; written c. AD 62–85",
+    "setting": "From a room in Jerusalem to the streets of Rome, across three decades of mission in the eastern empire.",
+    "overview": "Acts follows the risen Jesus at work by his Spirit, from Jerusalem to Rome. Pentecost, a growing church, persecution, the conversion of Saul and the missionary journeys fill its pages, and speeches carry much of its theology. It ends without a conclusion, leaving the mission open.",
+    "themes": [
+      "The Spirit at work",
+      "The gospel crossing boundaries",
+      "Church planted and tested"
+    ]
+  },
+  "romans": {
+    "title": "Romans",
+    "genre": "Letter",
+    "author": "Paul",
+    "date": "c. AD 57, written from Corinth",
+    "setting": "A letter sent ahead of a planned visit to a church Paul had not founded, in the capital of the empire.",
+    "overview": "Paul's fullest explanation of the gospel: all have sinned, justification is by faith, Abraham is the pattern, the Spirit gives life, Israel is not forgotten, and the argument ends in transformed living. Chapters 9–11 wrestle openly with God's faithfulness, and chapter 8 is one of Scripture's summits.",
+    "themes": [
+      "Justification by faith",
+      "Life in the Spirit",
+      "God's faithfulness to Israel"
+    ]
+  },
+  "1-corinthians": {
+    "title": "1 Corinthians",
+    "genre": "Letter",
+    "author": "Paul",
+    "date": "c. AD 53–55, from Ephesus",
+    "setting": "A wealthy port city with a young church split by factions and confused about how the gospel applies to ordinary life.",
+    "overview": "A church dividing over leaders, flaunting freedom, taking each other to court, misusing the Lord's supper and doubting the resurrection receives a letter that answers each problem by pointing to the cross. The hymn to love in chapter 13 sits inside an argument, not a wedding.",
+    "themes": [
+      "The cross applied",
+      "Order in worship",
+      "The body and resurrection"
+    ]
+  },
+  "2-corinthians": {
+    "title": "2 Corinthians",
+    "genre": "Letter",
+    "author": "Paul",
+    "date": "c. AD 55–56, from Macedonia",
+    "setting": "Written after a painful visit and a hard letter, to a church that had questioned Paul's authority and sincerity.",
+    "overview": "The most personal of Paul's letters. He defends his ministry, boasts in weakness rather than credentials, and explains that God's strength is shown in suffering. Its theology of the cross applied to an apostolic career is unlike anything else in the New Testament.",
+    "themes": [
+      "Strength in weakness",
+      "Reconciliation",
+      "Generous giving"
+    ]
+  },
+  "galatians": {
+    "title": "Galatians",
+    "genre": "Letter",
+    "author": "Paul",
+    "date": "c. AD 48–55",
+    "setting": "Churches in the province of Galatia unsettled by teachers insisting that Gentile believers keep the law.",
+    "overview": "Paul writes urgently against teachers who wanted Gentile believers to adopt circumcision and the calendar, and he refuses to give ground. His argument is personal and scriptural: justification is by faith in Christ, Abraham's blessing belongs to the nations, and freedom exists for service rather than licence.",
+    "themes": [
+      "Freedom in Christ",
+      "Justification by faith",
+      "Life in the Spirit"
+    ]
+  },
+  "ephesians": {
+    "title": "Ephesians",
+    "genre": "Letter",
+    "author": "Paul",
+    "date": "c. AD 60–62, from imprisonment",
+    "setting": "A circular letter for churches in Asia Minor, many of them Gentile believers learning to live alongside Jewish Christians.",
+    "overview": "Two halves joined by a hinge of prayer: first the work of God to create one new people, then how that people should walk, speak and stand. Its vision of a reconciled, Spirit-filled church is among the highest in the New Testament, and its armour passage is often read aloud.",
+    "themes": [
+      "One new humanity",
+      "Grace and calling",
+      "Standing firm"
+    ]
+  },
+  "philippians": {
+    "title": "Philippians",
+    "genre": "Letter",
+    "author": "Paul",
+    "date": "c. AD 60–62, from prison",
+    "setting": "A letter of thanks to a congregation that had supported Paul from the beginning, sent while he awaited trial.",
+    "overview": "A letter of joy written in chains to a church Paul loved. Its centre is a hymn about Christ emptying himself, and everything else — Paul's accounting of gain and loss, his appeal for unity, his thanks for their gift — is measured against that pattern.",
+    "themes": [
+      "Joy in hardship",
+      "The mind of Christ",
+      "Contentment"
+    ]
+  },
+  "colossians": {
+    "title": "Colossians",
+    "genre": "Letter",
+    "author": "Paul",
+    "date": "c. AD 60–62, from imprisonment",
+    "setting": "A church in the Lycus valley facing a teaching that mixed devotion, ascetic rules and speculation about spiritual powers.",
+    "overview": "Colossians answers a teaching that added rules and spiritual hierarchies to Christ, and its answer is the supremacy and sufficiency of Christ: he is the image of the invisible God, and all fullness dwells in him. The rest of the letter draws ordinary habits of church and home out of that declaration.",
+    "themes": [
+      "Supremacy of Christ",
+      "Fullness in him",
+      "New life in practice"
+    ]
+  },
+  "1-thessalonians": {
+    "title": "1 Thessalonians",
+    "genre": "Letter",
+    "author": "Paul",
+    "date": "c. AD 50–51, from Corinth",
+    "setting": "A young church left after only a few weeks of teaching, now grieving members who died before Christ returned.",
+    "overview": "Probably the earliest of Paul's letters. He thanks God for their growth, defends his own conduct, and answers worries about believers who have died. Its closing verses are a rapid series of short commands and a prayer for complete sanctification.",
+    "themes": [
+      "Hope at Christ's return",
+      "Thanksgiving",
+      "Holy living"
+    ]
+  },
+  "2-thessalonians": {
+    "title": "2 Thessalonians",
+    "genre": "Letter",
+    "author": "Paul",
+    "date": "c. AD 51–52, from Corinth",
+    "setting": "Written soon after the first letter, correcting a rumour that the day of the Lord had already arrived.",
+    "overview": "It corrects a misunderstanding: the day of the Lord has not come, and idleness in its name is not faithfulness. Paul points to a coming lawless figure, then calls the church to hold its ground and get on with honest work. Its tone is steadying rather than speculative.",
+    "themes": [
+      "Waiting well",
+      "Steadfastness",
+      "Work and witness"
+    ]
+  },
+  "1-timothy": {
+    "title": "1 Timothy",
+    "genre": "Letter (pastoral)",
+    "author": "Attributed to Paul",
+    "date": "c. AD 62–64",
+    "setting": "A young leader left in Ephesus to steady a church facing false teaching and internal disorder.",
+    "overview": "Instructions for a church still finding its feet: prayer, leadership, money, care for widows and the right use of the law. Its counsel is shaped by godliness with contentment and by a gospel worth guarding. It reads as a manual for ordinary faithfulness rather than a blueprint for hierarchy.",
+    "themes": [
+      "Sound teaching",
+      "Godly leadership",
+      "Contentment"
+    ]
+  },
+  "2-timothy": {
+    "title": "2 Timothy",
+    "genre": "Letter (pastoral)",
+    "author": "Attributed to Paul",
+    "date": "c. AD 66–67, from imprisonment",
+    "setting": "A last letter written near the end of Paul's life, handing the work on to a younger colleague.",
+    "overview": "Paul's farewell letter. He urges Timothy to guard the deposit of the faith, endure hardship and preach the word in season and out. Its description of Scripture as God-breathed and useful has shaped the church's doctrine of the Bible ever since.",
+    "themes": [
+      "Guarding the gospel",
+      "Endurance",
+      "Scripture"
+    ]
+  },
+  "titus": {
+    "title": "Titus",
+    "genre": "Letter (pastoral)",
+    "author": "Attributed to Paul",
+    "date": "c. AD 62–64",
+    "setting": "Churches on the island of Crete, newly planted among a culture the letter describes as unreliable and self-serving.",
+    "overview": "Titus is left on Crete to put young churches in order, and the letter ties sound teaching to good conduct in public life. Grace appears in every chapter as the reason for change, and the closing verses warn how quickly a good work can be spoiled by side issues.",
+    "themes": [
+      "Sound doctrine and good works",
+      "Grace that teaches",
+      "Order in the church"
+    ]
+  },
+  "philemon": {
+    "title": "Philemon",
+    "genre": "Letter",
+    "author": "Paul",
+    "date": "c. AD 60–62, from imprisonment",
+    "setting": "A short personal note carried by a runaway slave returning to his Christian master in Colossae.",
+    "overview": "A one-page letter about Onesimus. Paul asks Philemon to receive him as a brother, and the request is carefully and warmly argued: he wants a free decision, not an order. It is a small document that asks large questions about ownership, family and forgiveness.",
+    "themes": [
+      "Reconciliation",
+      "Brotherhood in Christ",
+      "Persuasion over power"
+    ]
+  },
+  "hebrews": {
+    "title": "Hebrews",
+    "genre": "Sermon or letter",
+    "author": "Anonymous",
+    "date": "Before AD 70, since the temple appears still to stand",
+    "setting": "A congregation of Jewish believers tempted to drift back to the familiar sacrifices and institutions of the old covenant.",
+    "overview": "Hebrews argues from the Old Testament that Jesus is better than angels, Moses, Aaron, the sacrifices and the whole temple order. Its warnings are serious and its encouragement is strong: hold fast, run the race, and fix your eyes on the author and finisher of faith.",
+    "themes": [
+      "Christ better than the old order",
+      "Perseverance",
+      "Faith"
+    ]
+  },
+  "james": {
+    "title": "James",
+    "genre": "Letter and wisdom",
+    "author": "James, brother of Jesus and leader in Jerusalem",
+    "date": "c. AD 45–55",
+    "setting": "Scattered Jewish-Christian congregations, some of them poor and under pressure from wealthy neighbours.",
+    "overview": "James is the practical edge of the New Testament: faith that does not act is no faith at all. Trials, favouritism, the tongue, quarrels, wealth and prayer are each addressed in short, vivid paragraphs, with constant echoes of the Sermon on the Mount.",
+    "themes": [
+      "Faith that works",
+      "Wisdom in speech",
+      "Care for the poor"
+    ]
+  },
+  "1-peter": {
+    "title": "1 Peter",
+    "genre": "Letter",
+    "author": "Peter",
+    "date": "c. AD 60–64",
+    "setting": "Believers scattered across Asia Minor, living as minorities in a society growing suspicious of them.",
+    "overview": "Written to believers facing hostility, this letter sets suffering inside the story of Christ: he suffered once for sins, and his people now live as resident aliens with hope. Its instructions to households and elders are gentle, and its promise of glory is certain.",
+    "themes": [
+      "Hope in suffering",
+      "Holy living",
+      "Grace under pressure"
+    ]
+  },
+  "2-peter": {
+    "title": "2 Peter",
+    "genre": "Letter",
+    "author": "Attributed to Peter",
+    "date": "c. AD 64–68",
+    "setting": "Churches unsettled by teachers who mocked the promise of Christ's return and lived accordingly.",
+    "overview": "A short, urgent letter against scoffers. It calls readers to add virtue to faith, recalls the transfiguration as eyewitness testimony, and insists that God's slowness to judge is patience rather than failure. Its closing warning against twisting Scripture is pointed.",
+    "themes": [
+      "Growth in godliness",
+      "Certainty of Christ's return",
+      "False teaching"
+    ]
+  },
+  "1-john": {
+    "title": "1 John",
+    "genre": "Letter",
+    "author": "Attributed to John",
+    "date": "c. AD 85–95",
+    "setting": "Churches troubled by teachers who denied that Christ had come in the flesh and separated love from belief.",
+    "overview": "A letter of tests and assurances: God is light, God is love, and whoever knows him walks in the light and loves his brother. It was written to steady believers who had watched members leave, and its confidence is pastoral rather than argumentative.",
+    "themes": [
+      "Assurance",
+      "Love and obedience",
+      "Truth about Christ"
+    ]
+  },
+  "2-john": {
+    "title": "2 John",
+    "genre": "Letter",
+    "author": "Attributed to John",
+    "date": "c. AD 85–95",
+    "setting": "A short note to a congregation and its members, dealing with travelling teachers who denied the incarnation.",
+    "overview": "A brief letter that combines love and truth in one command: do not welcome teachers who deny that Jesus Christ came in the flesh. It is affectionate in tone and firm at its single boundary, showing how a small church guarded its gospel.",
+    "themes": [
+      "Truth and love",
+      "Hospitality with boundaries",
+      "Walking in love"
+    ]
+  },
+  "3-john": {
+    "title": "3 John",
+    "genre": "Letter",
+    "author": "Attributed to John",
+    "date": "c. AD 85–95",
+    "setting": "A personal note to a church member about the practical politics of hosting missionaries.",
+    "overview": "A note about hospitality: Gaius is commended for supporting travelling missionaries, Diotrephes is criticised for refusing to, and Demetrius is held up as an example. It is a small window into how early churches managed guests, money and local authority.",
+    "themes": [
+      "Hospitality",
+      "Supporting mission",
+      "Humility and ambition"
+    ]
+  },
+  "jude": {
+    "title": "Jude",
+    "genre": "Letter",
+    "author": "Jude, brother of James",
+    "date": "c. AD 65–80",
+    "setting": "Congregations infiltrated by teachers who turned grace into licence and denied Christ's authority.",
+    "overview": "Jude writes urgently against corruption in the church, piling up Old Testament and Jewish examples of judgment before turning to some of the most beautiful doxology in the New Testament. Short, vivid and unsparing, it ends in praise.",
+    "themes": [
+      "Contending for the faith",
+      "Judgment on false teaching",
+      "Praise"
+    ]
+  },
+  "revelation": {
+    "title": "Revelation",
+    "genre": "Apocalyptic prophecy",
+    "author": "John, writing from Patmos",
+    "date": "c. AD 95",
+    "setting": "Seven real churches in Asia Minor under the shadow of Roman power, addressed by a visionary in exile.",
+    "overview": "Revelation is a letter to seven churches and a series of visions opening from a throne room: seals, trumpets, bowls, a dragon and a lamb who was slain. Its symbols judge empire and comfort the persecuted, and it ends with a new heaven, a new earth and a city where God lives with his people.",
+    "themes": [
+      "The lamb who reigns",
+      "Faithfulness under empire",
+      "New creation"
+    ]
+  }
+}

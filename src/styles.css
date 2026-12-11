@@ -1,7 +1,8 @@
 @import 'tailwindcss';
+@import './fonts.css';
 
 /*
-  YourBible design tokens, matched to the reference course-platform site:
+  Prayers With Promises design tokens, matched to the reference course-platform site:
   white paper, a cool grey canvas, near-black ink, a single warm orange for
   actions, Outfit for display type, Figtree for interface, JetBrains Mono for
   codes. Scripture still uses Newsreader (`.reading`) so long passages read
@@ -158,6 +159,117 @@
     font-family: var(--font-serif);
     line-height: 1.7;
   }
+  /* A verse linked from a topic, dictionary or cross reference. */
+  .reading p:target,
+  .reading p.verse-target {
+    background: var(--color-flame-soft);
+    box-shadow: 0 0 0 6px var(--color-flame-soft);
+    border-radius: 3px;
+  }
+  /* Bible map: Leaflet over a parchment-and-sea base */
+  .bible-map {
+    background: #dbe9f1;
+  }
+  .bible-map .leaflet-container {
+    background: #dbe9f1;
+    font-family: var(--font-sans);
+  }
+  .bible-map .bible-place-label {
+    background: rgb(255 253 248 / 0.9);
+    border: 0;
+    border-radius: 3px;
+    box-shadow: 0 0 0 1px rgb(18 18 20 / 0.05);
+    padding: 0 3px;
+    color: #3c382f;
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .bible-map .bible-region-label {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    color: #8a7a5c;
+    font-family: var(--font-serif);
+    font-size: 11px;
+    font-style: italic;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .bible-map .bible-water-label {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    color: #4b7f9f;
+    font-family: var(--font-serif);
+    font-size: 10.5px;
+    font-style: italic;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+  .bible-map .bible-hover-label {
+    background: var(--color-ink);
+    border: 0;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 10px;
+    padding: 1px 5px;
+  }
+  .bible-map .bible-place-label::before,
+  .bible-map .bible-region-label::before,
+  .bible-map .bible-water-label::before,
+  .bible-map .bible-hover-label::before {
+    display: none;
+  }
+  .bible-popup .leaflet-popup-content-wrapper {
+    border-radius: 12px;
+    box-shadow: var(--shadow-pop);
+  }
+  .bible-popup .leaflet-popup-content {
+    margin: 10px 12px;
+  }
+  .map-popup-title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+  .map-popup-meta {
+    margin: 1px 0 0;
+    font-size: 11px;
+    color: var(--color-faint);
+    text-transform: capitalize;
+  }
+  .map-popup-count {
+    margin: 6px 0 0;
+    font-size: 11px;
+    color: var(--color-muted);
+  }
+  .map-popup-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 6px;
+  }
+  .map-popup-link {
+    border: 1px solid var(--color-line);
+    border-radius: 999px;
+    padding: 1px 6px;
+    font-size: 11px;
+    color: var(--color-flame-ink);
+    text-decoration: none;
+  }
+  .map-popup-link:hover {
+    background: var(--color-flame-soft);
+  }
+  .map-popup-more {
+    align-self: center;
+    font-size: 10.5px;
+    color: var(--color-faint);
+  }
   .drop-first::first-letter {
     float: left;
     margin: 0.08em 0.1em 0 0;
@@ -175,11 +287,123 @@
     margin-top: 1.15em;
     line-height: 1.8;
   }
+  /* Commentary HTML from the public-domain corpora (p, b, i, em, strong, br, blockquote) */
+  .study-prose p {
+    margin-top: 0.4em;
+  }
+  .study-prose p:first-child {
+    margin-top: 0;
+  }
+  .study-prose blockquote {
+    margin: 0.5em 0;
+    padding-left: 0.6em;
+    border-left: 2px solid var(--color-flame-tint);
+    color: var(--color-muted);
+  }
+  .study-prose strong,
+  .study-prose b {
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+  .study-prose em,
+  .study-prose i {
+    font-style: italic;
+  }
   .grid-dots,
   .grid-paper {
     background-image: radial-gradient(rgb(18 18 20 / 0.08) 1px, transparent 1px);
     background-size: 18px 18px;
   }
+}
+
+/*
+  Leaflet ships unlayered CSS, and unlayered rules beat every @layer rule.
+  These map overrides therefore sit outside the components layer.
+*/
+.bible-map {
+  background: #cfe6f3;
+}
+.bible-map .leaflet-container {
+  background: #cfe6f3;
+  font-family: var(--font-sans);
+}
+.bible-map-compact .bible-place-label {
+  font-size: 9px;
+  padding: 0 2px;
+}
+.bible-map-compact .bible-region-label,
+.bible-map-compact .bible-water-label {
+  font-size: 9.5px;
+}
+.bible-map .bible-place-label {
+  background: rgb(255 253 248 / 0.88);
+  border: 0;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px rgb(18 18 20 / 0.05);
+  padding: 0 3px;
+  color: #3c382f;
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.bible-map .bible-region-label-detail {
+  display: none;
+}
+.bible-map .leaflet-container.bm-detail .bible-region-label-detail {
+  display: block;
+}
+.bible-map .bible-region-label {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: #8a7a5c;
+  font-family: var(--font-serif);
+  font-size: 11px;
+  font-style: italic;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.bible-map .bible-water-label {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: #4b7f9f;
+  font-family: var(--font-serif);
+  font-size: 10.5px;
+  font-style: italic;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+.bible-map .bible-hover-label {
+  background: var(--color-ink);
+  border: 0;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 10px;
+  padding: 1px 5px;
+}
+.bible-map .bible-place-label::before,
+.bible-map .bible-region-label::before,
+.bible-map .bible-water-label::before,
+.bible-map .bible-hover-label::before {
+  display: none;
+}
+.bible-popup .leaflet-popup-content-wrapper {
+  border-radius: 12px;
+  box-shadow: var(--shadow-pop);
+}
+.bible-popup .leaflet-popup-content {
+  margin: 10px 12px;
+}
+.bible-map-compact .bible-place-label {
+  font-size: 9px;
+  padding: 0 2px;
+}
+.bible-map-compact .bible-region-label,
+.bible-map-compact .bible-water-label {
+  font-size: 9.5px;
 }
 
 @media (prefers-reduced-motion: reduce) {

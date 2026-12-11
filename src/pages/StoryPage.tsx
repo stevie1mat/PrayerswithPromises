@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, Clock, Heart, Quote, Sparkles } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Clock, Heart, Lightbulb, Quote } from 'lucide-react'
 import { useEffect } from 'react'
 
 import { Button } from '../components/Button'
@@ -19,7 +19,7 @@ export function StoryPage({ slug }: { slug?: string }) {
     return (
       <Container className="py-24">
         <EmptyState
-          icon={<Sparkles aria-hidden />}
+          icon={<Heart aria-hidden />}
           title="That story is not here"
           body="It may have a different name. All eight are in the kids’ corner."
           action={<Button href="/kids">Kids’ corner</Button>}
@@ -80,7 +80,7 @@ export function StoryPage({ slug }: { slug?: string }) {
         <div className="mt-4 grid gap-4 sm:grid-cols-2">
           <section className="rounded-[16px] border border-line bg-card p-6 shadow-card">
             <p className="flex items-center gap-2 font-display text-[11.5px] font-medium uppercase tracking-[0.14em] text-faint">
-              <Sparkles className="size-3.5" aria-hidden /> Wonder together
+              <Lightbulb className="size-3.5" aria-hidden /> Wonder together
             </p>
             <p className="mt-2.5 text-[15px] leading-relaxed text-ink">{story.wonder}</p>
           </section>

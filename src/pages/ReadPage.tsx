@@ -24,9 +24,11 @@ import type { FormEvent } from 'react'
 import { type BibleBook, type BookMeta, loadBook, loadBooks, reference } from '../bible'
 import { Button, IconButton } from '../components/Button'
 import { EmptyState } from '../components/EmptyState'
+import { MapPanel } from '../components/MapPanel'
 import { Modal } from '../components/Modal'
 import { Segmented } from '../components/Segmented'
 import { Sheet } from '../components/Sheet'
+import { StudyPanel } from '../components/StudyPanel'
 import { useToast } from '../components/Toast'
 import { cx } from '../lib/cx'
 import {
@@ -123,7 +125,9 @@ export function ReadPage({ slug = '' }: { slug?: string }) {
   const [prefs, setPrefs] = useStored<ReaderPrefs>(MARK_KEYS.prefs, { size: 19, layout: 'lines' })
 
   const [selectedVerse, setSelectedVerse] = useState<number | null>(null)
-  const [railTab, setRailTab] = useState<RailTab>('highlights')
+  const [rail, setRail] = useState<'marks' | 'study' | 'map'>('marks')
+  const [marksTab, setMarksTab] = useState<RailTab>('highlights')
+  const [mapFocus, setMapFocus] = useState<string | null>(null)
   const [filter, setFilter] = useState('')
   const [expanded, setExpanded] = useState<string | null>(bookId ?? null)
   const [contentsOpen, setContentsOpen] = useState(false)
@@ -154,6 +158,7 @@ export function ReadPage({ slug = '' }: { slug?: string }) {
     setBook(null)
     setError('')
     setSelectedVerse(null)
+    setMapFocus(null)
     setExpanded(bookId!)
     Promise.all([loadBooks(), loadBook(bookId!)])
       .then(([meta, data]) => {
@@ -314,9 +319,9 @@ export function ReadPage({ slug = '' }: { slug?: string }) {
   }
 
   const removeMark = (id: string) => {
-    if (railTab === 'highlights') setHighlights((h) => Object.fromEntries(Object.entries(h).filter(([k]) => k !== id)))
-    if (railTab === 'notes') setNotes((n) => Object.fromEntries(Object.entries(n).filter(([k]) => k !== id)))
-    if (railTab === 'bookmarks') setBookmarks((b) => Object.fromEntries(Object.entries(b).filter(([k]) => k !== id)))
+    if (marksTab === 'highlights') setHighlights((h) => Object.fromEntries(Object.entries(h).filter(([k]) => k !== id)))
+    if (marksTab === 'notes') setNotes((n) => Object.fromEntries(Object.entries(n).filter(([k]) => k !== id)))
+    if (marksTab === 'bookmarks') setBookmarks((b) => Object.fromEntries(Object.entries(b).filter(([k]) => k !== id)))
   }
 
   const chapterId = valid ? chapterKey(bookId!, chapter) : ''
@@ -495,7 +500,7 @@ export function ReadPage({ slug = '' }: { slug?: string }) {
   )
 
   const markLists: Record<RailTab, MarkItem[]> = { highlights: highlightList, notes: noteList, bookmarks: bookmarkList }
-  const shown = markLists[railTab]
+  const shown = markLists[marksTab]
 
   const marksPanel = (
     <div className="flex h-full min-h-0 flex-col gap-3">
@@ -544,11 +549,11 @@ export function ReadPage({ slug = '' }: { slug?: string }) {
             key={tab}
             type="button"
             role="tab"
-            aria-selected={railTab === tab}
-            onClick={() => setRailTab(tab)}
+            aria-selected={marksTab === tab}
+            onClick={() => setMarksTab(tab)}
             className={cx(
               'h-8 flex-1 rounded-[7px] font-display text-[11.5px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-flame-strong',
-              railTab === tab ? 'bg-card text-ink shadow-card' : 'text-muted hover:text-ink',
+              marksTab === tab ? 'bg-card text-ink shadow-card' : 'text-muted hover:text-ink',
             )}
           >
             {tabLabels[tab]}
@@ -582,9 +587,9 @@ export function ReadPage({ slug = '' }: { slug?: string }) {
           </ul>
         ) : (
           <p className="rounded-[10px] border border-dashed border-line-strong px-3 py-6 text-center text-[12.5px] leading-relaxed text-muted">
-            {railTab === 'highlights'
+            {marksTab === 'highlights'
               ? 'Tap any verse and choose a colour to highlight it.'
-              : railTab === 'notes'
+              : marksTab === 'notes'
                 ? 'Tap a verse, then the note button, to write beside it.'
                 : 'Tap a verse and save it for later.'}
           </p>
@@ -593,8 +598,71 @@ export function ReadPage({ slug = '' }: { slug?: string }) {
 
       <p className="text-[11px] leading-relaxed text-faint">
         <kbd className="rounded-[4px] border border-line-strong px-1 py-0.5 font-sans text-[10px]">⌘K</kbd> search ·{' '}
-        <kbd className="rounded-[4px] border border-line-strong px-1 py-0.5 font-sans text-[10px]">Alt ←</kbd> chapter. Your marks stay in this browser.
+        <kbd className="rounded-[4px] border border-line-strong px-1 py-0.5 font-sans text-[10px]">Alt ←</kbd> chapter. Your marks stay in this browser, or in your account when you sign in.
       </p>
+    </div>
+  )
+
+  /* ------------------------------------------------------------------ */
+  /* Right panel: marks, study, map                                      */
+  /* ------------------------------------------------------------------ */
+
+  const panelTabs = [
+    { id: 'marks' as const, label: 'Marks' },
+    { id: 'study' as const, label: 'Study' },
+    { id: 'map' as const, label: 'Map' },
+  ]
+
+  const openPanel = (tab: 'marks' | 'study' | 'map') => {
+    setRail(tab)
+    if (!window.matchMedia('(min-width: 1024px)').matches) setMarksOpen(true)
+  }
+
+  const jumpRef = (href: string) => {
+    setContentsOpen(false)
+    setMarksOpen(false)
+    navigate(href)
+  }
+
+  const locate = (place: string) => {
+    setMapFocus(place || null)
+    openPanel('map')
+  }
+
+  const railPanel = (
+    <div className="flex h-full min-h-0 flex-col gap-2">
+      <div className="flex gap-1 rounded-[9px] bg-wash-2 p-[3px]" role="tablist" aria-label="Reader panel">
+        {panelTabs.map((tab) => (
+          <button
+            key={tab.id}
+            type="button"
+            role="tab"
+            aria-selected={rail === tab.id}
+            onClick={() => setRail(tab.id)}
+            className={cx(
+              'h-8 flex-1 rounded-[7px] font-display text-[11.5px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-flame-strong',
+              rail === tab.id ? 'bg-card text-ink shadow-card' : 'text-muted hover:text-ink',
+            )}
+          >
+            {tab.label}
+          </button>
+        ))}
+      </div>
+      <div className={cx('min-h-0 flex-1', rail !== 'marks' && 'overflow-y-auto pr-1')}>
+        {rail === 'marks' ? (
+          marksPanel
+        ) : rail === 'study' ? (
+          <StudyPanel
+            bookId={bookId!}
+            chapter={chapter}
+            selectedVerse={selectedVerse}
+            onJump={jumpRef}
+            onLocate={locate}
+          />
+        ) : (
+          <MapPanel bookId={bookId!} bookName={book?.name} chapter={chapter} focus={mapFocus} />
+        )}
+      </div>
     </div>
   )
 
@@ -777,7 +845,7 @@ export function ReadPage({ slug = '' }: { slug?: string }) {
             >
               {focus ? <Minimize2 aria-hidden /> : <Maximize2 aria-hidden />}
             </IconButton>
-            <IconButton label="Your marks" onClick={() => setMarksOpen(true)} className="lg:hidden">
+            <IconButton label="Study and marks" onClick={() => setMarksOpen(true)} className="lg:hidden">
               <Highlighter aria-hidden />
             </IconButton>
           </div>
@@ -889,7 +957,7 @@ export function ReadPage({ slug = '' }: { slug?: string }) {
 
         {!focus ? (
           <aside className="hidden border-l border-line lg:block">
-            <div className="sticky top-[176px] flex h-[calc(100vh-196px)] flex-col py-6 pl-4">{marksPanel}</div>
+            <div className="sticky top-[176px] flex h-[calc(100vh-196px)] flex-col py-6 pl-4">{railPanel}</div>
           </aside>
         ) : null}
       </div>
@@ -927,6 +995,9 @@ export function ReadPage({ slug = '' }: { slug?: string }) {
             <IconButton label="Write a note" active={Boolean(notes[selectedId!])} onClick={() => openNote(selectedId!)} size="sm">
               <NotebookPen aria-hidden />
             </IconButton>
+            <IconButton label="Study this verse" onClick={() => openPanel('study')} size="sm">
+              <BookOpen aria-hidden />
+            </IconButton>
             <IconButton label="Copy verse" onClick={copyVerse} size="sm">
               <Copy aria-hidden />
             </IconButton>
@@ -943,8 +1014,8 @@ export function ReadPage({ slug = '' }: { slug?: string }) {
       </Sheet>
 
       {/* Marks on small screens */}
-      <Sheet open={marksOpen} onClose={() => setMarksOpen(false)} title="Your marks">
-        <div className="flex min-h-0 flex-1 flex-col pt-1">{marksPanel}</div>
+      <Sheet open={marksOpen} onClose={() => setMarksOpen(false)} title="Study & marks">
+        <div className="flex min-h-0 flex-1 flex-col pt-1">{railPanel}</div>
       </Sheet>
 
       {/* Note editor */}

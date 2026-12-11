@@ -1,4 +1,4 @@
-import { ArrowLeft, BookOpen, Compass, Music, Sparkles } from 'lucide-react'
+import { ArrowLeft, BookOpen, Compass, Music, Trophy } from 'lucide-react'
 
 import { Button } from '../components/Button'
 import { Container } from '../components/Container'
@@ -20,7 +20,7 @@ export function NotFound() {
           <Button href="/bible" icon={<BookOpen className="size-4" aria-hidden />}>
             Read the Bible
           </Button>
-          <Button href="/quizzes" variant="outline" icon={<Sparkles className="size-4" aria-hidden />}>
+          <Button href="/quizzes" variant="outline" icon={<Trophy className="size-4" aria-hidden />}>
             Quizzes
           </Button>
           <Button href="/songs" variant="outline" icon={<Music className="size-4" aria-hidden />}>

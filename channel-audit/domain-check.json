@@ -1,0 +1,31 @@
+{
+  "checked": "2026-12-10",
+  "prayersandpromises.com": {
+    "rdapUrl": "https://rdap.verisign.com/com/v1/domain/prayersandpromises.com",
+    "httpStatus": 200,
+    "domain": "PRAYERSANDPROMISES.COM",
+    "events": [
+      {
+        "eventAction": "registration",
+        "eventDate": "2019-11-23T21:35:19Z"
+      },
+      {
+        "eventAction": "expiration",
+        "eventDate": "2027-11-23T21:35:19Z"
+      },
+      {
+        "eventAction": "last changed",
+        "eventDate": "2026-11-24T16:57:15Z"
+      },
+      {
+        "eventAction": "last update of RDAP database",
+        "eventDate": "2026-12-10T15:28:44Z"
+      }
+    ]
+  },
+  "prayerswithpromises.com": {
+    "rdapUrl": "https://rdap.verisign.com/com/v1/domain/prayerswithpromises.com",
+    "httpStatus": 404,
+    "note": "No registry record returned; confirm availability and price at registrar."
+  }
+}

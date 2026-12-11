@@ -1,0 +1,154 @@
+[
+  {
+    "title": {
+      "runs": [
+        {
+          "text": "Popular videos",
+          "navigationEndpoint": {
+            "clickTrackingParams": "CI4CEK3uExgAIhMInbKY9ZHJmAMVdab_BB0vZCqCygEECjTeXg==",
+            "commandMetadata": {
+              "webCommandMetadata": {
+                "url": "/@prayerswithpromises/videos?view=0&sort=p&shelf_id=2",
+                "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+                "rootVe": 3611,
+                "apiUrl": "/youtubei/v1/browse"
+              }
+            },
+            "browseEndpoint": {
+              "browseId": "UCLYAvOLIC0vYV9mnIaqXLXQ",
+              "params": "EgZ2aWRlb3MYASAAcALyBg0KCzoEIgIIAqIBAggB",
+              "canonicalBaseUrl": "/@prayerswithpromises"
+            }
+          }
+        }
+      ]
+    },
+    "endpoint": {
+      "clickTrackingParams": "CI4CEK3uExgAIhMInbKY9ZHJmAMVdab_BB0vZCqCygEECjTeXg==",
+      "commandMetadata": {
+        "webCommandMetadata": {
+          "url": "/@prayerswithpromises/videos?view=0&sort=p&shelf_id=2",
+          "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+          "rootVe": 3611,
+          "apiUrl": "/youtubei/v1/browse"
+        }
+      },
+      "browseEndpoint": {
+        "browseId": "UCLYAvOLIC0vYV9mnIaqXLXQ",
+        "params": "EgZ2aWRlb3MYASAAcALyBg0KCzoEIgIIAqIBAggB",
+        "canonicalBaseUrl": "/@prayerswithpromises"
+      }
+    }
+  },
+  {
+    "title": {
+      "runs": [
+        {
+          "text": "Christian Devotional Songs With Lyrics",
+          "navigationEndpoint": {
+            "clickTrackingParams": "CJwBELLuExgAIhMInbKY9ZHJmAMVdab_BB0vZCqCygEECjTeXg==",
+            "commandMetadata": {
+              "webCommandMetadata": {
+                "url": "/playlist?list=PLOvTZPcqyTbPFTpSTAyfpnO4J-mG4UHC9",
+                "webPageType": "WEB_PAGE_TYPE_PLAYLIST",
+                "rootVe": 5754,
+                "apiUrl": "/youtubei/v1/browse"
+              }
+            },
+            "browseEndpoint": {
+              "browseId": "VLPLOvTZPcqyTbPFTpSTAyfpnO4J-mG4UHC9"
+            }
+          }
+        }
+      ]
+    },
+    "endpoint": {
+      "clickTrackingParams": "CJwBELLuExgAIhMInbKY9ZHJmAMVdab_BB0vZCqCygEECjTeXg==",
+      "commandMetadata": {
+        "webCommandMetadata": {
+          "url": "/playlist?list=PLOvTZPcqyTbPFTpSTAyfpnO4J-mG4UHC9",
+          "webPageType": "WEB_PAGE_TYPE_PLAYLIST",
+          "rootVe": 5754,
+          "apiUrl": "/youtubei/v1/browse"
+        }
+      },
+      "browseEndpoint": {
+        "browseId": "VLPLOvTZPcqyTbPFTpSTAyfpnO4J-mG4UHC9"
+      }
+    }
+  },
+  {
+    "title": {
+      "runs": [
+        {
+          "text": "Before Sleep Prayer To End Your Day",
+          "navigationEndpoint": {
+            "clickTrackingParams": "CIsBELLuExgAIhMInbKY9ZHJmAMVdab_BB0vZCqCygEECjTeXg==",
+            "commandMetadata": {
+              "webCommandMetadata": {
+                "url": "/playlist?list=PLOvTZPcqyTbPZ9eaqZeG2HDdXGb7yqHmY",
+                "webPageType": "WEB_PAGE_TYPE_PLAYLIST",
+                "rootVe": 5754,
+                "apiUrl": "/youtubei/v1/browse"
+              }
+            },
+            "browseEndpoint": {
+              "browseId": "VLPLOvTZPcqyTbPZ9eaqZeG2HDdXGb7yqHmY"
+            }
+          }
+        }
+      ]
+    },
+    "endpoint": {
+      "clickTrackingParams": "CIsBELLuExgAIhMInbKY9ZHJmAMVdab_BB0vZCqCygEECjTeXg==",
+      "commandMetadata": {
+        "webCommandMetadata": {
+          "url": "/playlist?list=PLOvTZPcqyTbPZ9eaqZeG2HDdXGb7yqHmY",
+          "webPageType": "WEB_PAGE_TYPE_PLAYLIST",
+          "rootVe": 5754,
+          "apiUrl": "/youtubei/v1/browse"
+        }
+      },
+      "browseEndpoint": {
+        "browseId": "VLPLOvTZPcqyTbPZ9eaqZeG2HDdXGb7yqHmY"
+      }
+    }
+  },
+  {
+    "title": {
+      "runs": [
+        {
+          "text": "Daily Morning Prayer To Jesus",
+          "navigationEndpoint": {
+            "clickTrackingParams": "CGIQsu4TGAAiEwidspj1kcmYAxV1pv8EHS9kKoLKAQQKNN5e",
+            "commandMetadata": {
+              "webCommandMetadata": {
+                "url": "/playlist?list=PLOvTZPcqyTbOg0CwJnY1QUd6BSniaPJVo",
+                "webPageType": "WEB_PAGE_TYPE_PLAYLIST",
+                "rootVe": 5754,
+                "apiUrl": "/youtubei/v1/browse"
+              }
+            },
+            "browseEndpoint": {
+              "browseId": "VLPLOvTZPcqyTbOg0CwJnY1QUd6BSniaPJVo"
+            }
+          }
+        }
+      ]
+    },
+    "endpoint": {
+      "clickTrackingParams": "CGIQsu4TGAAiEwidspj1kcmYAxV1pv8EHS9kKoLKAQQKNN5e",
+      "commandMetadata": {
+        "webCommandMetadata": {
+          "url": "/playlist?list=PLOvTZPcqyTbOg0CwJnY1QUd6BSniaPJVo",
+          "webPageType": "WEB_PAGE_TYPE_PLAYLIST",
+          "rootVe": 5754,
+          "apiUrl": "/youtubei/v1/browse"
+        }
+      },
+      "browseEndpoint": {
+        "browseId": "VLPLOvTZPcqyTbOg0CwJnY1QUd6BSniaPJVo"
+      }
+    }
+  }
+]

@@ -1,0 +1,887 @@
+[
+  {
+    "slug": "love",
+    "title": "Love",
+    "category": "Relationships",
+    "intro": "The Bible's central command is love: God's love for the world, and the love his people are to show one another. These verses move from the most famous sentence in Scripture to the plain tests of everyday kindness.",
+    "refs": [
+      { "book": "john", "chapter": 3, "from": 16 },
+      { "book": "1-corinthians", "chapter": 13, "from": 4, "to": 7 },
+      { "book": "1-john", "chapter": 4, "from": 7, "to": 8 },
+      { "book": "1-john", "chapter": 4, "from": 19 },
+      { "book": "romans", "chapter": 5, "from": 8 },
+      { "book": "john", "chapter": 13, "from": 34, "to": 35 },
+      { "book": "1-peter", "chapter": 4, "from": 8 },
+      { "book": "song-of-solomon", "chapter": 8, "from": 7 },
+      { "book": "ephesians", "chapter": 5, "from": 2 },
+      { "book": "1-john", "chapter": 3, "from": 16 },
+      { "book": "matthew", "chapter": 22, "from": 37, "to": 39 },
+      { "book": "romans", "chapter": 13, "from": 10 },
+      { "book": "1-corinthians", "chapter": 16, "from": 14 },
+      { "book": "1-john", "chapter": 4, "from": 18 }
+    ]
+  },
+  {
+    "slug": "faith",
+    "title": "Faith",
+    "category": "Faith & salvation",
+    "intro": "Faith is trust that acts. The Bible never treats it as a feeling that comes and goes, but as a steady leaning on God's character and promise.",
+    "refs": [
+      { "book": "hebrews", "chapter": 11, "from": 1 },
+      { "book": "hebrews", "chapter": 11, "from": 6 },
+      { "book": "romans", "chapter": 10, "from": 17 },
+      { "book": "ephesians", "chapter": 2, "from": 8, "to": 9 },
+      { "book": "james", "chapter": 2, "from": 17 },
+      { "book": "mark", "chapter": 9, "from": 23, "to": 24 },
+      { "book": "2-corinthians", "chapter": 5, "from": 7 },
+      { "book": "galatians", "chapter": 2, "from": 20 },
+      { "book": "romans", "chapter": 1, "from": 17 },
+      { "book": "matthew", "chapter": 17, "from": 20 },
+      { "book": "1-john", "chapter": 5, "from": 4 },
+      { "book": "hebrews", "chapter": 12, "from": 2 },
+      { "book": "proverbs", "chapter": 3, "from": 5, "to": 6 }
+    ]
+  },
+  {
+    "slug": "hope",
+    "title": "Hope",
+    "category": "Comfort & hope",
+    "intro": "Biblical hope is not a wish. It is confidence in what God has promised, held in the dark and proved in the morning.",
+    "refs": [
+      { "book": "romans", "chapter": 15, "from": 13 },
+      { "book": "jeremiah", "chapter": 29, "from": 11 },
+      { "book": "romans", "chapter": 8, "from": 24, "to": 25 },
+      { "book": "lamentations", "chapter": 3, "from": 21, "to": 23 },
+      { "book": "hebrews", "chapter": 6, "from": 19 },
+      { "book": "psalms", "chapter": 42, "from": 11 },
+      { "book": "psalms", "chapter": 71, "from": 14 },
+      { "book": "1-peter", "chapter": 1, "from": 3 },
+      { "book": "titus", "chapter": 2, "from": 13 },
+      { "book": "romans", "chapter": 5, "from": 3, "to": 5 },
+      { "book": "isaiah", "chapter": 40, "from": 31 },
+      { "book": "micah", "chapter": 7, "from": 7 }
+    ]
+  },
+  {
+    "slug": "peace",
+    "title": "Peace",
+    "category": "Comfort & hope",
+    "intro": "Peace in Scripture is more than the absence of trouble. It is wholeness with God, with others and within yourself, given by Christ.",
+    "refs": [
+      { "book": "john", "chapter": 14, "from": 27 },
+      { "book": "philippians", "chapter": 4, "from": 6, "to": 7 },
+      { "book": "isaiah", "chapter": 26, "from": 3 },
+      { "book": "romans", "chapter": 5, "from": 1 },
+      { "book": "colossians", "chapter": 3, "from": 15 },
+      { "book": "psalms", "chapter": 4, "from": 8 },
+      { "book": "matthew", "chapter": 11, "from": 28, "to": 30 },
+      { "book": "numbers", "chapter": 6, "from": 24, "to": 26 },
+      { "book": "2-thessalonians", "chapter": 3, "from": 16 },
+      { "book": "john", "chapter": 16, "from": 33 },
+      { "book": "psalms", "chapter": 29, "from": 11 },
+      { "book": "isaiah", "chapter": 9, "from": 6 }
+    ]
+  },
+  {
+    "slug": "anxiety",
+    "title": "Anxiety",
+    "category": "Comfort & hope",
+    "intro": "Anxiety is a common human weight, and Scripture does not scold the worried. It gives them somewhere to put the load.",
+    "refs": [
+      { "book": "philippians", "chapter": 4, "from": 6, "to": 7 },
+      { "book": "1-peter", "chapter": 5, "from": 7 },
+      { "book": "matthew", "chapter": 6, "from": 25, "to": 34 },
+      { "book": "psalms", "chapter": 94, "from": 19 },
+      { "book": "isaiah", "chapter": 41, "from": 10 },
+      { "book": "john", "chapter": 14, "from": 1 },
+      { "book": "2-timothy", "chapter": 1, "from": 7 },
+      { "book": "psalms", "chapter": 55, "from": 22 },
+      { "book": "proverbs", "chapter": 12, "from": 25 },
+      { "book": "matthew", "chapter": 11, "from": 28 },
+      { "book": "psalms", "chapter": 56, "from": 3 },
+      { "book": "isaiah", "chapter": 35, "from": 4 }
+    ]
+  },
+  {
+    "slug": "fear",
+    "title": "Fear",
+    "category": "Comfort & hope",
+    "intro": "Fear appears on nearly every page of the Bible, and so does the command not to be ruled by it. These verses steadied Israel, the psalmists and the first disciples.",
+    "refs": [
+      { "book": "isaiah", "chapter": 41, "from": 10 },
+      { "book": "psalms", "chapter": 23, "from": 4 },
+      { "book": "joshua", "chapter": 1, "from": 9 },
+      { "book": "2-timothy", "chapter": 1, "from": 7 },
+      { "book": "psalms", "chapter": 27, "from": 1 },
+      { "book": "isaiah", "chapter": 43, "from": 1, "to": 2 },
+      { "book": "psalms", "chapter": 34, "from": 4 },
+      { "book": "deuteronomy", "chapter": 31, "from": 6 },
+      { "book": "psalms", "chapter": 118, "from": 6 },
+      { "book": "john", "chapter": 14, "from": 27 },
+      { "book": "hebrews", "chapter": 13, "from": 6 },
+      { "book": "1-john", "chapter": 4, "from": 18 }
+    ]
+  },
+  {
+    "slug": "comfort",
+    "title": "Comfort",
+    "category": "Comfort & hope",
+    "intro": "Comfort in the Bible means strength placed beside a person. God is called the God of all comfort because he meets his people in trouble, not only after it.",
+    "refs": [
+      { "book": "2-corinthians", "chapter": 1, "from": 3, "to": 4 },
+      { "book": "psalms", "chapter": 23, "from": 4 },
+      { "book": "isaiah", "chapter": 66, "from": 13 },
+      { "book": "matthew", "chapter": 5, "from": 4 },
+      { "book": "psalms", "chapter": 34, "from": 18 },
+      { "book": "revelation", "chapter": 21, "from": 4 },
+      { "book": "psalms", "chapter": 147, "from": 3 },
+      { "book": "isaiah", "chapter": 61, "from": 1, "to": 3 },
+      { "book": "2-thessalonians", "chapter": 2, "from": 16, "to": 17 },
+      { "book": "psalms", "chapter": 119, "from": 50 },
+      { "book": "lamentations", "chapter": 3, "from": 22, "to": 23 },
+      { "book": "john", "chapter": 14, "from": 1, "to": 3 }
+    ]
+  },
+  {
+    "slug": "grief",
+    "title": "Grief",
+    "category": "Comfort & hope",
+    "intro": "The Bible makes room for grief. Jesus wept at a grave, and the psalms give sorrow words. These verses hold loss and resurrection hope together.",
+    "refs": [
+      { "book": "matthew", "chapter": 5, "from": 4 },
+      { "book": "psalms", "chapter": 34, "from": 18 },
+      { "book": "revelation", "chapter": 21, "from": 4 },
+      { "book": "john", "chapter": 11, "from": 35 },
+      { "book": "psalms", "chapter": 73, "from": 26 },
+      { "book": "1-thessalonians", "chapter": 4, "from": 13, "to": 14 },
+      { "book": "isaiah", "chapter": 53, "from": 4 },
+      { "book": "psalms", "chapter": 30, "from": 5 },
+      { "book": "2-corinthians", "chapter": 1, "from": 3, "to": 4 },
+      { "book": "psalms", "chapter": 147, "from": 3 },
+      { "book": "ecclesiastes", "chapter": 3, "from": 1, "to": 4 },
+      { "book": "romans", "chapter": 8, "from": 38, "to": 39 }
+    ]
+  },
+  {
+    "slug": "loneliness",
+    "title": "Loneliness",
+    "category": "Comfort & hope",
+    "intro": "Loneliness can persist even in a crowd. Scripture answers it with a presence that does not leave and a family that is chosen.",
+    "refs": [
+      { "book": "deuteronomy", "chapter": 31, "from": 6 },
+      { "book": "psalms", "chapter": 68, "from": 6 },
+      { "book": "isaiah", "chapter": 41, "from": 10 },
+      { "book": "matthew", "chapter": 28, "from": 20 },
+      { "book": "psalms", "chapter": 27, "from": 10 },
+      { "book": "hebrews", "chapter": 13, "from": 5 },
+      { "book": "1-peter", "chapter": 5, "from": 7 },
+      { "book": "psalms", "chapter": 25, "from": 16 },
+      { "book": "john", "chapter": 14, "from": 18 },
+      { "book": "psalms", "chapter": 139, "from": 7, "to": 10 },
+      { "book": "genesis", "chapter": 2, "from": 18 },
+      { "book": "1-kings", "chapter": 19, "from": 14, "to": 18 }
+    ]
+  },
+  {
+    "slug": "strength",
+    "title": "Strength",
+    "category": "Everyday life",
+    "intro": "Strength in the Bible is rarely self-reliance. It is supplied by God to people who admit they have run out.",
+    "refs": [
+      { "book": "philippians", "chapter": 4, "from": 13 },
+      { "book": "isaiah", "chapter": 40, "from": 31 },
+      { "book": "psalms", "chapter": 46, "from": 1 },
+      { "book": "nehemiah", "chapter": 8, "from": 10 },
+      { "book": "2-corinthians", "chapter": 12, "from": 9, "to": 10 },
+      { "book": "ephesians", "chapter": 6, "from": 10 },
+      { "book": "psalms", "chapter": 18, "from": 2 },
+      { "book": "isaiah", "chapter": 41, "from": 10 },
+      { "book": "exodus", "chapter": 15, "from": 2 },
+      { "book": "psalms", "chapter": 73, "from": 26 },
+      { "book": "habakkuk", "chapter": 3, "from": 19 },
+      { "book": "1-corinthians", "chapter": 16, "from": 13 }
+    ]
+  },
+  {
+    "slug": "healing",
+    "title": "Healing",
+    "category": "Comfort & hope",
+    "intro": "The Bible prays for healing and promises a final one. These verses hold present care and future wholeness together.",
+    "refs": [
+      { "book": "jeremiah", "chapter": 17, "from": 14 },
+      { "book": "psalms", "chapter": 103, "from": 2, "to": 3 },
+      { "book": "isaiah", "chapter": 53, "from": 5 },
+      { "book": "james", "chapter": 5, "from": 14, "to": 15 },
+      { "book": "exodus", "chapter": 15, "from": 26 },
+      { "book": "psalms", "chapter": 147, "from": 3 },
+      { "book": "matthew", "chapter": 9, "from": 35 },
+      { "book": "1-peter", "chapter": 2, "from": 24 },
+      { "book": "psalms", "chapter": 30, "from": 2 },
+      { "book": "3-john", "chapter": 1, "from": 2 },
+      { "book": "proverbs", "chapter": 17, "from": 22 },
+      { "book": "jeremiah", "chapter": 30, "from": 17 }
+    ]
+  },
+  {
+    "slug": "protection",
+    "title": "Protection",
+    "category": "Comfort & hope",
+    "intro": "The psalms speak of God as a refuge, a shield and a strong tower. These verses are prayers of trust in danger, not promises of a trouble-free life.",
+    "refs": [
+      { "book": "psalms", "chapter": 91, "from": 1, "to": 2 },
+      { "book": "psalms", "chapter": 121, "from": 7, "to": 8 },
+      { "book": "proverbs", "chapter": 18, "from": 10 },
+      { "book": "isaiah", "chapter": 54, "from": 17 },
+      { "book": "2-thessalonians", "chapter": 3, "from": 3 },
+      { "book": "psalms", "chapter": 32, "from": 7 },
+      { "book": "psalms", "chapter": 46, "from": 1 },
+      { "book": "proverbs", "chapter": 30, "from": 5 },
+      { "book": "1-peter", "chapter": 1, "from": 5 },
+      { "book": "psalms", "chapter": 5, "from": 11 },
+      { "book": "isaiah", "chapter": 41, "from": 10 },
+      { "book": "psalms", "chapter": 34, "from": 7 }
+    ]
+  },
+  {
+    "slug": "prayer",
+    "title": "Prayer",
+    "category": "Faith & salvation",
+    "intro": "Prayer is conversation with God, simple enough for a child and deep enough for a lifetime. Scripture tells us what to bring and how to keep going.",
+    "refs": [
+      { "book": "philippians", "chapter": 4, "from": 6 },
+      { "book": "1-thessalonians", "chapter": 5, "from": 16, "to": 18 },
+      { "book": "matthew", "chapter": 6, "from": 6 },
+      { "book": "jeremiah", "chapter": 33, "from": 3 },
+      { "book": "1-john", "chapter": 5, "from": 14, "to": 15 },
+      { "book": "james", "chapter": 5, "from": 16 },
+      { "book": "luke", "chapter": 18, "from": 1 },
+      { "book": "romans", "chapter": 8, "from": 26 },
+      { "book": "psalms", "chapter": 145, "from": 18 },
+      { "book": "matthew", "chapter": 7, "from": 7, "to": 8 },
+      { "book": "1-timothy", "chapter": 2, "from": 1 },
+      { "book": "colossians", "chapter": 4, "from": 2 }
+    ]
+  },
+  {
+    "slug": "forgiveness",
+    "title": "Forgiveness",
+    "category": "Faith & salvation",
+    "intro": "Forgiveness is received and then given. The Bible ties the two together: those who have been pardoned learn to release others.",
+    "refs": [
+      { "book": "1-john", "chapter": 1, "from": 9 },
+      { "book": "ephesians", "chapter": 4, "from": 32 },
+      { "book": "colossians", "chapter": 3, "from": 13 },
+      { "book": "matthew", "chapter": 6, "from": 14, "to": 15 },
+      { "book": "mark", "chapter": 11, "from": 25 },
+      { "book": "psalms", "chapter": 103, "from": 12 },
+      { "book": "isaiah", "chapter": 43, "from": 25 },
+      { "book": "micah", "chapter": 7, "from": 18, "to": 19 },
+      { "book": "matthew", "chapter": 18, "from": 21, "to": 22 },
+      { "book": "luke", "chapter": 23, "from": 34 },
+      { "book": "2-chronicles", "chapter": 7, "from": 14 },
+      { "book": "acts", "chapter": 3, "from": 19 }
+    ]
+  },
+  {
+    "slug": "grace",
+    "title": "Grace",
+    "category": "Faith & salvation",
+    "intro": "Grace is God's free favour to people who cannot earn it. It is the engine of the gospel and the atmosphere of the Christian life.",
+    "refs": [
+      { "book": "ephesians", "chapter": 2, "from": 8, "to": 9 },
+      { "book": "2-corinthians", "chapter": 12, "from": 9 },
+      { "book": "romans", "chapter": 6, "from": 14 },
+      { "book": "titus", "chapter": 2, "from": 11 },
+      { "book": "john", "chapter": 1, "from": 16 },
+      { "book": "hebrews", "chapter": 4, "from": 16 },
+      { "book": "romans", "chapter": 5, "from": 20, "to": 21 },
+      { "book": "1-peter", "chapter": 5, "from": 10 },
+      { "book": "2-timothy", "chapter": 2, "from": 1 },
+      { "book": "acts", "chapter": 20, "from": 24 },
+      { "book": "ephesians", "chapter": 4, "from": 7 },
+      { "book": "2-corinthians", "chapter": 9, "from": 8 }
+    ]
+  },
+  {
+    "slug": "salvation",
+    "title": "Salvation",
+    "category": "Faith & salvation",
+    "intro": "Salvation is rescue: from sin, from death, from a life bent away from God. These verses say where it comes from and how it is received.",
+    "refs": [
+      { "book": "john", "chapter": 3, "from": 16 },
+      { "book": "romans", "chapter": 10, "from": 9, "to": 10 },
+      { "book": "acts", "chapter": 4, "from": 12 },
+      { "book": "ephesians", "chapter": 2, "from": 8, "to": 9 },
+      { "book": "romans", "chapter": 6, "from": 23 },
+      { "book": "john", "chapter": 14, "from": 6 },
+      { "book": "titus", "chapter": 3, "from": 5 },
+      { "book": "romans", "chapter": 5, "from": 8 },
+      { "book": "2-corinthians", "chapter": 5, "from": 21 },
+      { "book": "mark", "chapter": 16, "from": 16 },
+      { "book": "acts", "chapter": 16, "from": 31 },
+      { "book": "1-peter", "chapter": 1, "from": 9 }
+    ]
+  },
+  {
+    "slug": "repentance",
+    "title": "Repentance",
+    "category": "Faith & salvation",
+    "intro": "Repentance is a change of mind that turns the feet. The Bible presents it not as punishment but as the door home.",
+    "refs": [
+      { "book": "acts", "chapter": 3, "from": 19 },
+      { "book": "2-chronicles", "chapter": 7, "from": 14 },
+      { "book": "1-john", "chapter": 1, "from": 9 },
+      { "book": "psalms", "chapter": 51, "from": 10 },
+      { "book": "joel", "chapter": 2, "from": 13 },
+      { "book": "luke", "chapter": 15, "from": 7 },
+      { "book": "2-corinthians", "chapter": 7, "from": 10 },
+      { "book": "acts", "chapter": 2, "from": 38 },
+      { "book": "proverbs", "chapter": 28, "from": 13 },
+      { "book": "isaiah", "chapter": 55, "from": 7 },
+      { "book": "ezekiel", "chapter": 18, "from": 30 },
+      { "book": "revelation", "chapter": 2, "from": 5 }
+    ]
+  },
+  {
+    "slug": "obedience",
+    "title": "Obedience",
+    "category": "Faith & salvation",
+    "intro": "Obedience is love with shoes on. Jesus said that those who love him keep his commands, and Scripture shows what that looks like.",
+    "refs": [
+      { "book": "john", "chapter": 14, "from": 15 },
+      { "book": "james", "chapter": 1, "from": 22 },
+      { "book": "1-samuel", "chapter": 15, "from": 22 },
+      { "book": "luke", "chapter": 6, "from": 46 },
+      { "book": "deuteronomy", "chapter": 11, "from": 27 },
+      { "book": "joshua", "chapter": 1, "from": 8 },
+      { "book": "hebrews", "chapter": 5, "from": 8 },
+      { "book": "1-john", "chapter": 5, "from": 3 },
+      { "book": "matthew", "chapter": 7, "from": 24, "to": 25 },
+      { "book": "romans", "chapter": 6, "from": 16 },
+      { "book": "2-john", "chapter": 1, "from": 6 },
+      { "book": "john", "chapter": 15, "from": 14 }
+    ]
+  },
+  {
+    "slug": "marriage",
+    "title": "Marriage",
+    "category": "Relationships",
+    "intro": "Marriage is a covenant, not a contract. The Bible describes it as a lifetime of faithful love, shaped by sacrifice and mutual honour.",
+    "refs": [
+      { "book": "genesis", "chapter": 2, "from": 24 },
+      { "book": "ephesians", "chapter": 5, "from": 25 },
+      { "book": "ephesians", "chapter": 5, "from": 28 },
+      { "book": "ephesians", "chapter": 5, "from": 33 },
+      { "book": "1-corinthians", "chapter": 13, "from": 4, "to": 7 },
+      { "book": "mark", "chapter": 10, "from": 9 },
+      { "book": "proverbs", "chapter": 18, "from": 22 },
+      { "book": "ecclesiastes", "chapter": 4, "from": 9, "to": 12 },
+      { "book": "1-peter", "chapter": 3, "from": 7 },
+      { "book": "colossians", "chapter": 3, "from": 18, "to": 19 },
+      { "book": "hebrews", "chapter": 13, "from": 4 },
+      { "book": "proverbs", "chapter": 31, "from": 10 },
+      { "book": "1-corinthians", "chapter": 7, "from": 3 }
+    ]
+  },
+  {
+    "slug": "family",
+    "title": "Family",
+    "category": "Relationships",
+    "intro": "The family is the first place faith is taught and love is practised. These verses cover parents, children, honour and the household of God.",
+    "refs": [
+      { "book": "joshua", "chapter": 24, "from": 15 },
+      { "book": "psalms", "chapter": 128, "from": 1, "to": 4 },
+      { "book": "proverbs", "chapter": 22, "from": 6 },
+      { "book": "ephesians", "chapter": 6, "from": 1, "to": 4 },
+      { "book": "colossians", "chapter": 3, "from": 20, "to": 21 },
+      { "book": "deuteronomy", "chapter": 6, "from": 6, "to": 7 },
+      { "book": "1-timothy", "chapter": 5, "from": 8 },
+      { "book": "psalms", "chapter": 127, "from": 3 },
+      { "book": "proverbs", "chapter": 17, "from": 6 },
+      { "book": "malachi", "chapter": 4, "from": 6 },
+      { "book": "acts", "chapter": 16, "from": 31 },
+      { "book": "psalms", "chapter": 133, "from": 1 }
+    ]
+  },
+  {
+    "slug": "children",
+    "title": "Children",
+    "category": "Relationships",
+    "intro": "Children are a gift, not a distraction. Scripture welcomes them, commands us to teach them and warns us not to despise them.",
+    "refs": [
+      { "book": "psalms", "chapter": 127, "from": 3 },
+      { "book": "proverbs", "chapter": 22, "from": 6 },
+      { "book": "matthew", "chapter": 19, "from": 14 },
+      { "book": "ephesians", "chapter": 6, "from": 1, "to": 4 },
+      { "book": "deuteronomy", "chapter": 6, "from": 6, "to": 7 },
+      { "book": "psalms", "chapter": 139, "from": 13, "to": 14 },
+      { "book": "proverbs", "chapter": 17, "from": 6 },
+      { "book": "isaiah", "chapter": 54, "from": 13 },
+      { "book": "colossians", "chapter": 3, "from": 21 },
+      { "book": "1-timothy", "chapter": 4, "from": 12 },
+      { "book": "2-timothy", "chapter": 3, "from": 15 },
+      { "book": "psalms", "chapter": 78, "from": 4 }
+    ]
+  },
+  {
+    "slug": "friendship",
+    "title": "Friendship",
+    "category": "Relationships",
+    "intro": "Friendship is one of God's ordinary means of grace. A true friend stays, speaks honestly and carries another's load.",
+    "refs": [
+      { "book": "proverbs", "chapter": 17, "from": 17 },
+      { "book": "proverbs", "chapter": 18, "from": 24 },
+      { "book": "john", "chapter": 15, "from": 13, "to": 15 },
+      { "book": "ecclesiastes", "chapter": 4, "from": 9, "to": 10 },
+      { "book": "1-samuel", "chapter": 18, "from": 1 },
+      { "book": "romans", "chapter": 12, "from": 10 },
+      { "book": "proverbs", "chapter": 27, "from": 17 },
+      { "book": "1-corinthians", "chapter": 15, "from": 33 },
+      { "book": "job", "chapter": 6, "from": 14 },
+      { "book": "galatians", "chapter": 6, "from": 2 },
+      { "book": "1-thessalonians", "chapter": 5, "from": 11 },
+      { "book": "proverbs", "chapter": 13, "from": 20 }
+    ]
+  },
+  {
+    "slug": "kindness",
+    "title": "Kindness",
+    "category": "Relationships",
+    "intro": "Kindness is love in small, practical forms. The Bible makes it a fruit of the Spirit and a mark of the redeemed.",
+    "refs": [
+      { "book": "ephesians", "chapter": 4, "from": 32 },
+      { "book": "galatians", "chapter": 5, "from": 22, "to": 23 },
+      { "book": "proverbs", "chapter": 11, "from": 17 },
+      { "book": "luke", "chapter": 6, "from": 35 },
+      { "book": "romans", "chapter": 12, "from": 20 },
+      { "book": "colossians", "chapter": 3, "from": 12 },
+      { "book": "micah", "chapter": 6, "from": 8 },
+      { "book": "1-corinthians", "chapter": 13, "from": 4 },
+      { "book": "proverbs", "chapter": 19, "from": 17 },
+      { "book": "titus", "chapter": 3, "from": 4, "to": 5 },
+      { "book": "1-peter", "chapter": 3, "from": 9 },
+      { "book": "proverbs", "chapter": 31, "from": 26 }
+    ]
+  },
+  {
+    "slug": "patience",
+    "title": "Patience",
+    "category": "Relationships",
+    "intro": "Patience is the long obedience of love. Scripture connects it to hope, to humility and to God's own slowness to anger.",
+    "refs": [
+      { "book": "galatians", "chapter": 5, "from": 22 },
+      { "book": "romans", "chapter": 12, "from": 12 },
+      { "book": "james", "chapter": 1, "from": 3, "to": 4 },
+      { "book": "psalms", "chapter": 27, "from": 14 },
+      { "book": "proverbs", "chapter": 15, "from": 18 },
+      { "book": "ecclesiastes", "chapter": 7, "from": 8 },
+      { "book": "isaiah", "chapter": 40, "from": 31 },
+      { "book": "2-peter", "chapter": 3, "from": 9 },
+      { "book": "colossians", "chapter": 3, "from": 12, "to": 13 },
+      { "book": "romans", "chapter": 5, "from": 3, "to": 4 },
+      { "book": "1-thessalonians", "chapter": 5, "from": 14 },
+      { "book": "luke", "chapter": 21, "from": 19 }
+    ]
+  },
+  {
+    "slug": "humility",
+    "title": "Humility",
+    "category": "Relationships",
+    "intro": "Humility is not thinking less of yourself but thinking of yourself less. The Bible promises that the humble are lifted by God.",
+    "refs": [
+      { "book": "philippians", "chapter": 2, "from": 3, "to": 8 },
+      { "book": "1-peter", "chapter": 5, "from": 5, "to": 6 },
+      { "book": "proverbs", "chapter": 11, "from": 2 },
+      { "book": "micah", "chapter": 6, "from": 8 },
+      { "book": "matthew", "chapter": 23, "from": 12 },
+      { "book": "james", "chapter": 4, "from": 6 },
+      { "book": "james", "chapter": 4, "from": 10 },
+      { "book": "proverbs", "chapter": 22, "from": 4 },
+      { "book": "2-chronicles", "chapter": 7, "from": 14 },
+      { "book": "luke", "chapter": 14, "from": 11 },
+      { "book": "romans", "chapter": 12, "from": 3 },
+      { "book": "psalms", "chapter": 25, "from": 9 }
+    ]
+  },
+  {
+    "slug": "anger",
+    "title": "Anger",
+    "category": "Relationships",
+    "intro": "Anger is not always sin, but it is always dangerous. Scripture tells us to be slow to it, quick to listen and unwilling to let it settle.",
+    "refs": [
+      { "book": "ephesians", "chapter": 4, "from": 26 },
+      { "book": "james", "chapter": 1, "from": 19, "to": 20 },
+      { "book": "proverbs", "chapter": 15, "from": 1 },
+      { "book": "proverbs", "chapter": 15, "from": 18 },
+      { "book": "psalms", "chapter": 37, "from": 8 },
+      { "book": "proverbs", "chapter": 29, "from": 11 },
+      { "book": "colossians", "chapter": 3, "from": 8 },
+      { "book": "matthew", "chapter": 5, "from": 22 },
+      { "book": "ecclesiastes", "chapter": 7, "from": 9 },
+      { "book": "romans", "chapter": 12, "from": 19 },
+      { "book": "proverbs", "chapter": 14, "from": 29 },
+      { "book": "proverbs", "chapter": 16, "from": 32 }
+    ]
+  },
+  {
+    "slug": "wisdom",
+    "title": "Wisdom",
+    "category": "Everyday life",
+    "intro": "Wisdom is skill for living in God's world. It begins with reverence, grows through prayer and shows itself in ordinary choices.",
+    "refs": [
+      { "book": "proverbs", "chapter": 1, "from": 7 },
+      { "book": "proverbs", "chapter": 3, "from": 5, "to": 6 },
+      { "book": "proverbs", "chapter": 4, "from": 7 },
+      { "book": "james", "chapter": 1, "from": 5 },
+      { "book": "psalms", "chapter": 111, "from": 10 },
+      { "book": "proverbs", "chapter": 9, "from": 10 },
+      { "book": "ecclesiastes", "chapter": 7, "from": 12 },
+      { "book": "colossians", "chapter": 2, "from": 3 },
+      { "book": "1-corinthians", "chapter": 1, "from": 25 },
+      { "book": "proverbs", "chapter": 2, "from": 6 },
+      { "book": "james", "chapter": 3, "from": 17 },
+      { "book": "job", "chapter": 28, "from": 28 }
+    ]
+  },
+  {
+    "slug": "money",
+    "title": "Money",
+    "category": "Everyday life",
+    "intro": "Money is a tool and a test. The Bible has more to say about it than about almost any other subject, and always in relation to the heart.",
+    "refs": [
+      { "book": "1-timothy", "chapter": 6, "from": 10 },
+      { "book": "1-timothy", "chapter": 6, "from": 17, "to": 19 },
+      { "book": "matthew", "chapter": 6, "from": 24 },
+      { "book": "hebrews", "chapter": 13, "from": 5 },
+      { "book": "proverbs", "chapter": 3, "from": 9 },
+      { "book": "luke", "chapter": 16, "from": 13 },
+      { "book": "proverbs", "chapter": 22, "from": 7 },
+      { "book": "ecclesiastes", "chapter": 5, "from": 10 },
+      { "book": "malachi", "chapter": 3, "from": 10 },
+      { "book": "matthew", "chapter": 6, "from": 33 },
+      { "book": "philippians", "chapter": 4, "from": 19 },
+      { "book": "proverbs", "chapter": 11, "from": 28 }
+    ]
+  },
+  {
+    "slug": "work",
+    "title": "Work",
+    "category": "Everyday life",
+    "intro": "Work is part of God's good design, not a curse. Scripture calls us to do it honestly, diligently and for God's glory.",
+    "refs": [
+      { "book": "colossians", "chapter": 3, "from": 23 },
+      { "book": "proverbs", "chapter": 16, "from": 3 },
+      { "book": "2-thessalonians", "chapter": 3, "from": 10 },
+      { "book": "ecclesiastes", "chapter": 9, "from": 10 },
+      { "book": "proverbs", "chapter": 12, "from": 24 },
+      { "book": "1-corinthians", "chapter": 10, "from": 31 },
+      { "book": "psalms", "chapter": 90, "from": 17 },
+      { "book": "proverbs", "chapter": 14, "from": 23 },
+      { "book": "1-thessalonians", "chapter": 4, "from": 11 },
+      { "book": "ephesians", "chapter": 4, "from": 28 },
+      { "book": "galatians", "chapter": 6, "from": 9 },
+      { "book": "proverbs", "chapter": 6, "from": 6, "to": 8 }
+    ]
+  },
+  {
+    "slug": "temptation",
+    "title": "Temptation",
+    "category": "Faith & salvation",
+    "intro": "Temptation is common, and it is not the same as sin. God provides a way through, and Scripture names the weapons he gives.",
+    "refs": [
+      { "book": "1-corinthians", "chapter": 10, "from": 13 },
+      { "book": "james", "chapter": 4, "from": 7 },
+      { "book": "matthew", "chapter": 26, "from": 41 },
+      { "book": "hebrews", "chapter": 4, "from": 15, "to": 16 },
+      { "book": "james", "chapter": 1, "from": 13, "to": 14 },
+      { "book": "1-peter", "chapter": 5, "from": 8 },
+      { "book": "psalms", "chapter": 119, "from": 11 },
+      { "book": "romans", "chapter": 6, "from": 12, "to": 14 },
+      { "book": "galatians", "chapter": 5, "from": 16 },
+      { "book": "matthew", "chapter": 4, "from": 4 },
+      { "book": "2-timothy", "chapter": 2, "from": 22 },
+      { "book": "1-john", "chapter": 2, "from": 16 }
+    ]
+  },
+  {
+    "slug": "thankfulness",
+    "title": "Thankfulness",
+    "category": "Everyday life",
+    "intro": "Thanksgiving is the habit of noticing. The Bible commands it in every circumstance, not because everything is good, but because God is.",
+    "refs": [
+      { "book": "1-thessalonians", "chapter": 5, "from": 18 },
+      { "book": "psalms", "chapter": 100, "from": 4 },
+      { "book": "colossians", "chapter": 3, "from": 15, "to": 17 },
+      { "book": "psalms", "chapter": 136, "from": 1 },
+      { "book": "philippians", "chapter": 4, "from": 6 },
+      { "book": "ephesians", "chapter": 5, "from": 20 },
+      { "book": "psalms", "chapter": 103, "from": 2 },
+      { "book": "1-chronicles", "chapter": 16, "from": 34 },
+      { "book": "psalms", "chapter": 107, "from": 1 },
+      { "book": "james", "chapter": 1, "from": 17 },
+      { "book": "2-corinthians", "chapter": 9, "from": 15 },
+      { "book": "psalms", "chapter": 118, "from": 24 }
+    ]
+  },
+  {
+    "slug": "joy",
+    "title": "Joy",
+    "category": "Everyday life",
+    "intro": "Joy is deeper than happiness. It rests in God's presence and promise, and it can coexist with tears.",
+    "refs": [
+      { "book": "psalms", "chapter": 16, "from": 11 },
+      { "book": "nehemiah", "chapter": 8, "from": 10 },
+      { "book": "romans", "chapter": 15, "from": 13 },
+      { "book": "john", "chapter": 15, "from": 11 },
+      { "book": "philippians", "chapter": 4, "from": 4 },
+      { "book": "psalms", "chapter": 30, "from": 5 },
+      { "book": "james", "chapter": 1, "from": 2, "to": 3 },
+      { "book": "psalms", "chapter": 126, "from": 3 },
+      { "book": "isaiah", "chapter": 12, "from": 2, "to": 3 },
+      { "book": "1-peter", "chapter": 1, "from": 8 },
+      { "book": "psalms", "chapter": 118, "from": 24 },
+      { "book": "habakkuk", "chapter": 3, "from": 18 }
+    ]
+  },
+  {
+    "slug": "rest",
+    "title": "Rest",
+    "category": "Comfort & hope",
+    "intro": "Rest is commanded, modelled by God and offered by Christ. It is not laziness but trust that the world does not depend on us.",
+    "refs": [
+      { "book": "matthew", "chapter": 11, "from": 28, "to": 30 },
+      { "book": "psalms", "chapter": 23, "from": 2, "to": 3 },
+      { "book": "exodus", "chapter": 33, "from": 14 },
+      { "book": "hebrews", "chapter": 4, "from": 9, "to": 11 },
+      { "book": "psalms", "chapter": 4, "from": 8 },
+      { "book": "mark", "chapter": 6, "from": 31 },
+      { "book": "jeremiah", "chapter": 6, "from": 16 },
+      { "book": "psalms", "chapter": 62, "from": 1, "to": 2 },
+      { "book": "isaiah", "chapter": 30, "from": 15 },
+      { "book": "genesis", "chapter": 2, "from": 2, "to": 3 },
+      { "book": "psalms", "chapter": 127, "from": 2 },
+      { "book": "psalms", "chapter": 116, "from": 7 }
+    ]
+  },
+  {
+    "slug": "courage",
+    "title": "Courage",
+    "category": "Everyday life",
+    "intro": "Courage is not the absence of fear but the decision that God is greater. These verses were spoken to people facing real danger.",
+    "refs": [
+      { "book": "joshua", "chapter": 1, "from": 9 },
+      { "book": "deuteronomy", "chapter": 31, "from": 6 },
+      { "book": "2-timothy", "chapter": 1, "from": 7 },
+      { "book": "psalms", "chapter": 27, "from": 14 },
+      { "book": "isaiah", "chapter": 41, "from": 10 },
+      { "book": "1-corinthians", "chapter": 16, "from": 13 },
+      { "book": "psalms", "chapter": 31, "from": 24 },
+      { "book": "acts", "chapter": 4, "from": 29 },
+      { "book": "ephesians", "chapter": 6, "from": 10 },
+      { "book": "psalms", "chapter": 56, "from": 3, "to": 4 },
+      { "book": "1-chronicles", "chapter": 28, "from": 20 },
+      { "book": "matthew", "chapter": 10, "from": 31 }
+    ]
+  },
+  {
+    "slug": "generosity",
+    "title": "Generosity",
+    "category": "Everyday life",
+    "intro": "Generosity is grace that moves through open hands. The Bible measures it by the heart, not only by the amount.",
+    "refs": [
+      { "book": "proverbs", "chapter": 11, "from": 25 },
+      { "book": "2-corinthians", "chapter": 9, "from": 7 },
+      { "book": "luke", "chapter": 6, "from": 38 },
+      { "book": "acts", "chapter": 20, "from": 35 },
+      { "book": "proverbs", "chapter": 19, "from": 17 },
+      { "book": "malachi", "chapter": 3, "from": 10 },
+      { "book": "1-timothy", "chapter": 6, "from": 18 },
+      { "book": "hebrews", "chapter": 13, "from": 16 },
+      { "book": "proverbs", "chapter": 21, "from": 13 },
+      { "book": "deuteronomy", "chapter": 15, "from": 10 },
+      { "book": "2-corinthians", "chapter": 8, "from": 9 },
+      { "book": "psalms", "chapter": 112, "from": 5 }
+    ]
+  },
+  {
+    "slug": "word-of-god",
+    "title": "The word of God",
+    "category": "Faith & salvation",
+    "intro": "The Bible describes itself as living, sharp and sufficient. These verses explain what Scripture is for and why it can be trusted.",
+    "refs": [
+      { "book": "2-timothy", "chapter": 3, "from": 16, "to": 17 },
+      { "book": "hebrews", "chapter": 4, "from": 12 },
+      { "book": "psalms", "chapter": 119, "from": 105 },
+      { "book": "joshua", "chapter": 1, "from": 8 },
+      { "book": "isaiah", "chapter": 55, "from": 11 },
+      { "book": "psalms", "chapter": 119, "from": 11 },
+      { "book": "matthew", "chapter": 4, "from": 4 },
+      { "book": "john", "chapter": 1, "from": 1, "to": 3 },
+      { "book": "2-peter", "chapter": 1, "from": 20, "to": 21 },
+      { "book": "psalms", "chapter": 19, "from": 7 },
+      { "book": "ephesians", "chapter": 6, "from": 17 },
+      { "book": "romans", "chapter": 15, "from": 4 }
+    ]
+  },
+  {
+    "slug": "worship",
+    "title": "Worship",
+    "category": "Faith & salvation",
+    "intro": "Worship is the whole-life response to who God is. It is more than music, and it is never less than the truth about God.",
+    "refs": [
+      { "book": "john", "chapter": 4, "from": 23, "to": 24 },
+      { "book": "psalms", "chapter": 95, "from": 6 },
+      { "book": "romans", "chapter": 12, "from": 1 },
+      { "book": "psalms", "chapter": 150, "from": 6 },
+      { "book": "hebrews", "chapter": 13, "from": 15 },
+      { "book": "psalms", "chapter": 63, "from": 1, "to": 3 },
+      { "book": "matthew", "chapter": 22, "from": 37 },
+      { "book": "colossians", "chapter": 3, "from": 16 },
+      { "book": "psalms", "chapter": 100, "from": 2 },
+      { "book": "1-chronicles", "chapter": 16, "from": 29 },
+      { "book": "revelation", "chapter": 5, "from": 12 },
+      { "book": "psalms", "chapter": 34, "from": 1 }
+    ]
+  },
+  {
+    "slug": "purpose",
+    "title": "Purpose",
+    "category": "Faith & salvation",
+    "intro": "The Bible says little about discovering a hidden plan and much about walking faithfully with God today. Purpose is found in him, not only in a career.",
+    "refs": [
+      { "book": "jeremiah", "chapter": 29, "from": 11 },
+      { "book": "romans", "chapter": 8, "from": 28 },
+      { "book": "ephesians", "chapter": 2, "from": 10 },
+      { "book": "proverbs", "chapter": 16, "from": 4 },
+      { "book": "psalms", "chapter": 138, "from": 8 },
+      { "book": "isaiah", "chapter": 46, "from": 10 },
+      { "book": "micah", "chapter": 6, "from": 8 },
+      { "book": "colossians", "chapter": 3, "from": 23 },
+      { "book": "1-corinthians", "chapter": 10, "from": 31 },
+      { "book": "2-timothy", "chapter": 1, "from": 9 },
+      { "book": "acts", "chapter": 17, "from": 26, "to": 28 },
+      { "book": "ephesians", "chapter": 1, "from": 11 }
+    ]
+  },
+  {
+    "slug": "holy-spirit",
+    "title": "The Holy Spirit",
+    "category": "Faith & salvation",
+    "intro": "The Holy Spirit is the presence of God with his people: teacher, comforter and power for witness. These verses introduce his work.",
+    "refs": [
+      { "book": "john", "chapter": 14, "from": 16, "to": 17 },
+      { "book": "john", "chapter": 14, "from": 26 },
+      { "book": "acts", "chapter": 1, "from": 8 },
+      { "book": "1-corinthians", "chapter": 3, "from": 16 },
+      { "book": "galatians", "chapter": 5, "from": 22, "to": 23 },
+      { "book": "romans", "chapter": 8, "from": 26 },
+      { "book": "john", "chapter": 16, "from": 13 },
+      { "book": "acts", "chapter": 2, "from": 38 },
+      { "book": "ephesians", "chapter": 4, "from": 30 },
+      { "book": "1-corinthians", "chapter": 12, "from": 4, "to": 7 },
+      { "book": "romans", "chapter": 8, "from": 14 },
+      { "book": "galatians", "chapter": 5, "from": 16 },
+      { "book": "1-john", "chapter": 2, "from": 27 }
+    ]
+  },
+  {
+    "slug": "heaven",
+    "title": "Heaven",
+    "category": "Comfort & hope",
+    "intro": "Heaven is not an escape from the world but its renewal. Scripture pictures a city, a feast and a home where God dwells with his people.",
+    "refs": [
+      { "book": "john", "chapter": 14, "from": 2, "to": 3 },
+      { "book": "revelation", "chapter": 21, "from": 1, "to": 4 },
+      { "book": "philippians", "chapter": 3, "from": 20 },
+      { "book": "1-peter", "chapter": 1, "from": 4 },
+      { "book": "2-corinthians", "chapter": 5, "from": 1 },
+      { "book": "matthew", "chapter": 6, "from": 20 },
+      { "book": "revelation", "chapter": 22, "from": 5 },
+      { "book": "isaiah", "chapter": 65, "from": 17 },
+      { "book": "luke", "chapter": 23, "from": 43 },
+      { "book": "2-timothy", "chapter": 4, "from": 18 },
+      { "book": "hebrews", "chapter": 11, "from": 16 },
+      { "book": "1-corinthians", "chapter": 2, "from": 9 }
+    ]
+  },
+  {
+    "slug": "death",
+    "title": "Death",
+    "category": "Comfort & hope",
+    "intro": "The Bible looks at death honestly and then looks past it. These verses comfort the dying and the grieving with resurrection hope.",
+    "refs": [
+      { "book": "psalms", "chapter": 23, "from": 4 },
+      { "book": "john", "chapter": 11, "from": 25, "to": 26 },
+      { "book": "1-corinthians", "chapter": 15, "from": 54, "to": 57 },
+      { "book": "revelation", "chapter": 21, "from": 4 },
+      { "book": "philippians", "chapter": 1, "from": 21 },
+      { "book": "2-corinthians", "chapter": 5, "from": 8 },
+      { "book": "1-thessalonians", "chapter": 4, "from": 13, "to": 14 },
+      { "book": "psalms", "chapter": 116, "from": 15 },
+      { "book": "romans", "chapter": 8, "from": 38, "to": 39 },
+      { "book": "john", "chapter": 14, "from": 1, "to": 3 },
+      { "book": "isaiah", "chapter": 25, "from": 8 },
+      { "book": "2-timothy", "chapter": 4, "from": 7, "to": 8 }
+    ]
+  },
+  {
+    "slug": "freedom",
+    "title": "Freedom",
+    "category": "Everyday life",
+    "intro": "The freedom Christ gives is not the right to do anything, but release from sin's mastery. It is freedom to become what we were made to be.",
+    "refs": [
+      { "book": "john", "chapter": 8, "from": 36 },
+      { "book": "galatians", "chapter": 5, "from": 1 },
+      { "book": "2-corinthians", "chapter": 3, "from": 17 },
+      { "book": "romans", "chapter": 6, "from": 14 },
+      { "book": "isaiah", "chapter": 61, "from": 1 },
+      { "book": "john", "chapter": 8, "from": 32 },
+      { "book": "romans", "chapter": 8, "from": 2 },
+      { "book": "galatians", "chapter": 5, "from": 13 },
+      { "book": "2-corinthians", "chapter": 5, "from": 17 },
+      { "book": "1-corinthians", "chapter": 6, "from": 19, "to": 20 },
+      { "book": "titus", "chapter": 2, "from": 11, "to": 12 },
+      { "book": "1-peter", "chapter": 2, "from": 16 }
+    ]
+  },
+  {
+    "slug": "jealousy",
+    "title": "Jealousy",
+    "category": "Relationships",
+    "intro": "Jealousy poisons the heart and divides friends. Scripture diagnoses it and points to contentment and love.",
+    "refs": [
+      { "book": "proverbs", "chapter": 14, "from": 30 },
+      { "book": "1-corinthians", "chapter": 13, "from": 4 },
+      { "book": "galatians", "chapter": 5, "from": 26 },
+      { "book": "james", "chapter": 3, "from": 16 },
+      { "book": "romans", "chapter": 13, "from": 13 },
+      { "book": "proverbs", "chapter": 27, "from": 4 },
+      { "book": "ecclesiastes", "chapter": 4, "from": 4 },
+      { "book": "1-peter", "chapter": 2, "from": 1 },
+      { "book": "galatians", "chapter": 5, "from": 19, "to": 21 },
+      { "book": "philippians", "chapter": 2, "from": 3 },
+      { "book": "psalms", "chapter": 37, "from": 1 },
+      { "book": "proverbs", "chapter": 24, "from": 1 }
+    ]
+  },
+  {
+    "slug": "baptism",
+    "title": "Baptism",
+    "category": "Faith & salvation",
+    "intro": "Baptism is the Bible's picture of belonging: buried with Christ and raised to new life. These verses show how the first Christians practised it.",
+    "refs": [
+      { "book": "matthew", "chapter": 28, "from": 19 },
+      { "book": "acts", "chapter": 2, "from": 38 },
+      { "book": "romans", "chapter": 6, "from": 3, "to": 4 },
+      { "book": "mark", "chapter": 16, "from": 16 },
+      { "book": "acts", "chapter": 8, "from": 36, "to": 38 },
+      { "book": "galatians", "chapter": 3, "from": 27 },
+      { "book": "colossians", "chapter": 2, "from": 12 },
+      { "book": "1-peter", "chapter": 3, "from": 21 },
+      { "book": "acts", "chapter": 22, "from": 16 },
+      { "book": "john", "chapter": 3, "from": 5 },
+      { "book": "titus", "chapter": 3, "from": 5 },
+      { "book": "acts", "chapter": 16, "from": 33 }
+    ]
+  }
+]

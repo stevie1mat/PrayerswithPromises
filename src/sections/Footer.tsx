@@ -2,7 +2,7 @@ import { Container } from '../components/Container'
 import { Logo } from '../components/Logo'
 import { brand, footer } from '../content'
 import { Link } from '../lib/router'
-import { SubscribeForm } from './SubscribeForm'
+import { Button } from '../components/Button'
 
 /* Footer, matched to the reference: brand column, three link columns, the
    newsletter form, then a hairline bar with the legal line and domain. */
@@ -12,6 +12,12 @@ export function Footer() {
       <Container className="grid grid-cols-1 gap-12 py-16 lg:grid-cols-[1.3fr_2fr_1.3fr]">
         <div className="flex flex-col gap-3">
           <Logo />
+          <p className="text-[14px] text-muted">
+            Watch{' '}
+            <a href={brand.youtube} className="text-flame-ink hover:underline">
+              Prayers With Promises on YouTube
+            </a>
+          </p>
           <p className="max-w-[280px] text-[14.5px] leading-relaxed text-muted">{footer.blurb}</p>
           <p className="reading-sm mt-1 max-w-[280px] text-[15px] italic text-flame-ink">“Thy word is a lamp unto my feet.”</p>
         </div>
@@ -37,7 +43,7 @@ export function Footer() {
         <div>
           <h2 className="font-display text-[16px] font-medium text-ink">{footer.newsletter.title}</h2>
           <p className="mb-4 mt-1 text-[14px] text-muted">{footer.newsletter.body}</p>
-          <SubscribeForm />
+          <div className="flex flex-col gap-3"><Button href="/prayers" variant="outline">Find a prayer</Button><Button href="/songs" variant="outline">Explore songs</Button></div>
         </div>
       </Container>
       <div className="border-t border-line">

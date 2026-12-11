@@ -1,4 +1,4 @@
-import { BookOpen, Clock, Feather, Music4, ScrollText, Search, Smile, Sparkles, Users } from 'lucide-react'
+import { BookOpen, Clock, Feather, Music4, ScrollText, Search, Smile, Users } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 
 import { Badge } from '../components/Badge'
@@ -85,7 +85,7 @@ export function QuizzesPage() {
         {visible.length === 0 ? (
           <EmptyState
             className="mt-8"
-            icon={<Sparkles aria-hidden />}
+            icon={<Search aria-hidden />}
             title="No quiz matches that"
             body="Try another category, or clear the search."
             action={

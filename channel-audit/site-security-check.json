@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "securityHeaders": true
+    },
+    {
+      "path": "/prayers/morning-prayer",
+      "status": 200,
+      "securityHeaders": true
+    },
+    {
+      "path": "/songs/aashreyam-yeshuvil-ennathinal",
+      "status": 200,
+      "securityHeaders": true
+    },
+    {
+      "path": "/read/psalms/23",
+      "status": 200,
+      "securityHeaders": true
+    },
+    {
+      "path": "/saved",
+      "status": 404,
+      "securityHeaders": true
+    },
+    {
+      "path": "/seo-manifest.json",
+      "status": 404,
+      "securityHeaders": true
+    },
+    {
+      "path": "/CHAT-HISTORY.md",
+      "status": 404,
+      "securityHeaders": true
+    },
+    {
+      "path": "/AGENTS.md",
+      "status": 404,
+      "securityHeaders": true
+    }
+  ],
+  "subscriptionApi": 404,
+  "scope": "Local production build; not a penetration test or zero-risk guarantee."
+}

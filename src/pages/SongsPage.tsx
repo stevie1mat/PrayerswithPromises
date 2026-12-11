@@ -4,13 +4,15 @@ import { useMemo, useState } from 'react'
 import { Chip } from '../components/Chip'
 import { Container } from '../components/Container'
 import { EmptyState } from '../components/EmptyState'
-import { songThemes, songs } from '../content'
+import { brand, songThemes, songs } from '../content'
+import discover from '../discover.json'
 import { Link } from '../lib/router'
 
 export function SongsPage() {
   const [query, setQuery] = useState('')
   const [theme, setTheme] = useState<string>('All')
 
+  const channelVisible = discover.channelSongs.filter(song => (theme === 'All' || song.theme === theme) && `${song.title} ${song.nativeTitle} ${song.summary}`.toLowerCase().includes(query.trim().toLowerCase()))
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase()
     return songs.filter(
@@ -26,16 +28,15 @@ export function SongsPage() {
         <Container className="py-14 sm:py-20">
           <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
             <div>
-              <p className="font-display text-[12.5px] font-medium uppercase tracking-[0.16em] text-gold-ink">The old songs</p>
+              <p className="font-display text-[12.5px] font-medium uppercase tracking-[0.16em] text-gold-ink">Prayers With Promises</p>
               <h1 className="mt-3 text-balance font-display text-[44px] font-medium leading-[1.02] tracking-[-0.035em] text-ink sm:text-[58px]">
-                Words worth
+                Songs for prayer,
                 <br />
-                <span className="italic text-flame-ink">singing again.</span>
+                <span className="italic text-flame-ink">words for worship.</span>
               </h1>
             </div>
             <p className="max-w-[420px] text-[15.5px] leading-[1.7] text-muted">
-              {songs.length} public-domain hymns, with every verse, the story behind the words and the passage that
-              started it. No music player, no recordings — just the words, so you can hear them in your own key.
+              Malayalam Christian lyric videos from our channel, with original Scripture reflections and related prayers. Explore Hindi songs on the channel, or read the complete public-domain hymn collection below. No login required.
             </p>
           </div>
         </Container>
@@ -44,28 +45,35 @@ export function SongsPage() {
       <Container className="pt-10">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex flex-wrap gap-2">
-            <Chip active={theme === 'All'} onClick={() => setTheme('All')} count={songs.length}>
+            <Chip active={theme === 'All'} onClick={() => setTheme('All')} count={songs.length + discover.channelSongs.length}>
               All
             </Chip>
-            {songThemes.map((t) => (
-              <Chip key={t} active={theme === t} onClick={() => setTheme(t)} count={songs.filter((s) => s.themes.includes(t)).length}>
+            {[...new Set([...songThemes, ...discover.channelSongs.map(s => s.theme)])].map((t) => (
+              <Chip key={t} active={theme === t} onClick={() => setTheme(t)} count={songs.filter((s) => s.themes.includes(t)).length + discover.channelSongs.filter(s => s.theme === t).length}>
                 {t}
               </Chip>
             ))}
           </div>
           <label className="relative block w-full lg:w-[270px]">
-            <span className="sr-only">Search hymns</span>
+            <span className="sr-only">Search songs and hymns</span>
             <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-faint" aria-hidden />
             <input
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search a hymn or author…"
+              placeholder="Song title, Malayalam, hymn or author…"
               className="h-10 w-full rounded-[8px] border border-line-strong bg-card pl-9 pr-3 text-[14px] text-ink placeholder:text-faint focus:border-flame-strong focus:outline-none focus-visible:outline-2 focus-visible:outline-flame-strong"
             />
           </label>
         </div>
 
+        <section aria-labelledby="channel-songs-title" className="mt-10">
+          <h2 id="channel-songs-title" className="font-display text-[28px] font-medium text-ink">From the Prayers With Promises channel</h2>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{channelVisible.map(song => <Link key={song.slug} href={`/songs/${song.slug}`} className="rounded-[16px] border border-line bg-card p-6 shadow-card hover:border-line-strong"><p className="text-[11.5px] uppercase tracking-[0.12em] text-gold-ink">{song.language} · {song.theme}</p><h3 className="mt-4 font-display text-[23px] font-medium leading-[1.15] text-ink">{song.title}</h3><p lang="ml" className="mt-3 text-[16px] leading-relaxed text-body">{song.nativeTitle}</p><p className="mt-3 text-[14px] leading-relaxed text-muted">{song.summary}</p><p className="mt-4 text-[13px] text-flame-ink">Watch and reflect →</p></Link>)}</div>
+          {!channelVisible.length && <p role="status" className="mt-4 text-muted">No channel songs match these filters.</p>}
+          <a href={brand.youtube} className="mt-6 inline-block text-[14px] text-flame-ink hover:underline">Explore Malayalam and Hindi songs on YouTube →</a>
+        </section>
+        <h2 className="mt-14 font-display text-[28px] font-medium text-ink">Public-domain hymns</h2>
         {visible.length === 0 ? (
           <EmptyState
             className="mt-8"

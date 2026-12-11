@@ -1,4 +1,4 @@
-import { BookOpen, Cloud, Eye, EyeOff, Fish, Heart, Shield, Sparkles, Sun, Sunrise, Swords, Wheat } from 'lucide-react'
+import { BookOpen, Cloud, Eye, EyeOff, Fish, Heart, Shield, Sun, Sunrise, Swords, Trophy, Wheat } from 'lucide-react'
 import { useState } from 'react'
 
 import { Badge } from '../components/Badge'
@@ -163,7 +163,7 @@ export function KidsPage() {
                 <div className="flex h-full flex-col justify-between rounded-[18px] border border-line bg-card p-6 shadow-card transition-[transform,box-shadow] duration-300 group-hover:-translate-y-1 group-hover:shadow-float">
                   <div>
                     <p className="inline-flex items-center gap-2 font-display text-[11.5px] font-medium uppercase tracking-[0.14em] text-gold-ink">
-                      <Sparkles className="size-3.5" aria-hidden /> Kids’ quiz
+                      <Trophy className="size-3.5" aria-hidden /> Kids’ quiz
                     </p>
                     <h3 id={quiz.slug === kidsQuizzes[0].slug ? 'kids-quiz-heading' : undefined} className="mt-2.5 font-display text-[24px] font-medium tracking-[-0.02em] text-ink group-hover:text-flame-ink">
                       {quiz.title}

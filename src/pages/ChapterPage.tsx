@@ -5,7 +5,8 @@ import { type BibleBook, type BookMeta, chapterHref, loadBook, loadBooks, neighb
 import { Button } from '../components/Button'
 import { Container } from '../components/Container'
 import { EmptyState } from '../components/EmptyState'
-import { Link, navigate } from '../lib/router'
+import { usePageMeta } from '../lib/meta'
+import { Link, navigate, useLocation } from '../lib/router'
 import { useStored, write } from '../lib/storage'
 
 export function ChapterPage({ slug = '' }: { slug?: string }) {
@@ -17,6 +18,7 @@ export function ChapterPage({ slug = '' }: { slug?: string }) {
   const [error, setError] = useState('')
   const [copied, setCopied] = useState(false)
   const [size, setSize] = useStored('reader-size', 19)
+  const { hash } = useLocation()
 
   useEffect(() => {
     let alive = true
@@ -42,6 +44,16 @@ export function ChapterPage({ slug = '' }: { slug?: string }) {
 
   const nav = useMemo(() => (books && book ? neighbours(books, bookId, chapter) : {}), [books, book, bookId, chapter])
   const verses = book && !error ? book.chapters[chapter - 1] : undefined
+
+  usePageMeta({
+    title: book ? `${book.name} ${chapter} (KJV)` : 'Bible chapter',
+    description:
+      book && verses
+        ? `Read ${book.name} ${chapter} in the King James Version: ${verses.length} verses of Scripture, with cross references, commentary and study notes.`
+        : 'Read the King James Version with cross references, commentary and study notes.',
+    path: `/bible/${bookId}/${chapter}`,
+    type: 'article',
+  })
 
   const copy = async () => {
     try {
@@ -158,7 +170,7 @@ export function ChapterPage({ slug = '' }: { slug?: string }) {
 
         <article aria-label={heading} className="reading mt-10 sm:mt-12" style={{ fontSize: `${size}px` }}>
           {verses.map((text, i) => (
-            <p key={i} className="mb-4">
+            <p key={i} id={`v${i + 1}`} className={`mb-4 scroll-mt-32 ${hash === `#v${i + 1}` ? 'verse-target' : ''}`}>
               <sup className="mr-1.5 select-none align-super font-sans text-[10px] font-medium text-faint">{i + 1}</sup>
               {text}
             </p>

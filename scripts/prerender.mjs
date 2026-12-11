@@ -1,0 +1,101 @@
+// Generate useful, route-specific HTML from the same content as the client.
+// The existing React app enhances these documents; no private browser data is rendered.
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { dirname } from 'node:path'
+import ts from 'typescript'
+import { loadEnv } from 'vite'
+const site = JSON.parse(readFileSync('src/site.json', 'utf8'))
+const env = { ...loadEnv('production', process.cwd(), ''), ...process.env }
+const base = new URL(env.VITE_SITE_URL || site.origin)
+if (base.protocol !== 'https:' || base.pathname !== '/' || base.search || base.hash) throw Error('VITE_SITE_URL must be an HTTPS origin without a path, query or hash.')
+const origin=base.origin
+const read=p=>JSON.parse(readFileSync(p,'utf8'))
+const importTs=async p=>{
+ const js=ts.transpileModule(readFileSync(p,'utf8').replace(/import site from ['"]\.\/site\.json['"];?/, `const site = ${JSON.stringify(site)};`),{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText
+ return import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'))
+}
+const content=await importTs('src/content.ts')
+const plansModule=await importTs('src/plans.ts')
+const { prayers, channelSongs }=read('src/discover.json')
+const books=read('public/bible/books.json'), topics=read('public/data/topics.json')
+const bible=new Map(books.map(b=>[b.id,read(`public/bible/${b.id}.json`)]))
+const intros=read('public/study/intros.json')
+const index=read('public/study/dict/index.json')
+const letters=new Map([...new Set(Object.values(index))].map(l=>[l,read(`public/study/dict/${l}.json`)]))
+const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const link=(href,label)=>`<a class="text-flame-ink hover:underline" href="${e(href)}">${e(label)}</a>`
+const p=text=>`<p class="mt-4 text-[16px] leading-[1.8] text-body">${e(text)}</p>`
+const h=text=>`<h2 class="mt-8 font-display text-[26px] font-medium text-ink">${e(text)}</h2>`
+const list=items=>`<ul class="mt-5 grid gap-3 sm:grid-cols-2">${items.map(x=>`<li class="rounded-[12px] border border-line bg-card p-4">${link(x.href,x.title)}</li>`).join('')}</ul>`
+const paragraphs=values=>values.map(p).join('')
+const safeJson=v=>JSON.stringify(v).replace(/</g,'\\u003c')
+const template=readFileSync('dist/client/index.html','utf8')
+const publisher={ '@type':'Organization','@id':origin+'/#publisher',name:'Prayers With Promises',url:origin+'/',sameAs:[content.brand.youtube] }
+const website={ '@type':'WebSite','@id':origin+'/#website',name:site.name,alternateName:'prayerswithpromises.com',url:origin+'/',publisher:{'@id':publisher['@id']},inLanguage:'en' }
+const routes=new Map()
+const pageTitle=title=>title.includes(site.name)?title:`${title} | ${site.name}`
+function add(path,title,description,body,{type='website',noindex=false,canonical=path,video}={}){
+ if(routes.has(path))throw Error('Duplicate route: '+path)
+ const breadcrumb={'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Prayers With Promises',item:origin+'/'},...(path==='/'?[]:[{'@type':'ListItem',position:2,name:title,item:origin+canonical}])]}
+ const graph=[publisher,website,breadcrumb]
+ if(type==='article')graph.push({'@type':'Article',headline:title,description,mainEntityOfPage:origin+canonical,author:{'@id':publisher['@id']},publisher:{'@id':publisher['@id']}})
+ if(video)graph.push({'@type':'VideoObject',name:video.title,description:video.summary,uploadDate:video.uploadDate,duration:video.duration,thumbnailUrl:video.thumbnailUrl,embedUrl:`https://www.youtube.com/embed/${video.videoId}`,url:`https://www.youtube.com/watch?v=${video.videoId}`,publisher:{'@id':publisher['@id']}})
+ let html=template.replace(/<title>[\s\S]*?<\/title>/,`<title>${e(pageTitle(title))}</title>`)
+ for(const key of ['description','og:description','twitter:description'])html=html.replace(new RegExp(`<meta\\s+(?:name|property)="${key}"\\s+content="[^"]*"\\s*\\/?>(?:\\s*)`),`<meta ${key.startsWith('og:')?'property':'name'}="${key}" content="${e(description)}" />\n`)
+ for(const key of ['og:title','twitter:title'])html=html.replace(new RegExp(`<meta\\s+(?:name|property)="${key}"\\s+content="[^"]*"\\s*\\/?>`),`<meta ${key==='og:title'?'property':'name'}="${key}" content="${e(pageTitle(title))}" />`)
+ html=html.replace(/<meta name="robots"[^>]*>/,`<meta name="robots" content="${noindex?'noindex,follow':'index,follow'}" />`)
+ html=html.replace(/<link rel="canonical"[^>]*>/,`<link rel="canonical" href="${e(origin+canonical)}" />`)
+ html=html.replace(/<meta property="og:url"[^>]*>/,`<meta property="og:url" content="${e(origin+canonical)}" />`).replace(/<meta property="og:type"[^>]*>/,`<meta property="og:type" content="${type}" />`)
+ html=html.replaceAll(site.origin,origin)
+ html=html.replace(/<script type="application\/ld\+json" id="publisher-schema">[\s\S]*?<\/script>/,`<script type="application/ld+json" id="publisher-schema">${safeJson({'@context':'https://schema.org','@graph':[publisher,website]})}</script><script type="application/ld+json" data-page="schema">${safeJson({'@context':'https://schema.org','@graph':graph.slice(2)})}</script>`)
+ const markup=`<header class="border-b border-line bg-paper"><nav aria-label="Main" class="mx-auto flex max-w-[1140px] flex-wrap items-center gap-5 px-5 py-6"><a href="/" class="font-display text-[21px] font-medium text-ink">${e(site.name)}</a>${[['/prayers','Prayers'],['/songs','Songs'],['/bible','Bible'],['/quizzes','Quizzes'],['/kids','Kids'],['/about','About']].map(([href,label])=>link(href,label)).join(' ')}</nav></header><main id="main" class="mx-auto max-w-[1140px] px-5 py-14 sm:px-8"><p class="text-[12px] uppercase tracking-[0.14em] text-gold-ink">Prayers With Promises</p><h1 class="mt-3 font-display text-[44px] font-medium leading-[1.1] text-ink">${e(title)}</h1>${p(description)}${body}</main><footer class="border-t border-line px-5 py-10 text-center text-[14px] text-muted">${link(content.brand.youtube,'Prayers With Promises on YouTube')} · ${link('/read','Bible Reader')} · ${link('/about','Sources and privacy')}</footer>`
+ html=html.replace('<div id="root"></div>',`<div id="root">${markup}</div>`)
+ const out=path==='/'?'dist/client/index.html':`dist/client${decodeURIComponent(path)}.html`
+ mkdirSync(dirname(out),{recursive:true});writeFileSync(out,html)
+ routes.set(path,{title,description,noindex,canonical})
+}
+add('/','Prayers With Promises — Prayers, Songs & Bible',content.brand.description,h('A prayer for your day')+paragraphs([prayers[0].prayer])+list(prayers.map(x=>({title:x.title,href:'/prayers/'+x.slug})))+h('Malayalam Christian songs')+list(channelSongs.map(x=>({title:x.title,href:'/songs/'+x.slug})))+h('Read, learn and share')+list([{title:'Complete KJV Bible',href:'/bible'},{title:'Bible quizzes with answers',href:'/quizzes'},{title:'Bible reading plans',href:'/plans'},{title:'Free family activities',href:'/activities'}]))
+add('/prayers','Christian prayers for everyday life','Complete original prayers with Scripture, reflection and practical steps. No account or email required.',list(prayers.map(x=>({title:x.title,href:'/prayers/'+x.slug}))))
+for(const x of prayers)add('/prayers/'+x.slug,x.title,x.summary,h('Pray')+p(x.prayer)+h('Scripture to reflect on')+p(x.scripture.text)+link(`/bible/${x.scripture.book}/${x.scripture.chapter}#v${x.scripture.verse}`,x.scripture.ref+' · KJV')+p(x.reflection)+h('One small step')+p(x.practice)+h('More prayers')+list(prayers.filter(y=>y!==x).slice(0,4).map(y=>({title:y.title,href:'/prayers/'+y.slug}))),{type:'article'})
+add('/songs','Christian songs with lyrics and public-domain hymns','Malayalam lyric videos from Prayers With Promises, original Scripture reflections and complete public-domain hymn texts.',h('From our channel')+list(channelSongs.map(x=>({title:x.title,href:'/songs/'+x.slug})))+h('Public-domain hymns')+list(content.songs.map(x=>({title:x.title,href:'/songs/'+x.slug}))))
+for(const x of channelSongs)add('/songs/'+x.slug,x.title+' — Malayalam Christian song',x.summary,p(x.nativeTitle)+h('Watch the lyric video')+p('Load the video player in the interactive page, or watch directly on YouTube. The Scripture reflection below is available in full.')+link(`https://www.youtube.com/watch?v=${x.videoId}`,'Watch '+x.title+' on Prayers With Promises')+h('Read, listen, reflect')+p(x.reflection)+link(`/bible/${x.book}/${x.chapter}`,`Read ${x.book} ${x.chapter}`)+p('This is original companion reflection, not a claim about the songwriter’s intended meaning. Lyrics and recordings remain with their respective rights holders. No recording downloads are provided.')+h('Continue with a prayer')+link('/prayers/'+x.prayerSlug,prayers.find(p=>p.slug===x.prayerSlug).title),{type:'article',video:x})
+for(const x of content.songs)add('/songs/'+x.slug,x.title+' — hymn lyrics and story',`Read ${x.title} by ${x.author}, with complete hymn words, the story behind the hymn and a Bible passage.`,p(`${x.author} · ${x.year}`)+x.verses.map(v=>p(v.replaceAll('\n',' '))+(x.refrain?p(x.refrain):'')).join('')+h('The story behind the hymn')+paragraphs(Array.isArray(x.story)?x.story:[x.story])+link(x.scripture.href,x.scripture.ref),{type:'article'})
+add('/quizzes','Bible quizzes with answers and Scripture references','Free Bible quizzes for adults, families and children. Play without signup and explore the Bible reference behind every answer.',list(content.quizzes.map(x=>({title:x.title,href:'/quizzes/'+x.slug}))))
+for(const x of content.quizzes)add('/quizzes/'+x.slug,x.title+' — Bible quiz with answers',x.blurb,x.questions.map((q,i)=>h(`${i+1}. ${q.q}`)+p(q.options.join(' · '))+`<details class="mt-3 rounded-[12px] border border-line p-4"><summary>Show answer and Scripture reference</summary>${p(q.options[q.answer]+' — '+q.ref)}${q.note?p(q.note):''}</details>`).join(''),{type:'article'})
+add('/devotions','Short Christian devotions with Scripture and prayer','Read seven complete devotions with Bible passages, reflection, prayer and a daily practice.',list(content.devotions.map(x=>({title:x.title,href:'/devotions/'+x.slug}))))
+for(const x of content.devotions)add('/devotions/'+x.slug,x.title,x.body[0].slice(0,155),p(x.scripture.text)+link(x.scripture.href,x.scripture.ref)+paragraphs(x.body)+h('Prayer')+p(x.prayer)+h('Today’s practice')+p(x.practise),{type:'article'})
+add('/kids','Bible stories and memory verses for children','Read Bible stories with scenes, memory verses, wonder questions and prayers. Free without login.',list(content.stories.map(x=>({title:x.title,href:'/kids/'+x.slug})))+link('/activities','Free printable family activities')+'<section id="memory-verses">'+h('Memory verses')+content.memoryVerses.map(v=>p(v.text)+link(v.href,v.ref)).join('')+'</section>')
+for(const x of content.stories)add('/kids/'+x.slug,x.title,`Read ${x.title} together, with a memory verse, question and prayer.`,x.scenes.map(s=>h(s.title)+p(s.text)).join('')+h('Memory verse')+p(x.memoryVerse.text)+link(x.memoryVerse.href,x.memoryVerse.ref)+h('Wonder together')+p(x.wonder)+h('Prayer')+p(x.prayer),{type:'article'})
+add('/plans','Free Bible reading plans','Eight KJV Bible plans, from seven days of hope to the Bible in a year. Read every day without an account.',list(plansModule.plans.map(x=>({title:x.title,href:'/plans/'+x.slug}))))
+for(const x of plansModule.plans){const days=plansModule.buildPlan(x,books);add('/plans/'+x.slug,x.title,x.blurb,p(x.intro)+p(x.commitment)+days.map(day=>h('Day '+day.day)+list(day.readings.map(r=>({title:`${bible.get(r.book).name} ${r.from}${r.to!==r.from?'–'+r.to:''}`,href:`/bible/${r.book}/${r.from}`})))).join(''),{type:'article'})}
+add('/bible','Read the complete King James Bible','All 66 books and 1,189 chapters of the KJV Bible, available freely without login.',list(books.map(x=>({title:x.name,href:`/bible/${x.id}/1` }))))
+add('/read','Bible Reader','Read the King James Bible with private highlights, bookmarks and notes. Progress stays on this device without login.',list(books.map(x=>({title:x.name,href:`/read/${x.id}/1`}))))
+add('/books','Books of the Bible — guides and chapters','Explore the setting and themes of all 66 Bible books and read every chapter.',list(books.map(x=>({title:x.name,href:'/books/'+x.id}))))
+for(const book of books){
+ const data=bible.get(book.id),intro=intros[book.id]
+ const guide=intro?Object.entries(intro).filter(([k,v])=>['overview','themes','setting','author','date','genre'].includes(k)).map(([k,v])=>h(k.charAt(0).toUpperCase()+k.slice(1))+p(Array.isArray(v)?v.join('; '):v)).join(''):''
+ add('/books/'+book.id,book.name+' — book guide and chapters',`Explore ${book.name} and read all ${book.chapters.length} chapters in the King James Version.`,guide+list(book.chapters.map((_,i)=>({title:`${book.name} ${i+1}`,href:`/bible/${book.id}/${i+1}`}))))
+ for(let i=0;i<data.chapters.length;i++){
+  const path=`/bible/${book.id}/${i+1}`,title=`${book.name} ${i+1} — King James Version`
+  const body=data.chapters[i].map((v,n)=>`<p id="v${n+1}" class="reading-sm mt-4 text-[20px] leading-[1.8] text-ink"><sup>${n+1}</sup> ${e(v)}</p>`).join('')+h('Continue reading')+list([{title:'Book guide',href:'/books/'+book.id},...(i>0?[{title:'Previous chapter',href:`/bible/${book.id}/${i}`}]:[]),...(i+1<data.chapters.length?[{title:'Next chapter',href:`/bible/${book.id}/${i+2}`}]:[])])
+  add(path,title,`Read ${book.name} ${i+1} in full in the KJV Bible. ${data.chapters[i].length} verses with chapter navigation and study links.`,body)
+  add(`/read/${book.id}/${i+1}`,title,`Read ${book.name} ${i+1} with notes and highlights in the Bible Reader.`,body,{canonical:path})
+ }
+}
+add('/topics','Bible verses by topic','Explore 44 Bible topics, with complete KJV passages and links to the surrounding chapters.',list(topics.map(x=>({title:x.title,href:'/topics/'+x.slug}))))
+for(const x of topics)add('/topics/'+x.slug,'Bible verses about '+x.title,x.intro,x.refs.map(r=>{const b=bible.get(r.book);const end=r.to??r.from;return h(`${b.name} ${r.chapter}:${r.from}${end!==r.from?'–'+end:''}`)+paragraphs(b.chapters[r.chapter-1].slice(r.from-1,end))+link(`/bible/${r.book}/${r.chapter}#v${r.from}`,'Read the chapter')}).join(''),{type:'article'})
+add('/dictionary','Easton’s Bible Dictionary','Browse 3,961 historical Bible dictionary entries, with definitions of people, places and words.',list([...letters.keys()].sort().map(l=>({title:l.toUpperCase(),href:'/dictionary#'+l})))+[...letters.keys()].sort().map(l=>`<h2 id="${e(l)}" class="mt-8 font-display text-[26px] text-ink">${e(l.toUpperCase())}</h2>`+list(Object.keys(index).filter(term=>index[term]===l).map(term=>({title:term,href:'/dictionary/'+encodeURIComponent(term)})))).join(''))
+for(const [slug,letter] of Object.entries(index)){
+ const entry=Object.values(letters.get(letter)).find(x=>x.term.toLowerCase()===slug.toLowerCase())
+ if(!entry)throw Error('Missing dictionary entry: '+slug)
+ add('/dictionary/'+encodeURIComponent(slug),entry.term+' — Bible dictionary',entry.body.slice(0,155),p('From Easton’s historical Bible Dictionary. Interpretations and language reflect the period of the source.')+paragraphs(entry.body.split(/\n+/))+link('/dictionary','All dictionary entries'))
+}
+add('/map','Bible map — places in Scripture','Explore biblical places and their Scripture references. The interactive map loads in your browser.',link('/books','Explore places through the Bible book guides')+link('/read','Open the reader and its map panel'))
+add('/about','About Prayers With Promises','Our Christian songs, original prayers, free Bible tools and content sources.',p('Prayers With Promises shares Malayalam and Hindi Christian songs and short prayers on YouTube. This is the official Prayers With Promises website. Our Bible Reader is part of the same free library. The Bible, prayers, quizzes, song companions and family resources are open without login.')+h('Sources and privacy')+p('Bible quotations use the King James Version. Hymns identify their authors. Original prayers and companion reflections are published by Prayers With Promises. Historical commentary and dictionary resources reflect their period. Read full Scripture passages in context.')+p('Reading notes and progress stay in your browser. YouTube players load when you choose to load them. There is no account registration or public prayer-request form. Contact the channel through its published contact information for corrections.')+link(content.brand.youtube,'Visit our channel'))
+add('/activities','Free family Bible activities and printables','A gratitude activity, Bible story discussions, memory verse practice and family quizzes. No email or login needed.',h('A week of noticing good gifts')+p('Read Psalm 103:1–5 together. Each day, name one gift, thank one person, and choose one act of kindness. Print this page with your browser, or save it as a PDF.')+list(['Someone who helped me','Something in the world I noticed','A skill I am learning','A meal or place I am thankful for','A difficult moment someone helped me through','Something I can share','One kindness I want to keep practising'].map((title,i)=>({title:`Day ${i+1}: ${title}`,href:'/bible/psalms/103'})))+h('One story, three questions')+p('What happened? What surprised you? What is one kind or courageous thing we can do after reading?')+list(content.stories.map(x=>({title:x.title,href:'/kids/'+x.slug}))))
+add('/404','Page not found','This page could not be found. Explore prayers, songs or the Bible.',list([{title:'Prayers',href:'/prayers'},{title:'Songs',href:'/songs'},{title:'Bible',href:'/bible'}]),{noindex:true})
+const urls=[...routes].filter(([path,r])=>!r.noindex&&r.canonical===path)
+writeFileSync('dist/client/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([path])=>`<url><loc>${e(origin+path)}</loc></url>`).join('\n')}\n</urlset>\n`)
+writeFileSync('dist/client/robots.txt',`User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`)
+writeFileSync('dist/seo-manifest.json',JSON.stringify(Object.fromEntries(routes),null,2))
+console.log(`Prerendered ${routes.size} documents; sitemap: ${urls.length} canonical public pages; origin: ${origin}`)

@@ -1,0 +1,214 @@
+{
+  "prayers": [
+    {
+      "slug": "morning-prayer",
+      "title": "Morning prayer",
+      "category": "Morning",
+      "summary": "Begin the day with gratitude and ask for wisdom for what lies ahead.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 143,
+        "verse": 8,
+        "text": "Cause me to hear thy lovingkindness in the morning; for in thee do I trust.",
+        "ref": "Psalms 143:8"
+      },
+      "prayer": "Lord, thank You for this new day. Help me receive it with gratitude rather than hurry. Guide my words, steady my thoughts, and show me one practical way to care for someone today. When plans change, help me respond with patience. Give me wisdom for my work and courage to do what is right. Amen.",
+      "reflection": "Psalm 143 is a prayer for guidance in difficulty. Its morning request invites us to begin by listening and trusting, rather than assuming that we must carry the whole day alone.",
+      "practice": "Before opening your next task, name one thing you are grateful for and one person you can encourage."
+    },
+    {
+      "slug": "evening-prayer",
+      "title": "Evening prayer before sleep",
+      "category": "Evening",
+      "summary": "Bring the unfinished day to God and make space for rest.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 4,
+        "verse": 8,
+        "text": "I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.",
+        "ref": "Psalms 4:8"
+      },
+      "prayer": "Father, I bring You the work, conversations, and worries of this day. Thank You for the kindness I received. Forgive the ways I failed to love well, and help me make things right where I can. Hold what I cannot finish tonight. Give rest to those who are weary, comfort to those who feel alone, and peace for the hours ahead. Amen.",
+      "reflection": "Psalm 4 turns from distress toward trust. The promise of rest is an invitation to place our concerns before God, not a demand that we never feel anxious or have a sleepless night.",
+      "practice": "Write down tomorrow’s first small task, then set it aside for tonight."
+    },
+    {
+      "slug": "prayer-for-peace",
+      "title": "A prayer for peace",
+      "category": "Peace",
+      "summary": "Pause with a short prayer when your thoughts feel crowded.",
+      "scripture": {
+        "book": "philippians",
+        "chapter": 4,
+        "verse": 6,
+        "text": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.",
+        "ref": "Philippians 4:6"
+      },
+      "prayer": "God of peace, You know the thoughts I struggle to quiet. Help me name what is troubling me without shame. Give me patience for this moment, wisdom for the next step, and people with whom I can share the burden. Teach me to notice what is good even in an unsettled day. Let Your peace shape the way I speak and act. Amen.",
+      "reflection": "Paul connects prayer with thanksgiving and honest requests. Read Philippians 4:4–9 for the wider passage: prayer sits beside gentleness, worthwhile thoughts, and things we put into practice.",
+      "practice": "Pause for a minute, name one concern, and choose one manageable next step."
+    },
+    {
+      "slug": "prayer-for-hope",
+      "title": "A prayer for hope in difficult times",
+      "category": "Hope",
+      "summary": "Make room for honest sorrow and a small next step in hope.",
+      "scripture": {
+        "book": "romans",
+        "chapter": 15,
+        "verse": 13,
+        "text": "Now the God of hope fill you with all joy and peace in believing.",
+        "ref": "Romans 15:13"
+      },
+      "prayer": "God of hope, meet me in the part of life that feels uncertain. I do not want to pretend that everything is easy. Help me see the good that is still possible today. Give strength to those who support me and help me accept their care. Teach me to wait with honesty, to act with courage, and to remember that I am not alone. Amen.",
+      "reflection": "Romans 15 places hope alongside endurance, encouragement, and welcome for one another. Hope is not a promise that every difficulty disappears immediately; it can grow through patient support and shared faith.",
+      "practice": "Reach out to someone you trust and tell them one specific way they could support you."
+    },
+    {
+      "slug": "prayer-of-gratitude",
+      "title": "A prayer of gratitude",
+      "category": "Gratitude",
+      "summary": "Thank God for ordinary gifts and respond with generosity.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 103,
+        "verse": 2,
+        "text": "Bless the LORD, O my soul, and forget not all his benefits.",
+        "ref": "Psalms 103:2"
+      },
+      "prayer": "Loving Father, thank You for the gifts I often pass without noticing: food, shelter, friendship, the work of others, and moments of beauty. Help gratitude make me generous rather than comfortable. Remember those who are without what they need, and show me how to share what I have. Let my thanks become kindness in action today. Amen.",
+      "reflection": "Psalm 103 remembers God’s mercy and compassion. Its invitation to remember can help us notice both the gifts we have received and the people through whom those gifts have come.",
+      "practice": "Thank one person directly and share something useful with someone who needs it."
+    },
+    {
+      "slug": "prayer-for-guidance",
+      "title": "A prayer for guidance",
+      "category": "Guidance",
+      "summary": "Ask for wisdom when a choice or responsibility feels difficult.",
+      "scripture": {
+        "book": "james",
+        "chapter": 1,
+        "verse": 5,
+        "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not.",
+        "ref": "James 1:5"
+      },
+      "prayer": "Lord, I need wisdom for the choices in front of me. Help me listen carefully, seek good counsel, and be honest about what I do not know. Keep me from choosing only what is easiest or most flattering. Give me patience to gather what I need, courage to act responsibly, and humility to change direction when I am wrong. Amen.",
+      "reflection": "James speaks about wisdom within a passage on trials and perseverance. Asking for guidance can include taking time, learning the facts, and listening to wise people; prayer need not replace thoughtful action.",
+      "practice": "Write down the choice, what you know, and one question to ask a trusted adviser."
+    },
+    {
+      "slug": "prayer-for-strength",
+      "title": "A prayer for strength",
+      "category": "Strength",
+      "summary": "Ask for steady courage and help with the work of today.",
+      "scripture": {
+        "book": "isaiah",
+        "chapter": 40,
+        "verse": 31,
+        "text": "But they that wait upon the LORD shall renew their strength.",
+        "ref": "Isaiah 40:31"
+      },
+      "prayer": "Faithful God, I feel the limits of my energy and understanding. Give me strength for what is mine to do, and humility to ask for help. Help me take a needed rest without guilt. Encourage those who care for others, work under pressure, or carry unseen burdens. Let me meet this day with a steady heart and practical kindness. Amen.",
+      "reflection": "Isaiah 40 speaks comfort to weary people and points beyond their own resources. Renewed strength can look like patience, support, or the ability to take the next small step.",
+      "practice": "Choose one essential task and one realistic opportunity to rest."
+    },
+    {
+      "slug": "prayer-for-family",
+      "title": "A prayer for family",
+      "category": "Family",
+      "summary": "Pray for patience, honest conversation, and care at home.",
+      "scripture": {
+        "book": "colossians",
+        "chapter": 3,
+        "verse": 13,
+        "text": "Forbearing one another, and forgiving one another.",
+        "ref": "Colossians 3:13"
+      },
+      "prayer": "Father, teach our family to listen before answering and to speak without cruelty. Help us care for children, honour the vulnerable, and make room for one another’s needs. Give courage for honest apologies and wisdom for healthy boundaries. Be near to those who are separated, grieving, or missing home. Let our care extend beyond our own household. Amen.",
+      "reflection": "Colossians 3 describes compassion, kindness, humility, and patience. These are practices to return to, not proof that a family will never struggle or need help from others.",
+      "practice": "Offer one specific act of care and give someone your undivided attention."
+    }
+  ],
+  "channelSongs": [
+    {
+      "slug": "aashreyam-yeshuvil-ennathinal",
+      "title": "Aashreyam Yeshuvil Ennathinal",
+      "nativeTitle": "ആശ്രയം യേശുവിലെന്നതിനാൽ",
+      "videoId": "fFNY9HPSQVc",
+      "language": "Malayalam",
+      "theme": "Trust",
+      "summary": "A devotional song about finding refuge in Jesus.",
+      "reflection": "Psalm 46 invites us to bring fear and uncertainty before God. Read the whole psalm after listening, and notice how its words move between trouble and trust.",
+      "book": "psalms",
+      "chapter": 46,
+      "prayerSlug": "prayer-for-peace",
+      "uploadDate": "2026-12-09T04:30:07-08:00",
+      "duration": "PT6M24S",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fFNY9HPSQVc/maxresdefault.jpg"
+    },
+    {
+      "slug": "njan-en-yeshuvil-aasrayikkum",
+      "title": "Njan En Yeshuvil Aasrayikkum",
+      "nativeTitle": "ഞാൻ എൻ യേശുവിൽ ആശ്രയിക്കും",
+      "videoId": "CKMArYB7ohk",
+      "language": "Malayalam",
+      "theme": "Trust",
+      "summary": "A Malayalam Christian song for a moment of worship and trust.",
+      "reflection": "Proverbs 3:5–6 invites trust alongside humility about our own understanding. After listening, consider one decision where you could ask for wise counsel.",
+      "book": "proverbs",
+      "chapter": 3,
+      "prayerSlug": "prayer-for-guidance",
+      "uploadDate": "2026-12-07T07:50:59-08:00",
+      "duration": "PT5M43S",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CKMArYB7ohk/maxresdefault.jpg"
+    },
+    {
+      "slug": "njan-ennum-sthuthikkum",
+      "title": "Njan Ennum Sthuthikkum",
+      "nativeTitle": "ഞാൻ എന്നും സ്തുതിക്കും",
+      "videoId": "9nd7PC9ftW8",
+      "language": "Malayalam",
+      "theme": "Gratitude",
+      "summary": "A Malayalam song of praise for everyday worship.",
+      "reflection": "Psalm 103 begins by remembering God’s benefits. Let this song lead into naming particular gifts and thanking the people through whom you received them.",
+      "book": "psalms",
+      "chapter": 103,
+      "prayerSlug": "prayer-of-gratitude",
+      "uploadDate": "2026-12-06T15:54:28-08:00",
+      "duration": "PT3M29S",
+      "thumbnailUrl": "https://i.ytimg.com/vi/9nd7PC9ftW8/maxresdefault.jpg"
+    },
+    {
+      "slug": "ithra-nal-rakshaka-yeshuve",
+      "title": "Ithra Nal Rakshaka Yeshuve",
+      "nativeTitle": "ഇത്രനാൾ രക്ഷക യേശുവേ",
+      "videoId": "gd0_LkfvhAs",
+      "language": "Malayalam",
+      "theme": "Gratitude",
+      "summary": "A Malayalam devotional song for reflection and thanksgiving.",
+      "reflection": "Lamentations 3:22–24 places hope within a book that speaks honestly about sorrow. Thanksgiving can acknowledge difficulty while still noticing mercy.",
+      "book": "lamentations",
+      "chapter": 3,
+      "prayerSlug": "prayer-for-hope",
+      "uploadDate": "2026-12-05T12:49:09-08:00",
+      "duration": "PT4M33S",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gd0_LkfvhAs/maxresdefault.jpg"
+    },
+    {
+      "slug": "sadhu-enne-kai-vidathe",
+      "title": "Sadhu Enne Kai Vidathe",
+      "nativeTitle": "സാധു എന്നെ കൈവിടാതെ",
+      "videoId": "A3PaBdHfNls",
+      "language": "Malayalam",
+      "theme": "Hope",
+      "summary": "A Malayalam Christian song for prayerful reflection.",
+      "reflection": "Read Hebrews 13:1–6 alongside this song. The passage joins the assurance of God’s presence with hospitality, care for others, and contentment.",
+      "book": "hebrews",
+      "chapter": 13,
+      "prayerSlug": "prayer-for-strength",
+      "uploadDate": "2026-12-04T12:19:26-08:00",
+      "duration": "PT5M36S",
+      "thumbnailUrl": "https://i.ytimg.com/vi/A3PaBdHfNls/maxresdefault.jpg"
+    }
+  ]
+}

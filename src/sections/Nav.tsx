@@ -1,23 +1,25 @@
-import { Menu } from 'lucide-react'
-import { useEffect, useState } from 'react'
+import { ChevronDown, Menu } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
 
+import { AccountControl } from '../components/AccountControl'
 import { Button } from '../components/Button'
 import { Logo } from '../components/Logo'
 import { Sheet } from '../components/Sheet'
-import { nav } from '../content'
+import { brand, nav, studyNav } from '../content'
 import { cx } from '../lib/cx'
 import { isCurrent, Link, useLocation } from '../lib/router'
 
 /*
-  Sticky top bar, matched to the reference: a 104px bar on desktop with the
-  wordmark left, the five sections centred in a grid, and two actions right.
-  It gains a paper backing and a hairline once the page scrolls. Below lg the
-  links move into a side sheet.
+  Sticky top bar. Six primary destinations fit: Read, Topics, Plans, a Study
+  menu (books, dictionary, quizzes, hymns), Devotions and Kids. Below lg the
+  links move into a side sheet with every section listed flat.
 */
 export function Nav() {
   const { path } = useLocation()
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
+  const [study, setStudy] = useState(false)
+  const studyRef = useRef<HTMLLIElement>(null)
 
   useEffect(() => {
     const on = () => setScrolled(window.scrollY > 8)
@@ -25,7 +27,32 @@ export function Nav() {
     window.addEventListener('scroll', on, { passive: true })
     return () => window.removeEventListener('scroll', on)
   }, [])
-  useEffect(() => setOpen(false), [path])
+  useEffect(() => {
+    setOpen(false)
+    setStudy(false)
+  }, [path])
+
+  useEffect(() => {
+    if (!study) return
+    const down = (e: PointerEvent) => {
+      if (!studyRef.current?.contains(e.target as Node)) setStudy(false)
+    }
+    const key = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setStudy(false)
+    }
+    document.addEventListener('pointerdown', down)
+    document.addEventListener('keydown', key)
+    return () => {
+      document.removeEventListener('pointerdown', down)
+      document.removeEventListener('keydown', key)
+    }
+  }, [study])
+
+  const linkClass =
+    'inline-flex h-10 items-center rounded-[10px] px-3.5 text-[15px] text-ink transition-colors hover:bg-ink/[0.04] focus-visible:outline-2 focus-visible:outline-flame-strong aria-[current=page]:text-flame-ink'
+
+  const mobile = [...nav.slice(0, 3), ...studyNav, ...nav.slice(3)]
+  const studyActive = studyNav.some((s) => isCurrent(s.href, path))
 
   return (
     <header
@@ -37,14 +64,44 @@ export function Nav() {
       <div className="mx-auto grid h-[76px] max-w-[1140px] grid-cols-[1fr_auto] items-center px-5 sm:px-8 lg:h-[104px] lg:grid-cols-[1fr_auto_1fr]">
         <Logo />
         <nav aria-label="Main" className="hidden lg:block">
-          <ul className="flex items-center gap-3">
-            {nav.map((n) => (
-              <li key={n.label}>
-                <Link
-                  href={n.href}
-                  aria-current={isCurrent(n.href, path) ? 'page' : undefined}
-                  className="inline-flex h-10 items-center rounded-[10px] px-3.5 text-[15px] text-ink transition-colors hover:bg-ink/[0.04] focus-visible:outline-2 focus-visible:outline-flame-strong aria-[current=page]:text-flame-ink"
-                >
+          <ul className="flex items-center gap-1">
+            {nav.slice(0, 3).map((n) => (
+              <li key={n.href}>
+                <Link href={n.href} aria-current={isCurrent(n.href, path) ? 'page' : undefined} className={linkClass}>
+                  {n.label}
+                </Link>
+              </li>
+            ))}
+            <li ref={studyRef} className="relative">
+              <button
+                type="button"
+                aria-expanded={study}
+                aria-haspopup="true"
+                onClick={() => setStudy((v) => !v)}
+                className={cx(linkClass, 'gap-1.5', studyActive && 'text-flame-ink')}
+              >
+                Study
+                <ChevronDown className={cx('size-3.5 text-faint transition-transform', study && 'rotate-180')} aria-hidden />
+              </button>
+              {study ? (
+                <div className="absolute left-1/2 top-full mt-1 w-[290px] -translate-x-1/2 rounded-[14px] border border-line bg-card p-1.5 shadow-pop">
+                  {studyNav.map((s) => (
+                    <Link
+                      key={s.href}
+                      href={s.href}
+                      aria-current={isCurrent(s.href, path) ? 'page' : undefined}
+                      className="block rounded-[9px] px-3 py-2.5 transition-colors hover:bg-wash aria-[current=page]:bg-flame-soft"
+                    >
+                      <span className="block font-display text-[14.5px] font-medium text-ink">{s.label}</span>
+                      <span className="mt-0.5 block text-[12px] text-faint">{s.blurb}</span>
+                    </Link>
+                  ))}
+                </div>
+              ) : null}
+            </li>
+            {nav.slice(3).map((n) => (
+              <li key={n.href}>
+                <Link href={n.href} aria-current={isCurrent(n.href, path) ? 'page' : undefined} className={linkClass}>
                   {n.label}
                 </Link>
               </li>
@@ -52,11 +109,9 @@ export function Nav() {
           </ul>
         </nav>
         <div className="flex items-center justify-end gap-2.5">
-          <Button href="/quizzes" variant="outline" size="md" className="max-sm:hidden">
-            Take a quiz
-          </Button>
-          <Button href="/bible/john/1" size="md" className="max-lg:hidden">
-            Start reading
+          <AccountControl />
+          <Button href={brand.youtube} size="md" className="max-lg:hidden">
+            YouTube channel
           </Button>
           <button
             type="button"
@@ -71,7 +126,7 @@ export function Nav() {
       </div>
       <Sheet open={open} onClose={() => setOpen(false)} title="Menu">
         <nav aria-label="Mobile" className="flex flex-col">
-          {nav.map((n) => (
+          {mobile.map((n) => (
             <Link
               key={n.href}
               href={n.href}
@@ -83,11 +138,15 @@ export function Nav() {
           ))}
         </nav>
         <div className="mt-auto flex flex-col gap-2 pt-8">
-          <Button href="/bible/john/1" size="lg" arrow>
-            Start reading John
+          <AccountControl />
+          <Button href="/read" size="lg" arrow>
+            Start reading
           </Button>
-          <Button href="/quizzes" size="lg" variant="outline">
-            Take a quiz
+          <Button href={brand.youtube} size="lg" variant="outline">
+            Visit our YouTube channel
+          </Button>
+          <Button href="/plans" size="lg" variant="outline">
+            Find a reading plan
           </Button>
         </div>
       </Sheet>

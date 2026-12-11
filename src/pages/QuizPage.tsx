@@ -1,4 +1,4 @@
-import { ArrowLeft, Check, Quote, RotateCcw, Sparkles, Trophy, X } from 'lucide-react'
+import { ArrowLeft, Check, Quote, RotateCcw, Trophy, X } from 'lucide-react'
 import { useState } from 'react'
 
 import { Button } from '../components/Button'
@@ -18,7 +18,7 @@ export function QuizPage({ slug }: { slug?: string }) {
     return (
       <Container className="py-24">
         <EmptyState
-          icon={<Sparkles aria-hidden />}
+          icon={<Trophy aria-hidden />}
           title="That quiz does not exist"
           body="It may have been renamed. The full list is a click away."
           action={<Button href="/quizzes">All quizzes</Button>}
@@ -158,7 +158,7 @@ function Player({ slug }: { slug: string }) {
 
       <div className="mt-8 rounded-[18px] border border-line bg-card p-6 shadow-card sm:p-9">
         <p className={`inline-flex items-center gap-2 text-[11.5px] font-medium uppercase tracking-[0.14em] ${tone.ink}`}>
-          <Sparkles className="size-3.5" aria-hidden /> {quiz.title}
+          <Trophy className="size-3.5" aria-hidden /> {quiz.title}
         </p>
         <h1 className="mt-3 text-balance font-display text-[26px] font-medium leading-[1.2] tracking-[-0.025em] text-ink sm:text-[31px]">{question.q}</h1>
 
@@ -228,7 +228,7 @@ function Player({ slug }: { slug: string }) {
       </div>
 
       <p className="mt-6 flex items-center justify-center gap-2 text-[12px] text-faint">
-        <Trophy className="size-3.5" aria-hidden /> Your best score is kept on this device only.
+        <Trophy className="size-3.5" aria-hidden /> Your best score is kept on this device, and in your account when you sign in.
       </p>
     </Container>
   )

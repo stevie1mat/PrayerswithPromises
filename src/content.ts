@@ -1,3 +1,5 @@
+import site from './site.json'
+
 /*
   Every word on the site lives here: the brand, the navigation, the verse of
   the day, reading starters, the quiz bank, the hymn library, the children's
@@ -8,20 +10,34 @@
 */
 
 export const brand = {
-  name: 'YourBible',
-  tagline: 'A lamp for your path',
-  domain: 'yourbible.church',
+  name: site.name,
+  tagline: 'Prayers, songs and Scripture',
+  domain: new URL(import.meta.env?.VITE_SITE_URL || site.origin).host,
+  publisher: site.name,
+  youtube: site.youtube,
+  readerName: site.readerName,
   blurb: 'A quiet place to read Scripture, learn the old songs, test what you know and share the stories with the children in your life.',
   description:
-    'YourBible is a free reading room for the Bible: the whole King James Version, quizzes, public-domain hymns, devotions and a children’s corner.',
+    'Prayers With Promises brings complete Christian prayers, Malayalam devotional songs, the KJV Bible, reading plans, quizzes and family activities together. No login required.',
 }
 
 export const nav = [
+  { label: 'Prayers', href: '/prayers' },
+  { label: 'Songs', href: '/songs' },
   { label: 'Read', href: '/read' },
   { label: 'Quizzes', href: '/quizzes' },
-  { label: 'Songs', href: '/songs' },
   { label: 'Kids', href: '/kids' },
-  { label: 'Devotions', href: '/devotions' },
+]
+
+/** The study menu in the top bar and the last links in the mobile sheet. */
+export const studyNav = [
+  { label: 'Books of the Bible', href: '/books', blurb: 'A guide to all 66 books' },
+  { label: 'Bible dictionary', href: '/dictionary', blurb: '3,961 entries, A to Z' },
+  { label: 'Bible map', href: '/map', blurb: '1,099 places on one map' },
+  { label: 'Reading plans', href: '/plans', blurb: 'Eight plans, with progress on this device' },
+  { label: 'Devotions', href: '/devotions', blurb: 'Scripture, reflection, prayer and practice' },
+  { label: 'Family activities', href: '/activities', blurb: 'Free activities to read and print' },
+  { label: 'About the channel', href: '/about', blurb: 'Our channel, Bible Reader and free resources' },
 ]
 
 export const footer = {
@@ -32,35 +48,38 @@ export const footer = {
       title: 'Read',
       links: [
         { label: 'The whole Bible', href: '/bible' },
-        { label: 'Old Testament', href: '/bible#old-testament' },
-        { label: 'New Testament', href: '/bible#new-testament' },
+        { label: 'Books of the Bible', href: '/books' },
+        { label: 'Bible dictionary', href: '/dictionary' },
+        { label: 'Bible map', href: '/map' },
         { label: 'Where to start', href: '/bible#start-here' },
+      ],
+    },
+    {
+      title: 'Study',
+      links: [
+        { label: 'Bible verses by topic', href: '/topics' },
+        { label: 'Reading plans', href: '/plans' },
+        { label: 'Devotions', href: '/devotions' },
+        { label: 'Quizzes', href: '/quizzes' },
       ],
     },
     {
       title: 'Explore',
       links: [
-        { label: 'Quizzes', href: '/quizzes' },
-        { label: 'Hymns', href: '/songs' },
-        { label: 'Devotions', href: '/devotions' },
-        { label: 'Memory verses', href: '/kids#memory-verses' },
-      ],
-    },
-    {
-      title: 'For families',
-      links: [
         { label: 'Kids’ Bible stories', href: '/kids' },
         { label: 'Kids’ quiz', href: '/quizzes?category=Kids' },
-        { label: 'Songs to sing together', href: '/songs' },
-        { label: 'Be still, and know', href: '/devotions/be-still' },
+        { label: 'Songs and hymns', href: '/songs' },
+        { label: 'Prayers', href: '/prayers' },
+        { label: 'Family activities', href: '/activities' },
+        { label: 'About Prayers With Promises', href: '/about' },
       ],
     },
   ],
   newsletter: {
-    title: 'The weekly lamp',
-    body: 'One psalm, one hymn and one good question, sent each Sunday morning.',
+    title: 'Your next quiet moment',
+    body: 'Explore a prayer, continue your reading, or save something for later. Everything is open without an account.',
   },
-  legal: 'Scripture from the King James Version, in the public domain. Hymns and prayers likewise.',
+  legal: 'Scripture: King James Version. Hymn sources are noted on each page. Original prayers and reflections: Prayers With Promises.',
 }
 
 export const images = {

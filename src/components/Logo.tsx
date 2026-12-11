@@ -2,7 +2,7 @@ import { brand } from '../content'
 import { cx } from '../lib/cx'
 import { Link } from '../lib/router'
 
-/* The YourBible mark: a shallow oil lamp with a small gold flame. */
+/* The Prayers With Promises mark: a shallow oil lamp with a small gold flame. */
 export function Mark({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 32" className={cx('size-8', className)} aria-hidden>
@@ -31,8 +31,8 @@ export function Logo({ className, tone = 'ink' }: { className?: string; tone?: '
       aria-label={`${brand.name} home`}
     >
       <Mark />
-      <span className={cx('font-display text-[21px] font-medium tracking-[-0.02em]', tone === 'ink' ? 'text-ink' : 'text-on-dark')}>
-        {brand.name}
+      <span className={cx('font-display text-[21px] font-medium leading-tight tracking-[-0.02em]', tone === 'ink' ? 'text-ink' : 'text-on-dark')}>
+        Prayers With<br />Promises
       </span>
     </Link>
   )
