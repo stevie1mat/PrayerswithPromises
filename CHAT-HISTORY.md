@@ -2,6 +2,35 @@
 
 Saved December 10, 2026. Workspace: `/Users/stevenmathew/Downloads/Lampstand`.
 
+## Channel songs connected and deployed — December 11, 2026
+
+Refreshed the public uploads playlist (255 uploads). Connected all 82 identified
+song uploads to 72 song destinations; 173 prayer, Scripture, message and other
+non-song uploads are excluded. Added 35 watch companions where no confident
+lyric match existed. Clips and full recordings share destinations. Existing
+hymn/channel URLs remain. The upload Thedi Vanno has a conflicting description
+and is kept video-only rather than matched to unrelated lyrics.
+
+Added `/songs/channel`, click-to-load YouTube players, direct channel-video
+links, supplied publication dates and VideoObject metadata. No YouTube metadata,
+comments, playlists or account settings were changed. No media was downloaded.
+Mapping: src/channel-song-links.json. Audit: channel-audit/song-links/MATCHES.md.
+Re-import applies mapping via npm run import:songs; npm run link:channel-songs
+applies the current reviewed mapping alone.
+
+Build/typecheck passed; all 2,132 archive/companion song pages passed supplied
+text checks, all 82 mappings passed destination/video-schema checks, and all
+8,748 HTML documents passed SEO/link checks (7,558 canonical sitemap URLs).
+The local Cloudflare preview failed with an esbuild spawn EBADF error. Earlier
+static Brave checks covered language search/navigation/mobile layout; those do
+not verify the Cloudflare runtime. The user said to deploy and leave live
+checking to them; no post-deployment public checks or real sign-in tests ran.
+
+Deployed successfully using the existing generated Worker config. Current
+Worker version: bd5de1cf-1785-4fc9-b7c5-976666a669b6. This supersedes local-only
+song status below. Previous initial song deployment:
+39697e21-9a9a-415b-aebb-7f98a0f26a74.
+
 ## Song language SEO pages — December 11, 2026 (local)
 
 Added `/songs/malayalam`, `/songs/english` and `/songs/hindi`, with searchable,
