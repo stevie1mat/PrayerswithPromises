@@ -5,7 +5,8 @@ import { Badge } from '../components/Badge'
 import { Chip } from '../components/Chip'
 import { Container } from '../components/Container'
 import { EmptyState } from '../components/EmptyState'
-import { quizCategories, quizzes, toneClasses } from '../content'
+import { quizCategories, toneClasses } from '../content'
+import { quizCards } from '../library'
 import type { QuizCategory } from '../content'
 import { Link, useLocation } from '../lib/router'
 
@@ -35,7 +36,7 @@ export function QuizzesPage() {
 
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase()
-    return quizzes.filter((quiz) => (category === 'All' || quiz.category === category) && (!q || quiz.title.toLowerCase().includes(q) || quiz.blurb.toLowerCase().includes(q)))
+    return quizCards.filter((quiz) => (category === 'All' || quiz.category === category) && (!q || quiz.title.toLowerCase().includes(q) || quiz.blurb.toLowerCase().includes(q)))
   }, [category, query])
 
   return (
@@ -50,8 +51,9 @@ export function QuizzesPage() {
               <span className="italic text-flame-ink">quizzes for grades.</span>
             </h1>
             <p className="text-[15.5px] leading-[1.7] text-muted">
-              Short rounds on the Gospels, the kings, the psalms and the hymns. Every answer points back to the verse it
-              came from. {quizzes.reduce((n, q) => n + q.questions.length, 0)} questions in all.
+              Short rounds on the Gospels, the kings, the psalms and the hymns, plus book-by-book quizzes from our
+              original archive. Most answers point back to the verse they came from.{" "}
+              {quizCards.reduce((n, q) => n + q.count, 0).toLocaleString('en-GB')} questions in all.
             </p>
           </div>
         </Container>
@@ -60,11 +62,11 @@ export function QuizzesPage() {
       <Container className="pt-10">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex flex-wrap gap-2">
-            <Chip active={category === 'All'} onClick={() => setCategory('All')} count={quizzes.length}>
+            <Chip active={category === 'All'} onClick={() => setCategory('All')} count={quizCards.length}>
               All
             </Chip>
             {quizCategories.map((c) => (
-              <Chip key={c} active={category === c} onClick={() => setCategory(c)} count={quizzes.filter((q) => q.category === c).length}>
+              <Chip key={c} active={category === c} onClick={() => setCategory(c)} count={quizCards.filter((q) => q.category === c).length}>
                 {c}
               </Chip>
             ))}
@@ -119,7 +121,7 @@ export function QuizzesPage() {
                       <h2 className="font-display text-[22px] font-medium leading-[1.15] tracking-[-0.02em] text-ink group-hover:text-flame-ink">{quiz.title}</h2>
                       <p className="mt-2 flex-1 text-[14px] leading-relaxed text-muted">{quiz.blurb}</p>
                       <div className="mt-5 flex items-center justify-between border-t border-line pt-3 text-[12.5px] text-faint">
-                        <span>{quiz.questions.length} questions</span>
+                        <span>{quiz.count} questions</span>
                         <span className="inline-flex items-center gap-1.5">
                           <Clock className="size-3.5" aria-hidden /> {quiz.minutes} min
                         </span>
@@ -142,7 +144,7 @@ export function QuizzesPage() {
               Read the Bible
             </Link>
             <Badge tone="flame" className="h-10 rounded-[8px] px-3">
-              {quizzes.length} quizzes
+              {quizCards.length} quizzes
             </Badge>
           </div>
         </div>

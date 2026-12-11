@@ -1,4 +1,6 @@
 import { Hono } from 'hono'
+import site from '../site.json'
+import { canonicalRedirect } from './canonical'
 
 import { currentUser, googleCallback, googleConfigured, logout, sessionInfo, startGoogle } from './auth'
 import { PayloadError, StorageUnavailable, accountState, readItems, saveItems } from './records'
@@ -37,6 +39,18 @@ app.use('*', async (c, next) => {
       "frame-ancestors 'none'",
     ].join('; '))
   }
+})
+
+// All public variants use the same HTTPS origin for crawl signals and cookies.
+app.use('*', async (c, next) => {
+  if (import.meta.env.PROD) {
+    const target = canonicalRedirect(c.req.url, site.origin, [
+      'www.prayerswithpromises.com',
+      'prayers-with-promises.prayers-with-promises.workers.dev',
+    ])
+    if (target) return c.redirect(target, 308)
+  }
+  await next()
 })
 
 function unavailable(c: Parameters<typeof noStore>[0], error = 'Account storage is not available yet. Your progress stays on this device.') {

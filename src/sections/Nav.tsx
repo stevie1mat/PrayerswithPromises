@@ -110,8 +110,8 @@ export function Nav() {
         </nav>
         <div className="flex items-center justify-end gap-2.5">
           <AccountControl />
-          <Button href={brand.youtube} size="md" className="max-lg:hidden">
-            YouTube channel
+          <Button href="/read" size="md" className="max-lg:hidden">
+            Read Bible
           </Button>
           <button
             type="button"

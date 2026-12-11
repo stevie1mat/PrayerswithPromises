@@ -1,0 +1,46 @@
+[
+  {
+    "url": "https://prayerswithpromises.com",
+    "status": "200",
+    "location": [],
+    "canonical": [
+      "https://prayerswithpromises.com/"
+    ],
+    "robotsHeader": []
+  },
+  {
+    "url": "https://www.prayerswithpromises.com",
+    "status": "200",
+    "location": [],
+    "canonical": [
+      "https://prayerswithpromises.com/"
+    ],
+    "robotsHeader": []
+  },
+  {
+    "url": "http://prayerswithpromises.com",
+    "status": "200",
+    "location": [],
+    "canonical": [
+      "https://prayerswithpromises.com/"
+    ],
+    "robotsHeader": []
+  },
+  {
+    "url": "https://prayers-with-promises.prayers-with-promises.workers.dev",
+    "status": "200",
+    "location": [],
+    "canonical": [
+      "https://prayerswithpromises.com/"
+    ],
+    "robotsHeader": []
+  },
+  {
+    "url": "/robots.txt",
+    "content": "User-agent: *\nAllow: /\n\nSitemap: https://prayerswithpromises.com/sitemap.xml\n"
+  },
+  {
+    "url": "/sitemap.xml",
+    "count": 5332
+  }
+]

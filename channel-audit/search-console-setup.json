@@ -1,0 +1,26 @@
+{
+  "property": "sc-domain:prayerswithpromises.com",
+  "sitemap": "https://prayerswithpromises.com/sitemap.xml",
+  "sitemapStatus": "Success",
+  "discoveredPages": 5332,
+  "discoveredVideos": 0,
+  "indexingRequestsAccepted": [
+    "https://prayerswithpromises.com/",
+    "https://prayerswithpromises.com/prayers",
+    "https://prayerswithpromises.com/songs"
+  ],
+  "indexingStatusAtInspection": "Not indexed yet; requests accepted, not an indexing guarantee",
+  "manualActions": "No issues detected",
+  "securityIssues": "No issues detected",
+  "temporaryRemovals": "No requests submitted in the last 6 months",
+  "performanceAndCoreWebVitals": "Processing / insufficient data for newly added property",
+  "deploymentVersion": "f3395e79-d116-4b70-8a2b-66562f10ab75",
+  "redirects": "HTTP, www and main workers.dev alias -> canonical HTTPS origin, status 308",
+  "tests": {
+    "redirectCases": 10,
+    "liveResponseCases": 10,
+    "generatedHtmlDocuments": 6522,
+    "sitemapUrls": 5332
+  },
+  "realAccountSignInTestPerformed": false
+}

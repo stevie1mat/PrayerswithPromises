@@ -1,9 +1,11 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "course-platform",
+  "name": "prayers-with-promises",
   "account_id": "3a667cbfe741f60be69a21d1fed5e4a0",
   "main": "src/worker/index.ts",
   "compatibility_date": "2026-09-29",
+  "workers_dev": true,
+  "preview_urls": false,
   "assets": {
     "binding": "ASSETS",
     "not_found_handling": "404-page",
@@ -11,6 +13,10 @@
     "run_worker_first": true
   },
   "observability": { "enabled": true },
+  "routes": [
+    { "pattern": "prayerswithpromises.com", "custom_domain": true },
+    { "pattern": "www.prayerswithpromises.com", "custom_domain": true }
+  ],
   "d1_databases": [
     {
       "binding": "DB",

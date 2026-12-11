@@ -1,3 +1,19 @@
+## Latest live Search Console configuration
+
+The verified `prayerswithpromises.com` Domain property now has the canonical
+sitemap submitted and processed successfully: 5,332 discovered URLs. Indexing
+requests accepted for the homepage, prayers and songs landing pages. Manual
+Actions and Security Issues report no issues; Temporary Removals has no requests.
+New-property performance/crawl/Core Web Vitals data is still processing.
+
+Approved and deployed 308 redirects consolidate HTTP, www and the temporary
+workers.dev hostname onto https://prayerswithpromises.com, preserving paths and
+queries. Ten redirect regression cases and ten public live-response checks pass.
+Existing canonical tags, robots.txt sitemap reference and static public content
+remain intact. No guaranteed ranking, indexing completion or measured traffic
+improvement is claimed. Evidence: channel-audit/search-console-setup.json and
+search-console-live-redirects.json. Older findings below are historical.
+
 # Latest security-scope change
 
 At the owner's request, `/saved`, prayer/song favorites, backup downloads,

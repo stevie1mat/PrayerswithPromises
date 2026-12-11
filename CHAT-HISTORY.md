@@ -2,6 +2,110 @@
 
 Saved December 10, 2026. Workspace: `/Users/stevenmathew/Downloads/Lampstand`.
 
+## Content import from quiz-master-admin-boost — December 11, 2026
+
+User asked to import their original content from
+`https://github.com/ImageGrabber/quiz-master-admin-boost` into this site as
+useful, search-friendly pages, without changing the theme or importing the
+source app. Done locally; nothing was deployed.
+
+Imported: 1,291 playable questions in 14 new quiz pages (8 book quizzes, 6
+section quizzes), 10 new children's stories plus 5-question quizzes added to 6
+existing stories, 16 study pages and 5 Bible answer pages — 49 new canonical
+URLs, all in the sitemap. Source data lives in the git-ignored
+`.import/quiz-master-src`; `scripts/import-quizmaster.mjs` regenerates
+`src/imported/*` and `.import/manifest.json` repeatably (byte-identical on a
+second run). Full findings, duplicates, exclusions and missing data are in
+`CONTENT-IMPORT-AUDIT.md`.
+
+Key findings: the 1,111-row competition SQL holds only 149 unique questions
+(38 repeat 25–26 times); article bodies live in `src/pages/ArticleDetail.tsx`,
+not in `src/data/articles.ts`, whose bodies are placeholders; `week1.sql`,
+`luke-1-questions.sql` and the Genesis migration mark option A as correct on
+almost every row, so they were not imported; 3,000+ song records are third-party
+lyrics and were left out.
+
+New: `src/pages/StudyPages.tsx`, `src/pages/AnswerPages.tsx`,
+`src/components/ProseBlocks.tsx`, `src/library.ts`, `scripts/check-import.mjs`
+(part of `check:content`), rounds of ten in the quiz player for long quizzes,
+optional story quiz/moral/paragraphs fields in the `Story` type.
+
+Verified: typecheck, build (6,569 documents, 5,379 sitemap URLs), content,
+SEO, security and redirect checks pass; 49 imported routes confirmed in the
+build; 404 for unknown quiz/study/answer slugs on a local Worker preview; quiz
+answer feedback and a story quiz work without login; desktop and mobile
+screenshots in `seo-evidence/import-*.png`. Not done: deployment, DNS, Google
+publishing, real sign-in.
+
+## Channel website update — started December 11, 2026 (not finished)
+
+User asked to make `https://prayerswithpromises.com` the first channel website
+link, and to audit every video and Short for old website names and promo links.
+
+Done and verified: the channel profile. Studio now has one link, title
+"Prayers With Promises", URL `https://prayerswithpromises.com`, and the
+channel description ends with a sentence naming the site. The public About page
+shows the new description and the link.
+
+Backup and plan: `channel-audit/website-audit/public-backup.json` (254 public
+uploads with original titles and descriptions), `plan.json`, `CHECKLIST.md` and
+`AUDIT.md`. Scripts: `scripts/audit-channel-public.mjs`,
+`scripts/plan-channel-edits.mjs`, `scripts/write-channel-audit.mjs`. They read
+public data only and write nothing to YouTube.
+
+Not done: no video or Short description was saved. The browser path that opens
+a video editor worked once, but direct editor URLs and some page scripts were
+refused by the local browser guard mid-session, so the per-upload edits did not
+start. Upload defaults and pinned comments are unchanged.
+
+Found in descriptions: `biblequizcompetition.com` (38), `phinstudio.com` (52),
+`thegospelwords.com` (13), Instagram `dailypicturebibleverses` (34), plus
+source/credit links to `cherrydove.blogspot.com`, `thegospelwords.com` article
+pages and original-video links. The plan removes the three promo domains, keeps
+credits, and flags the Instagram links for a decision.
+
+## Search Console setup and SEO redirects — latest
+
+User: “its verified and opened in the brave broswser set it up properly for maximum seo”.
+
+Inspected only the verified Domain property `prayerswithpromises.com` in Brave.
+Submitted the live sitemap; the initial list briefly said couldn't fetch, then
+its details showed processed successfully. After a full browser refresh the
+list confirms **Success** with **5,332 discovered pages**. Google accepted
+indexing requests for the homepage, prayers landing page and songs landing page.
+These requests are not proof of indexing or rankings. Manual-action and security
+reports both show no issues; no temporary removal requests exist. Performance,
+Core Web Vitals and crawling data are still processing for this new property.
+
+Found public HTTP/www/workers.dev copies returning 200 despite correct canonical
+links. Prepared a 308 redirect fix and 10 regression cases. AGENTS.md's explicit
+public-deployment approval rule was honored: user answered “Yes, publish the
+redirects”. Deployed Worker version `f3395e79-d116-4b70-8a2b-66562f10ab75`.
+HTTP, www and main workers.dev now redirect to the HTTPS apex, retaining paths
+and queries. Both custom domains are active. Build, typecheck, content, security
+and SEO checks pass, plus 10 redirect cases and 10 public live checks. No UI/theme
+change, real-account sign-in test or Google OAuth production publishing occurred.
+
+Recorded setup evidence in channel-audit/search-console-setup.json,
+search-console-sitemap-confirmation.json and search-console-live-redirects.json.
+The earlier domain-attachment/HTTPS-unfinished notes below are now superseded.
+
+## Latest hosting status
+
+User authorized Cloudflare hosting. Worker `prayers-with-promises` is deployed
+at https://prayers-with-promises.prayers-with-promises.workers.dev with remote
+D1 and the three production secrets. Public content/API checks passed; no new
+real-account sign-in test was run. See AGENTS.md for build/deployment details.
+
+The domain was added to Cloudflare Free and its original DNS records imported.
+The user took over the Hostinger nameserver change. Their screenshot shows
+Cloudflare activated; a read-only public check confirms christina/finley
+Cloudflare nameservers. HTTPS on the custom domain still fails. Custom-domain
+routes and SITE_ORIGIN are prepared locally but not yet deployed: connecting
+prayerswithpromises.com and www to the Worker remains unfinished. Use Brave
+for all browser work; Wrangler initially opened the system default browser and
+was corrected to Brave. Historical no-deployment statements are superseded.
+
 ## Latest service configuration and scope correction
 
 December 10, 2026: the user requested creation/configuration of D1 and Google

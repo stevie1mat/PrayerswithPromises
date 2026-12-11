@@ -6,13 +6,18 @@ import { Container } from '../components/Container'
 import { EmptyState } from '../components/EmptyState'
 import { Progress } from '../components/Progress'
 import { Link } from '../lib/router'
-import { quizBySlug, quizzes, toneClasses } from '../content'
+import { quizBySlug, toneClasses } from '../content'
+import { importedQuizBySlug } from '../imported/quiz-bank'
+import { quizCards } from '../library'
 import { read, write } from '../lib/storage'
 
 type Best = { score: number; total: number }
 
+/** Long quizzes are played in rounds so one sitting stays reasonable. */
+const ROUND = 10
+
 export function QuizPage({ slug }: { slug?: string }) {
-  const quiz = slug ? quizBySlug(slug) : undefined
+  const quiz = slug ? (quizBySlug(slug) ?? importedQuizBySlug(slug)) : undefined
 
   if (!quiz) {
     return (
@@ -31,45 +36,64 @@ export function QuizPage({ slug }: { slug?: string }) {
 }
 
 function Player({ slug }: { slug: string }) {
-  const quiz = quizBySlug(slug)!
+  const quiz = (quizBySlug(slug) ?? importedQuizBySlug(slug))!
+  const total = quiz.questions.length
+  const roundSize = total > ROUND ? ROUND : total
+  const roundCount = Math.ceil(total / roundSize)
+  const imported = Boolean(importedQuizBySlug(slug)) && !quizBySlug(slug)
+
+  const [round, setRound] = useState(0)
+  const start = round * roundSize
+  const items = quiz.questions.slice(start, start + roundSize)
+  const bestKey = roundCount > 1 ? `quiz-best:${quiz.slug}:${round + 1}` : `quiz-best:${quiz.slug}`
+  const [best, setBest] = useState<Best | null>(() => read<Best | null>(bestKey, null))
+
   const [answers, setAnswers] = useState<(number | null)[]>(() => quiz.questions.map(() => null))
   const [index, setIndex] = useState(0)
   const [finished, setFinished] = useState(false)
-  const [best, setBest] = useState<Best | null>(() => read<Best | null>(`quiz-best:${quiz.slug}`, null))
 
-  const question = quiz.questions[index]
-  const chosen = answers[index]
+  const question = items[index]
+  const chosen = answers[start + index]
   const answered = chosen !== null
   const correct = chosen === question.answer
-  const score = answers.filter((a, i) => a === quiz.questions[i].answer).length
+  const score = items.filter((_, i) => answers[start + i] === items[i].answer).length
   const tone = toneClasses[quiz.tone]
+  const minutes = roundCount > 1 ? Math.max(1, Math.round(items.length * 0.5)) : quiz.minutes
 
   const choose = (option: number) => {
     if (answered) return
-    setAnswers((prev) => prev.map((a, i) => (i === index ? option : a)))
+    setAnswers((prev) => prev.map((a, i) => (i === start + index ? option : a)))
+  }
+
+  const goRound = (next: number) => {
+    const key = roundCount > 1 ? `quiz-best:${quiz.slug}:${next + 1}` : `quiz-best:${quiz.slug}`
+    setRound(next)
+    setIndex(0)
+    setFinished(false)
+    setBest(read<Best | null>(key, null))
   }
 
   const next = () => {
-    if (index < quiz.questions.length - 1) {
+    if (index < items.length - 1) {
       setIndex(index + 1)
       return
     }
     setFinished(true)
     if (!best || score > best.score) {
-      const value = { score, total: quiz.questions.length }
-      write(`quiz-best:${quiz.slug}`, value)
+      const value = { score, total: items.length }
+      write(bestKey, value)
       setBest(value)
     }
   }
 
   const restart = () => {
-    setAnswers(quiz.questions.map(() => null))
+    setAnswers((prev) => prev.map((a, i) => (i >= start && i < start + items.length ? null : a)))
     setIndex(0)
     setFinished(false)
   }
 
   if (finished) {
-    const pct = Math.round((score / quiz.questions.length) * 100)
+    const pct = Math.round((score / items.length) * 100)
     const verdict =
       pct === 100
         ? 'Perfect. You know this one cold.'
@@ -78,16 +102,19 @@ function Player({ slug }: { slug: string }) {
           : pct >= 50
             ? 'A good start. The references below will fill in the gaps.'
             : 'Plenty to discover. Read the passages and come back — this is not an exam.'
-    const nextQuiz = quizzes[(quizzes.findIndex((q) => q.slug === quiz.slug) + 1) % quizzes.length]
+    const order = quizCards.findIndex((q) => q.slug === quiz.slug)
+    const nextQuiz = quizCards[(order + 1) % quizCards.length]
+    const moreRounds = round < roundCount - 1
 
     return (
       <Container className="max-w-[760px] py-14 sm:py-20">
         <div className="overflow-hidden rounded-[20px] border border-line bg-card shadow-card">
           <div className={`px-6 py-10 text-center sm:px-10 ${tone.panel}`}>
-            <ScoreRing score={score} total={quiz.questions.length} ink={tone.ink} />
+            <ScoreRing score={score} total={items.length} ink={tone.ink} />
             <h1 className="mt-5 font-display text-[30px] font-medium tracking-[-0.03em] text-ink sm:text-[36px]">{verdict}</h1>
             <p className="mt-1.5 text-[14px] text-body/70">
-              {quiz.title} · {score} of {quiz.questions.length} correct
+              {quiz.title}
+              {roundCount > 1 ? ` · round ${round + 1} of ${roundCount}` : ''} · {score} of {items.length} correct
               {best ? ` · best ${best.score}/${best.total}` : ''}
             </p>
           </div>
@@ -95,8 +122,8 @@ function Player({ slug }: { slug: string }) {
           <div className="p-6 sm:p-8">
             <h2 className="font-display text-[13px] font-medium uppercase tracking-[0.14em] text-faint">Your answers</h2>
             <ol className="mt-4 flex flex-col divide-y divide-line">
-              {quiz.questions.map((q, i) => {
-                const given = answers[i]
+              {items.map((q, i) => {
+                const given = answers[start + i]
                 const right = given === q.answer
                 return (
                   <li key={q.q} className="flex gap-3 py-3.5">
@@ -105,12 +132,11 @@ function Player({ slug }: { slug: string }) {
                     </span>
                     <span className="min-w-0">
                       <span className="block text-[14.5px] font-medium text-ink">{q.q}</span>
-                      {!right && given !== null ? (
-                        <span className="mt-0.5 block text-[13px] text-bad">You said: {q.options[given]}</span>
-                      ) : null}
+                      {!right && given !== null ? <span className="mt-0.5 block text-[13px] text-bad">You said: {q.options[given]}</span> : null}
                       <span className="mt-0.5 block text-[13px] text-muted">
-                        Answer: {q.options[q.answer]} <span className="text-faint">· {q.ref}</span>
+                        Answer: {q.options[q.answer]} {q.ref ? <span className="text-faint">· {q.ref}</span> : null}
                       </span>
+                      {q.note ? <span className="mt-0.5 block text-[13px] leading-relaxed text-muted">{q.note}</span> : null}
                     </span>
                   </li>
                 )
@@ -118,6 +144,11 @@ function Player({ slug }: { slug: string }) {
             </ol>
 
             <div className="mt-6 flex flex-wrap gap-2.5">
+              {moreRounds ? (
+                <Button onClick={() => goRound(round + 1)} arrow>
+                  Round {round + 2}
+                </Button>
+              ) : null}
               <Button onClick={restart} icon={<RotateCcw className="size-4" aria-hidden />}>
                 Try again
               </Button>
@@ -146,13 +177,35 @@ function Player({ slug }: { slug: string }) {
         </p>
       </div>
 
+      {roundCount > 1 ? (
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-[12px] border border-line bg-wash px-4 py-3">
+          <p className="text-[12.5px] text-muted">
+            Round {round + 1} of {roundCount} · questions {start + 1}–{start + items.length} of {total}
+          </p>
+          <label className="inline-flex items-center gap-2 text-[12.5px] text-muted">
+            <span>Jump to</span>
+            <select
+              value={round}
+              onChange={(e) => goRound(Number(e.target.value))}
+              className="h-9 rounded-[8px] border border-line-strong bg-card px-2 text-[13px] text-ink focus-visible:outline-2 focus-visible:outline-flame-strong"
+            >
+              {Array.from({ length: roundCount }, (_, i) => (
+                <option key={i} value={i}>
+                  Round {i + 1}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
+      ) : null}
+
       <div className="mt-6">
-        <Progress value={index + (answered ? 1 : 0)} max={quiz.questions.length} label={`Question ${index + 1} of ${quiz.questions.length}`} />
+        <Progress value={index + (answered ? 1 : 0)} max={items.length} label={`Question ${index + 1} of ${items.length}`} />
         <div className="mt-2 flex items-center justify-between text-[12.5px] text-faint">
           <span>
-            Question {index + 1} of {quiz.questions.length}
+            Question {index + 1} of {items.length}
           </span>
-          <span>{answered ? (correct ? 'Correct' : 'Not quite') : `${quiz.minutes} min`}</span>
+          <span>{answered ? (correct ? 'Correct' : 'Not quite') : `${minutes} min`}</span>
         </div>
       </div>
 
@@ -207,7 +260,7 @@ function Player({ slug }: { slug: string }) {
               <p className={`flex items-center gap-2 text-[13.5px] font-medium ${correct ? 'text-ok' : 'text-bad'}`}>
                 {correct ? <Check className="size-4" aria-hidden /> : <X className="size-4" aria-hidden />}
                 {correct ? 'That is right.' : 'Not quite.'}
-                <span className="font-normal text-muted">Reference: {question.ref}</span>
+                {question.ref ? <span className="font-normal text-muted">Reference: {question.ref}</span> : null}
               </p>
               {question.note ? (
                 <p className="mt-2 flex gap-2 text-[14px] leading-relaxed text-body">
@@ -222,10 +275,17 @@ function Player({ slug }: { slug: string }) {
         <div className="mt-6 flex items-center justify-between gap-4">
           <p className="text-[12.5px] text-faint">Choose one answer to continue.</p>
           <Button onClick={next} disabled={!answered} arrow>
-            {index === quiz.questions.length - 1 ? 'See results' : 'Next question'}
+            {index === items.length - 1 ? 'See results' : 'Next question'}
           </Button>
         </div>
       </div>
+
+      {imported ? (
+        <p className="mt-6 text-center text-[12.5px] leading-relaxed text-faint">
+          Questions and explanations come from our original Bible quiz archive. Quoted Scripture there may follow a modern
+          translation; every reference opens the King James Version.
+        </p>
+      ) : null}
 
       <p className="mt-6 flex items-center justify-center gap-2 text-[12px] text-faint">
         <Trophy className="size-3.5" aria-hidden /> Your best score is kept on this device, and in your account when you sign in.

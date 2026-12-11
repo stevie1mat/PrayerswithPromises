@@ -14,7 +14,7 @@ import { pathToFileURL } from 'node:url'
 
 const root = process.cwd()
 const wrangler = join(root, 'node_modules', 'wrangler', 'bin', 'wrangler.js')
-const config = join(root, 'dist', 'course_platform', 'wrangler.json')
+const config = join(root, 'dist', 'prayers_with_promises', 'wrangler.json')
 const state = mkdtempSync(join(tmpdir(), 'pwp-account-'))
 const logPath = join(state, 'wrangler.log')
 const b64 = (buffer) => buffer.toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
@@ -519,7 +519,7 @@ async function main() {
     })
 
     check('auth helpers fail closed when Google is not configured', async () => {
-      const mod = await import(pathToFileURL(join(root, 'dist', 'course_platform', 'index.js')).href)
+      const mod = await import(pathToFileURL(join(root, 'dist', 'prayers_with_promises', 'index.js')).href)
       const app = mod.default
       const session = await app.request('/api/auth/session', {}, {})
       assert.equal(session.status, 200)

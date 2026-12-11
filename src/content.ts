@@ -36,6 +36,8 @@ export const studyNav = [
   { label: 'Bible map', href: '/map', blurb: '1,099 places on one map' },
   { label: 'Reading plans', href: '/plans', blurb: 'Eight plans, with progress on this device' },
   { label: 'Devotions', href: '/devotions', blurb: 'Scripture, reflection, prayer and practice' },
+  { label: 'Bible studies', href: '/studies', blurb: 'Longer studies on the people and themes of Scripture' },
+  { label: 'Bible questions answered', href: '/answers', blurb: 'Short answers with the verses behind them' },
   { label: 'Family activities', href: '/activities', blurb: 'Free activities to read and print' },
   { label: 'About the channel', href: '/about', blurb: 'Our channel, Bible Reader and free resources' },
 ]
@@ -60,6 +62,8 @@ export const footer = {
         { label: 'Bible verses by topic', href: '/topics' },
         { label: 'Reading plans', href: '/plans' },
         { label: 'Devotions', href: '/devotions' },
+        { label: 'Bible studies', href: '/studies' },
+        { label: 'Bible questions answered', href: '/answers' },
         { label: 'Quizzes', href: '/quizzes' },
       ],
     },
@@ -812,6 +816,9 @@ export function songBySlug(slug: string) {
 /* Children's corner                                                   */
 /* ------------------------------------------------------------------ */
 
+/** A question in the short quiz that can close a children's story. */
+export type StoryQuizQuestion = { q: string; options: string[]; answer: number }
+
 export type Story = {
   slug: string
   title: string
@@ -819,10 +826,20 @@ export type Story = {
   scripture: string
   tone: Tone
   minutes: number
-  memoryVerse: Passage
-  scenes: { title: string; text: string }[]
-  wonder: string
-  prayer: string
+  memoryVerse?: Passage
+  /** Numbered scenes, used by the stories written for this site. */
+  scenes?: { title: string; text: string }[]
+  /** Plain paragraphs, used by imported stories that have no scene headings. */
+  paragraphs?: string[]
+  /** Further verses printed with the story. */
+  verses?: Passage[]
+  moral?: string
+  takeaways?: string[]
+  quiz?: StoryQuizQuestion[]
+  wonder?: string
+  prayer?: string
+  /** First published date, when the source records one. */
+  published?: string | null
 }
 
 export const stories: Story[] = [

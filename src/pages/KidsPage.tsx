@@ -4,7 +4,8 @@ import { useState } from 'react'
 import { Badge } from '../components/Badge'
 import { Button } from '../components/Button'
 import { Container } from '../components/Container'
-import { images, memoryVerses, quizzes, stories, toneClasses } from '../content'
+import { images, memoryVerses, quizzes, toneClasses } from '../content'
+import { storyCards } from '../library'
 import { Link } from '../lib/router'
 import { read } from '../lib/storage'
 
@@ -62,8 +63,8 @@ export function KidsPage() {
                 <span className="italic text-flame-ink">small people.</span>
               </h1>
               <p className="mt-5 max-w-[500px] text-[16px] leading-[1.7] text-body/80">
-                Eight stories from the Bible, told simply and truly. Each one takes three or four minutes to read aloud,
-                and ends with a memory verse, something to wonder about and a short prayer.
+                {storyCards.length} stories from the Bible, told simply and truly. Each one takes a few minutes to read
+                aloud, with a memory verse, a question to wonder about, and a short quiz to finish.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <Button href="#stories" size="lg" arrow>
@@ -100,11 +101,11 @@ export function KidsPage() {
               </h2>
               <p className="mt-1.5 text-[14.5px] text-muted">Start anywhere. They are not in a strict order.</p>
             </div>
-            <Badge tone="neutral">{stories.length} stories</Badge>
+            <Badge tone="neutral">{storyCards.length} stories</Badge>
           </div>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {stories.map((story, i) => {
+            {storyCards.map((story, i) => {
               const tone = toneClasses[story.tone]
               const Icon = storyIcons[i % storyIcons.length]
               return (
@@ -120,6 +121,7 @@ export function KidsPage() {
                       <h3 className="font-display text-[20px] font-medium leading-[1.2] tracking-[-0.02em] text-ink group-hover:text-flame-ink">{story.title}</h3>
                       <p className="mt-1.5 flex-1 text-[13.5px] leading-relaxed text-muted">{story.subtitle}</p>
                       <p className="mt-3 text-[11.5px] uppercase tracking-[0.1em] text-faint">{story.scripture}</p>
+                      {story.count ? <p className="mt-1 text-[11.5px] text-gold-ink">{story.count}-question quiz</p> : null}
                     </div>
                   </article>
                 </Link>

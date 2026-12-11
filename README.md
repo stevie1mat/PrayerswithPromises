@@ -119,8 +119,21 @@ Saving and signing out:
 For production, add `https://prayerswithpromises.com/api/auth/google/callback`
 to the same OAuth client, create the D1 database, set its id in
 `wrangler.jsonc`, run `npm run db:remote`, and set the three secrets with
-`wrangler secret put`. Nothing here was deployed, and real Google sign-in has
-not been verified.
+`wrangler secret put`.
+
+The current site is deployed on Cloudflare Workers at
+https://prayerswithpromises.com with remote D1 and production secrets configured.
+HTTP, www and the temporary workers.dev address redirect to the canonical HTTPS
+origin with status 308. `npm run check:redirects` verifies canonical routing.
+Deploy with Node 22.12+ using `npm run deploy`; the generated Worker config is
+`dist/prayers_with_promises/wrangler.json`. Google OAuth remains in Testing.
+Real Google sign-in succeeded locally earlier; production account sign-in has
+not been tested or approved for further testing.
+
+Search Console's verified Domain property has successfully processed the sitemap
+with 5,332 discovered URLs. Indexing requests were accepted for `/`, `/prayers`
+and `/songs`; discovery/request acceptance does not guarantee indexing or rank.
+See `channel-audit/search-console-setup.json` for verification evidence.
 
 ## The Bible text
 

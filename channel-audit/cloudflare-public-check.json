@@ -1,0 +1,48 @@
+{
+  "origin": "https://prayers-with-promises.prayers-with-promises.workers.dev",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "nosniff": true
+    },
+    {
+      "path": "/prayers",
+      "status": 200,
+      "nosniff": true
+    },
+    {
+      "path": "/read/psalms/23",
+      "status": 200,
+      "nosniff": true
+    },
+    {
+      "path": "/api/health",
+      "status": 200,
+      "nosniff": true
+    },
+    {
+      "path": "/api/auth/session",
+      "status": 200,
+      "nosniff": true,
+      "configured": true,
+      "storage": true,
+      "signedIn": false
+    },
+    {
+      "path": "/saved",
+      "status": 404,
+      "nosniff": true
+    },
+    {
+      "path": "/AGENTS.md",
+      "status": 404,
+      "nosniff": true
+    },
+    {
+      "path": "/.dev.vars",
+      "status": 404,
+      "nosniff": true
+    }
+  ]
+}

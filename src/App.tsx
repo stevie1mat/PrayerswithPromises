@@ -7,6 +7,10 @@ import { ToastProvider } from './components/Toast'
 import { brand, devotionBySlug, quizBySlug, songBySlug, storyBySlug } from './content'
 import { metaTitle, applyPageMeta, pageTitle } from './lib/meta'
 import { routeMetadata } from './lib/routeMetadata'
+import { importedQuizTitle } from './imported/quiz-meta'
+import { importedStoryTitle } from './imported/story-meta'
+import { importedStudyTitle } from './imported/studies-meta'
+import { importedAnswers } from './imported/answers'
 import discover from './discover.json'
 import { match, scrollToHash, useLocation } from './lib/router'
 import { Home } from './pages/Home'
@@ -44,6 +48,10 @@ const BookPage = page(() => import('./pages/BookPage'), 'BookPage')
 const MapPage = page(() => import('./pages/MapPage'), 'MapPage')
 const DictionaryPage = page(() => import('./pages/DictionaryPage'), 'DictionaryPage')
 const DictionaryTermPage = page(() => import('./pages/DictionaryTermPage'), 'DictionaryTermPage')
+const StudiesPage = page(() => import('./pages/StudyPages'), 'StudiesPage')
+const StudyPage = page(() => import('./pages/StudyPages'), 'StudyPage')
+const AnswersPage = page(() => import('./pages/AnswerPages'), 'AnswersPage')
+const AnswerPage = page(() => import('./pages/AnswerPages'), 'AnswerPage')
 
 /*
   The route table. Add a page with a line here and a link in `nav` or
@@ -75,11 +83,15 @@ const routes: Route[] = [
   { path: '/dictionary', title: "Easton's Bible Dictionary", render: () => <DictionaryPage /> },
   { path: '/dictionary/:term', title: 'Bible dictionary', render: (p) => <DictionaryTermPage key={p.term} slug={p.term} /> },
   { path: '/quizzes', title: 'Quizzes', render: () => <QuizzesPage /> },
-  { path: '/quizzes/:slug', title: (p) => quizBySlug(p.slug)?.title ?? null, render: (p) => <QuizPage key={p.slug} slug={p.slug} /> },
+  { path: '/quizzes/:slug', title: (p) => quizBySlug(p.slug)?.title ?? importedQuizTitle(p.slug), render: (p) => <QuizPage key={p.slug} slug={p.slug} /> },
   { path: '/songs', title: 'Hymns and songs', render: () => <SongsPage /> },
   { path: '/songs/:slug', title: (p) => discover.channelSongs.find(s => s.slug === p.slug)?.title ?? songBySlug(p.slug)?.title ?? null, render: (p) => discover.channelSongs.some(s => s.slug === p.slug) ? <ChannelSongPage key={p.slug} slug={p.slug} /> : <SongPage key={p.slug} slug={p.slug} /> },
   { path: '/kids', title: 'Kids’ corner', render: () => <KidsPage /> },
-  { path: '/kids/:slug', title: (p) => storyBySlug(p.slug)?.title ?? null, render: (p) => <StoryPage key={p.slug} slug={p.slug} /> },
+  { path: '/kids/:slug', title: (p) => storyBySlug(p.slug)?.title ?? importedStoryTitle(p.slug), render: (p) => <StoryPage key={p.slug} slug={p.slug} /> },
+  { path: '/studies', title: 'Bible studies', render: () => <StudiesPage /> },
+  { path: '/studies/:slug', title: (p) => importedStudyTitle(p.slug), render: (p) => <StudyPage key={p.slug} slug={p.slug} /> },
+  { path: '/answers', title: 'Bible questions answered', render: () => <AnswersPage /> },
+  { path: '/answers/:slug', title: (p) => importedAnswers.find((a) => a.slug === p.slug)?.question ?? null, render: (p) => <AnswerPage key={p.slug} slug={p.slug} /> },
   { path: '/devotions', title: 'Devotions', render: () => <DevotionsPage /> },
   { path: '/devotions/:slug', title: (p) => devotionBySlug(p.slug)?.title ?? null, render: (p) => <DevotionPage key={p.slug} slug={p.slug} /> },
 ]
