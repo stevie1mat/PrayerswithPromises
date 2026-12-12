@@ -2,6 +2,36 @@
 
 Saved December 10, 2026. Workspace: `/Users/stevenmathew/Downloads/Lampstand`.
 
+## Email accounts — December 12, 2026 (implemented; Worker not deployed)
+
+Added optional email registration, verified password creation, email/password
+sign-in, password recovery and explicit Google linking. Preserved Google user
+IDs and saved data. Added /account and visible header sign-in text. Email forms
+remain visible without a configured mail sender; sending verification/recovery
+mail still requires Resend. Tokens are hashed in D1 and single-use; password
+reset revokes sessions. Passwords use salted native scrypt (N=16384, r=8, p=5).
+
+Resend sender auth.prayerswithpromises.com was verified by the user. Production
+RESEND_API_KEY was saved by the user; EMAIL_FROM is in wrangler.jsonc. Secrets
+must stay in ignored .dev.vars locally and Cloudflare secrets in production.
+Cloudflare secrets do not automatically populate the local server. See
+ACCOUNT-SETUP.md and .dev.vars.example. Migration 0002_email_accounts.sql was
+applied to both production D1 and the local development DB, without removing
+existing users, sessions or records. No new Worker deployment or paid upgrade
+was performed. Confirm production CPU suitability before enabling scrypt flows
+on Workers Free; no production CPU failure was established.
+
+Build/typecheck/content/SEO/security/redirect checks passed. The final automated
+account suite passed 28 checks, including email visibility without a sender;
+the email-flow suite passed 9 with a fake Resend transport. Early local Brave
+checks exercised registration, verification, password creation and sign-in.
+The user then said to stop browser testing and will do further checks. No real
+Google login or real registration email was tested on production. Slack alerts
+are not implemented yet; the user requested accounts first, Slack afterward.
+
+This commit is scoped to account code/configuration, its migration and docs.
+Pending homepage promise and channel-audit work remain local.
+
 ## Google OAuth production — December 11, 2026
 
 The user explicitly requested Google Cloud Console production publishing.

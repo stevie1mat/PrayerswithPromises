@@ -21,7 +21,8 @@
     "db:remote": "wrangler d1 migrations apply DB --remote",
     "import:songs": "node scripts/import-songs.mjs && node scripts/link-channel-songs.mjs",
     "check:songs": "python3 scripts/check-songs.py",
-    "link:channel-songs": "node scripts/link-channel-songs.mjs"
+    "link:channel-songs": "node scripts/link-channel-songs.mjs",
+    "check:email": "node scripts/check-email-delivery.mjs"
   },
   "dependencies": {
     "hono": "^4.13.0",
@@ -42,6 +43,7 @@
     "tailwindcss": "^4.3.0",
     "typescript": "^5.9.0",
     "vite": "^8.3.0",
-    "wrangler": "^4.151.0"
+    "wrangler": "^4.151.0",
+    "@types/node": "^22.20.8"
   }
 }

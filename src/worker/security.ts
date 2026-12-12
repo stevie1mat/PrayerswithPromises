@@ -11,6 +11,8 @@ export type Env = {
   GOOGLE_CLIENT_SECRET?: string
   SESSION_SECRET?: string
   SITE_ORIGIN?: string
+  RESEND_API_KEY?: string
+  EMAIL_FROM?: string
 }
 
 export type AccountUser = { id: string; email: string; name: string | null; picture: string | null }

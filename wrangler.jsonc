@@ -6,6 +6,9 @@
   "compatibility_date": "2026-09-29",
   "workers_dev": true,
   "preview_urls": false,
+  "vars": {
+    "EMAIL_FROM": "Prayers With Promises <noreply@auth.prayerswithpromises.com>"
+  },
   "assets": {
     "binding": "ASSETS",
     "not_found_handling": "404-page",

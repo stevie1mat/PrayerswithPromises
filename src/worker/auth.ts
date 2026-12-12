@@ -1,4 +1,5 @@
 import { deleteCookie, getCookie, setCookie } from 'hono/cookie'
+import { emailConfigured } from './email-auth'
 
 import {
   CSRF_COOKIE,
@@ -42,6 +43,10 @@ const OAUTH_TTL = 10 * 60 * 1000
 
 export type { AccountUser }
 
+export function accountsConfigured(env: AppContext['env']): boolean {
+  return Boolean(env.SESSION_SECRET && env.DB)
+}
+
 export function googleConfigured(env: AppContext['env']): boolean {
   return Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET && env.SESSION_SECRET && env.DB)
 }
@@ -67,19 +72,23 @@ function safeReturn(value: string | undefined, origin: string): string {
   }
 }
 
-export async function registerSessionCookie(c: AppContext, userId: string): Promise<void> {
+export async function registerSessionCookie(c: AppContext, userId: string, expectedPasswordHash?: string): Promise<boolean> {
   const token = randomToken(32)
   const id = await sha256Hex(token)
   const now = Date.now()
-  await c.env.DB!.prepare('INSERT INTO sessions (id, user_id, created_at, expires_at) VALUES (?, ?, ?, ?)')
-    .bind(id, userId, now, now + SESSION_TTL)
-    .run()
+  const inserted = expectedPasswordHash
+    ? await c.env.DB!.prepare('INSERT INTO sessions (id, user_id, created_at, expires_at) SELECT ?, ?, ?, ? WHERE EXISTS (SELECT 1 FROM email_credentials WHERE user_id = ? AND password_hash = ?)')
+      .bind(id, userId, now, now + SESSION_TTL, userId, expectedPasswordHash).run()
+    : await c.env.DB!.prepare('INSERT INTO sessions (id, user_id, created_at, expires_at) VALUES (?, ?, ?, ?)')
+      .bind(id, userId, now, now + SESSION_TTL).run()
+  if (!inserted.meta.changes) return false
   if (Math.random() < 0.05) {
     await c.env.DB!.prepare('DELETE FROM sessions WHERE expires_at < ?').bind(now).run()
   }
   const options = { httpOnly: true, secure: secureCookies(c), sameSite: 'Lax' as const, path: '/', maxAge: SESSION_TTL / 1000 }
   setCookie(c, SESSION_COOKIE, token, options)
   setCookie(c, CSRF_COOKIE, randomToken(24), { ...options, httpOnly: false })
+  return true
 }
 
 export async function currentUser(c: AppContext): Promise<AccountUser | null> {
@@ -101,7 +110,7 @@ export async function currentUser(c: AppContext): Promise<AccountUser | null> {
 
 export async function sessionInfo(c: AppContext) {
   noStore(c)
-  const configured = googleConfigured(c.env)
+  const configured = accountsConfigured(c.env)
   let user: AccountUser | null = null
   if (configured) {
     try {
@@ -115,7 +124,9 @@ export async function sessionInfo(c: AppContext) {
     csrf = randomToken(24)
     setCookie(c, CSRF_COOKIE, csrf, { httpOnly: false, secure: secureCookies(c), sameSite: 'Lax', path: '/', maxAge: SESSION_TTL / 1000 })
   }
-  return c.json({ configured, user, csrfToken: csrf, storage: Boolean(c.env.DB) })
+  const identity = user ? await c.env.DB!.prepare('SELECT google_sub FROM users WHERE id = ?').bind(user.id).first<{ google_sub: string }>() : null
+  const password = user ? await c.env.DB!.prepare('SELECT user_id FROM email_credentials WHERE user_id = ?').bind(user.id).first() : null
+  return c.json({ configured, google: googleConfigured(c.env), email: configured, emailDelivery: emailConfigured(c.env), googleLinked: Boolean(identity && !identity.google_sub.startsWith('local:')), hasPassword: Boolean(password), user, csrfToken: csrf, storage: Boolean(c.env.DB) })
 }
 
 export async function startGoogle(c: AppContext) {
@@ -132,8 +143,10 @@ export async function startGoogle(c: AppContext) {
   const verifier = randomToken(48)
   const challenge = base64url(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier))))
   const returnTo = safeReturn(c.req.query('return'), origin)
+  const linking = c.req.query('link') === '1' ? await currentUser(c) : null
+  if (c.req.query('link') === '1' && !linking) return c.redirect('/account?auth=error&reason=state', 302)
 
-  const attempt = await writeSignedJson(sessionSecret, { state, nonce, verifier, returnTo, exp: Date.now() + OAUTH_TTL })
+  const attempt = await writeSignedJson(sessionSecret, { state, nonce, verifier, returnTo, linkUserId: linking?.id, exp: Date.now() + OAUTH_TTL })
   setCookie(c, OAUTH_COOKIE, attempt, {
     httpOnly: true,
     secure: secureCookies(c),
@@ -220,23 +233,34 @@ async function verifyIdToken(idToken: string, clientId: string, nonce: string): 
   if (typeof claims.exp !== 'number' || claims.exp + 60 < now) throw new Error('Token expired')
   if (typeof claims.iat !== 'number' || claims.iat - 300 > now) throw new Error('Token issued in the future')
   if (!claims.nonce || !safeEqual(claims.nonce, nonce)) throw new Error('Nonce mismatch')
-  if (!claims.sub || !claims.email) throw new Error('Missing account details')
-  if (claims.email_verified === false || claims.email_verified === 'false') throw new Error('Email not verified')
+  if (!claims.sub || claims.sub.length > 255 || claims.sub.startsWith('local:') || !claims.email) throw new Error('Missing account details')
+  if (claims.email_verified !== true && claims.email_verified !== 'true') throw new Error('Email not verified')
   return claims
 }
 
-async function upsertUser(c: AppContext, claims: Claims): Promise<string> {
+async function upsertUser(c: AppContext, claims: Claims, linkUserId?: string): Promise<string> {
   const db = c.env.DB!
   const now = Date.now()
   const sub = String(claims.sub)
-  const email = String(claims.email).slice(0, 254)
+  const email = String(claims.email).trim().toLowerCase().slice(0, 254)
   const name = claims.name ? String(claims.name).slice(0, 120) : null
   const picture = claims.picture ? String(claims.picture).slice(0, 500) : null
   const existing = await db.prepare('SELECT id FROM users WHERE google_sub = ?').bind(sub).first<{ id: string }>()
+  if (linkUserId) {
+    const active = await currentUser(c)
+    if (!active || active.id !== linkUserId || active.email.toLowerCase() !== email || (existing && existing.id !== linkUserId)) throw new Error('link')
+    const identity = await db.prepare('SELECT google_sub FROM users WHERE id = ?').bind(linkUserId).first<{ google_sub: string }>()
+    if (!identity || (!identity.google_sub.startsWith('local:') && identity.google_sub !== sub)) throw new Error('link')
+    await db.prepare('UPDATE users SET google_sub = ?, picture = ?, updated_at = ? WHERE id = ?').bind(sub, picture, now, linkUserId).run()
+    return linkUserId
+  }
   if (existing) {
     await db.prepare('UPDATE users SET email = ?, name = ?, picture = ?, updated_at = ? WHERE id = ?').bind(email, name, picture, now, existing.id).run()
     return existing.id
   }
+  // Matching email alone must not silently link two authentication methods.
+  const passwordAccount = await db.prepare('SELECT user_id FROM email_credentials WHERE email = ?').bind(email).first()
+  if (passwordAccount) throw new Error('link')
   const id = `usr_${randomToken(16)}`
   await db.prepare('INSERT INTO users (id, google_sub, email, name, picture, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)')
     .bind(id, sub, email, name, picture, now, now)
@@ -262,7 +286,7 @@ export async function googleCallback(c: AppContext) {
   if (!cookie) return c.redirect(backTo(origin, '/', 'error', 'state'), 302)
 
   const { clientId, clientSecret, sessionSecret } = secrets(c.env)
-  const attempt = await readSignedJson<{ state: string; nonce: string; verifier: string; returnTo: string; exp: number }>(
+  const attempt = await readSignedJson<{ state: string; nonce: string; verifier: string; returnTo: string; linkUserId?: string; exp: number }>(
     sessionSecret,
     cookie,
   )
@@ -294,11 +318,11 @@ export async function googleCallback(c: AppContext) {
     if (!token.id_token) return c.redirect(backTo(origin, attempt.returnTo, 'error', 'exchange'), 302)
 
     const claims = await verifyIdToken(token.id_token, clientId, attempt.nonce)
-    const userId = await upsertUser(c, claims)
+    const userId = await upsertUser(c, claims, attempt.linkUserId)
     await registerSessionCookie(c, userId)
     return c.redirect(backTo(origin, attempt.returnTo, 'ok'), 302)
-  } catch {
-    return c.redirect(backTo(origin, attempt.returnTo, 'error', 'verify'), 302)
+  } catch (error) {
+    return c.redirect(backTo(origin, attempt.returnTo, 'error', error instanceof Error && error.message === 'link' ? 'link' : 'verify'), 302)
   }
 }
 

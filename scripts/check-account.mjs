@@ -4,7 +4,7 @@
 // real Google credentials; the OAuth start/state path is checked with dummy
 // settings and stops before the token exchange.
 import assert from 'node:assert/strict'
-import { execFileSync, spawn } from 'node:child_process'
+import { Miniflare, convertV4MiniflareOptions } from 'miniflare'
 import { createHash, randomBytes } from 'node:crypto'
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs'
 import { createServer } from 'node:net'
@@ -13,10 +13,8 @@ import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
 
 const root = process.cwd()
-const wrangler = join(root, 'node_modules', 'wrangler', 'bin', 'wrangler.js')
 const config = join(root, 'dist', 'prayers_with_promises', 'wrangler.json')
 const state = mkdtempSync(join(tmpdir(), 'pwp-account-'))
-const logPath = join(state, 'wrangler.log')
 const b64 = (buffer) => buffer.toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
 const token = () => b64(randomBytes(32))
 const hash = (value) => createHash('sha256').update(value).digest('hex')
@@ -38,14 +36,6 @@ async function freePort() {
   })
 }
 
-function wranglerRun(args) {
-  return execFileSync(process.execPath, [wrangler, ...args], {
-    cwd: root,
-    encoding: 'utf8',
-    stdio: ['ignore', 'pipe', 'pipe'],
-    env: { ...process.env, WRANGLER_SEND_METRICS: 'false', CI: '1' },
-  })
-}
 
 class Jar {
   constructor() {
@@ -75,8 +65,7 @@ class Jar {
 async function main() {
   if (!readFileSync(config, 'utf8').includes('"d1_databases"')) throw new Error('Build the site first: the D1 binding is missing from the generated config.')
 
-  console.log('Applying migrations to a temporary local D1 database…')
-  wranglerRun(['d1', 'migrations', 'apply', 'DB', '--local', '--config', config, '--persist-to', state])
+  console.log('Preparing migrations and synthetic data for temporary local D1…')
 
   const stamp = Date.now()
   const rows = []
@@ -100,38 +89,43 @@ async function main() {
       `INSERT INTO sessions (id, user_id, created_at, expires_at) VALUES ('${hash(sessionToken)}', 'usr_${name}', ${stamp}, ${expires});`,
     )
   }
-  wranglerRun(['d1', 'execute', 'DB', '--local', '--config', config, '--persist-to', state, '--command', rows.join(' ')])
+  const emailTokens = { register: token(), reset: token(), expired: token(), google: token(), raceA: token(), raceB: token() }
+  for (const [key, value] of Object.entries(emailTokens)) {
+    const email = key === 'google' ? 'a@example.com' : key.startsWith('race') ? 'race@example.com' : 'email@example.com'
+    const purpose = key === 'reset' ? 'reset' : 'register'
+    rows.push(`INSERT INTO email_tokens (id, email, purpose, name, created_at, expires_at) VALUES ('${hash(value)}', '${email}', '${purpose}', 'Email Person', ${stamp}, ${key === 'expired' ? stamp - 1000 : stamp + 86400000});`)
+  }
 
   const port = await freePort()
   const origin = `http://localhost:${port}`
   console.log(`Starting the built Worker on ${origin}…`)
-  const server = spawn(
-    process.execPath,
-    [
-      wrangler,
-      'dev',
-      '--config',
-      config,
-      '--port',
-      String(port),
-      '--local',
-      '--persist-to',
-      state,
-      '--var',
-      'GOOGLE_CLIENT_ID:test-client-id.apps.googleusercontent.com',
-      '--var',
-      'GOOGLE_CLIENT_SECRET:test-client-secret',
-      '--var',
-      'SESSION_SECRET:test-session-secret-0123456789abcdef',
-    ],
-    { cwd: root, env: { ...process.env, WRANGLER_SEND_METRICS: 'false', CI: '1' }, stdio: ['ignore', 'pipe', 'pipe'] },
-  )
-  let log = ''
-  server.stdout.on('data', (d) => (log += d))
-  server.stderr.on('data', (d) => (log += d))
+  const builtConfig = JSON.parse(readFileSync(config, 'utf8'))
+  const runtime = new Miniflare(convertV4MiniflareOptions({
+    name: 'prayers-with-promises',
+    modules: true,
+    scriptPath: join(root, 'dist', 'prayers_with_promises', 'index.js'),
+    compatibilityDate: builtConfig.compatibility_date,
+    compatibilityFlags: ['nodejs_compat'],
+    host: '127.0.0.1', port,
+    d1Databases: { DB: builtConfig.d1_databases[0].database_id },
+    d1Persist: join(state, 'v3', 'd1'),
+    assets: { directory: join(root, 'dist', 'client'), binding: 'ASSETS', run_worker_first: true, routerConfig: { has_user_worker: true }, assetConfig: { html_handling: 'drop-trailing-slash', not_found_handling: '404-page' } },
+    bindings: {
+      GOOGLE_CLIENT_ID: 'test-client-id.apps.googleusercontent.com',
+      GOOGLE_CLIENT_SECRET: 'test-client-secret',
+      SESSION_SECRET: 'test-session-secret-0123456789abcdef',
+    },
+  }))
 
   try {
-    await waitFor(`${origin}/api/health`, 90_000, () => server.exitCode !== null)
+    await runtime.ready
+    const localDb = await runtime.getD1Database('DB')
+    for (const name of ['0001_accounts.sql', '0002_email_accounts.sql']) {
+      const sql = readFileSync(join(root, 'migrations', name), 'utf8').replace(/--[^\n]*/g, '').split(';').map(x => x.trim()).filter(Boolean)
+      for (const statement of sql) await localDb.prepare(statement).run()
+    }
+    await localDb.batch(rows.map(row => localDb.prepare(row)))
+    await waitFor(`${origin}/api/health`, 10_000, () => false)
 
     const jars = { a: new Jar(), b: new Jar() }
     jars.a.cookies.set('pwp_session', people.a.tokens.valid)
@@ -182,6 +176,8 @@ async function main() {
       const guestJar = new Jar()
       const guest = await json('/api/auth/session', { jar: guestJar })
       assert.equal(guest.body.configured, true)
+      assert.equal(guest.body.email, true, 'Email sign-in must remain available without an email sender')
+      assert.equal(guest.body.emailDelivery, false)
       assert.equal(guest.body.user, null)
       assert.ok(guest.body.csrfToken && guest.body.csrfToken.length > 10)
       const signedIn = await json('/api/auth/session', { jar: jars.a })
@@ -518,6 +514,79 @@ async function main() {
       assert.ok(state && state2)
     })
 
+    const emailJar = new Jar()
+    const emailPassword = 'A long unique test passphrase 2026'
+    const postEmail = async (action, data, jar = emailJar, headers = {}) => {
+      await call('/api/auth/session', { jar })
+      return json('/api/auth/email/' + action, { jar, method: 'POST', headers: { origin, 'content-type': 'application/json', 'x-csrf-token': jar.get('pwp_csrf'), ...headers }, body: JSON.stringify(data) })
+    }
+    check('email authentication requires CSRF and valid input', async () => {
+      let result = await json('/api/auth/email/login', { method: 'POST', headers: { 'content-type': 'application/json' }, body: '{}' })
+      assert.equal(result.response.status, 403)
+      result = await postEmail('complete', { token: emailTokens.register, password: 'short' })
+      assert.equal(result.response.status, 400)
+      result = await postEmail('complete', { token: emailTokens.expired, password: emailPassword })
+      assert.equal(result.response.status, 400)
+      result = await postEmail('login', { email: 'email@example.com', password: emailPassword }, emailJar, { origin: 'https://attacker.invalid' })
+      assert.equal(result.response.status, 403)
+    })
+    check('verification creates an email account and a private session only once', async () => {
+      const result = await postEmail('complete', { token: emailTokens.register, password: emailPassword })
+      assert.equal(result.response.status, 200, JSON.stringify(result.body))
+      const session = await json('/api/auth/session', { jar: emailJar })
+      assert.equal(session.body.user.email, 'email@example.com')
+      assert.equal(session.body.hasPassword, true)
+      assert.equal(session.body.googleLinked, false)
+      const replay = await postEmail('complete', { token: emailTokens.register, password: emailPassword })
+      assert.equal(replay.response.status, 400)
+      assert.equal((await call('/api/account/state', { jar: emailJar })).status, 200)
+    })
+    check('password sign-in rejects wrong credentials and accepts normalized email', async () => {
+      await call('/api/auth/logout', { jar: emailJar, method: 'POST', headers: { origin } })
+      let result = await postEmail('login', { email: 'email@example.com', password: 'incorrect password' })
+      assert.equal(result.response.status, 401)
+      result = await postEmail('login', { email: 'nobody@example.com', password: 'incorrect password' })
+      assert.equal(result.response.status, 401)
+      result = await postEmail('login', { email: ' EMAIL@EXAMPLE.COM ', password: emailPassword })
+      assert.equal(result.response.status, 200, JSON.stringify(result.body))
+    })
+    check('password recovery revokes previous sessions and requires fresh sign-in', async () => {
+      const old = new Jar()
+      old.cookies = new Map(emailJar.cookies)
+      // Registration intentionally clears other pending links, so issue a fresh reset.
+      const recovery = token()
+      await localDb.prepare(`INSERT INTO email_tokens (id, email, purpose, created_at, expires_at) VALUES ('${hash(recovery)}', 'email@example.com', 'reset', ${Date.now()}, ${Date.now()+1800000})`).run()
+      let result = await postEmail('complete', { token: recovery, password: 'An entirely different passphrase 2026' })
+      assert.equal(result.response.status, 200, JSON.stringify(result.body))
+      assert.equal(result.body.reset, true)
+      assert.equal((await call('/api/account/state', { jar: old })).status, 401)
+      assert.equal((await json('/api/auth/session', { jar: emailJar })).body.user, null)
+      assert.equal((await postEmail('login', { email: 'email@example.com', password: emailPassword })).response.status, 401)
+      assert.equal((await postEmail('login', { email: 'email@example.com', password: 'An entirely different passphrase 2026' })).response.status, 200)
+      assert.equal((await postEmail('complete', { token: recovery, password: emailPassword })).response.status, 400)
+    })
+    check('verified password setup preserves an existing Google user and saved data', async () => {
+      const linked = new Jar()
+      const result = await postEmail('complete', { token: emailTokens.google, password: emailPassword }, linked)
+      assert.equal(result.response.status, 200, JSON.stringify(result.body))
+      const session = (await json('/api/auth/session', { jar: linked })).body
+      assert.equal(session.user.id, 'usr_a')
+      assert.equal(session.hasPassword, true)
+      assert.equal(session.googleLinked, true)
+    })
+    check('two verification requests cannot consume the same link twice', async () => {
+      const first = new Jar(), second = new Jar()
+      await call('/api/auth/session', { jar: first }); await call('/api/auth/session', { jar: second })
+      const results = await Promise.all([postEmail('complete', { token: emailTokens.raceA, password: emailPassword }, first), postEmail('complete', { token: emailTokens.raceA, password: emailPassword }, second)])
+      assert.equal(results.filter(x => x.response.status === 200).length, 1)
+      assert.equal(results.filter(x => x.response.status === 400).length, 1)
+    })
+    check('email delivery fails honestly when sender credentials are absent', async () => {
+      const result = await postEmail('register', { email: 'delivery@example.com' })
+      assert.equal(result.response.status, 503)
+      assert.match(result.body.error, /delivery/)
+    })
+
     check('auth helpers fail closed when Google is not configured', async () => {
       const mod = await import(pathToFileURL(join(root, 'dist', 'prayers_with_promises', 'index.js')).href)
       const app = mod.default
@@ -536,11 +605,7 @@ async function main() {
       console.log(`  ok  ${name}`)
     }
   } finally {
-    server.kill('SIGTERM')
-    await new Promise((resolve) => setTimeout(resolve, 500))
-    if (server.exitCode !== null && server.exitCode !== 0) {
-      console.error(log.split('\n').slice(-20).join('\n'))
-    }
+    await runtime.dispose()
     rmSync(state, { recursive: true, force: true })
   }
   console.log(`\nAccount checks passed: ${passed}/${checks.length}.`)

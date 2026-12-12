@@ -26,6 +26,7 @@ const PrayersPage = page(() => import('./pages/PrayerPages'), 'PrayersPage')
 const PrayerPage = page(() => import('./pages/PrayerPages'), 'PrayerPage')
 const ChannelSongPage = page(() => import('./pages/ChannelSongPage'), 'ChannelSongPage')
 const PolicyPage = page(() => import('./pages/PolicyPage'), 'PolicyPage')
+const AccountPage = page(() => import('./pages/AccountPage'), 'AccountPage')
 const AboutPage = page(() => import('./pages/AboutPage'), 'AboutPage')
 const ActivitiesPage = page(() => import('./pages/ActivitiesPage'), 'ActivitiesPage')
 
@@ -73,6 +74,7 @@ const routes: Route[] = [
   { path: '/prayers/:slug', title: p => discover.prayers.find(x => x.slug === p.slug)?.title ?? null, render: p => <PrayerPage key={p.slug} slug={p.slug} /> },
   { path: '/privacy', title: 'Privacy policy', render: () => <PolicyPage slug="privacy" /> },
   { path: '/terms', title: 'Terms of use', render: () => <PolicyPage slug="terms" /> },
+  { path: '/account', title: 'Your account', render: () => <AccountPage /> },
   { path: '/about', title: 'About Prayers With Promises', render: () => <AboutPage /> },
   { path: '/activities', title: 'Family Bible activities', render: () => <ActivitiesPage /> },
   { path: '/bible', title: 'Read the Bible', render: () => <BiblePage /> },
@@ -141,7 +143,7 @@ export function App() {
     canonical.href = `https://${brand.domain}${path.startsWith('/read/') ? path.replace('/read/', '/bible/') : path}`
     let robots = document.head.querySelector<HTMLMetaElement>('meta[name=robots]')
     if (!robots) { robots = document.createElement('meta'); robots.name = 'robots'; document.head.appendChild(robots) }
-    robots.content = !hit ? 'noindex,follow' : 'index,follow'
+    robots.content = !hit || path === '/account' ? 'noindex,follow' : 'index,follow'
   }, [title, path])
 
   // On navigation: jump to the hash target (after the page renders) or the

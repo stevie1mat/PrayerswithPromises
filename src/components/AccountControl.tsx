@@ -2,6 +2,7 @@ import { CircleCheck, Cloud, CloudOff, LoaderCircle, LogOut, ShieldCheck, Triang
 import { useState } from 'react'
 
 import { Button } from './Button'
+import { EmailAuth } from './EmailAuth'
 import { Sheet } from './Sheet'
 import { useAccount } from '../lib/account'
 import { cx } from '../lib/cx'
@@ -12,7 +13,6 @@ import { cx } from '../lib/cx'
   Nothing here is required to read the site.
 */
 
-const googleUrl = () => `/api/auth/google/start?return=${encodeURIComponent(typeof window === 'undefined' ? '/' : window.location.pathname + window.location.search)}`
 
 function SaveStateLine({ className }: { className?: string }) {
   const { user, saveState, saveError, pending, retry } = useAccount()
@@ -70,7 +70,7 @@ function Trigger({ onClick, className }: { onClick: () => void; className?: stri
       ) : (
         <UserRound className="size-4 text-muted" aria-hidden />
       )}
-      <span className={cx('hidden xl:inline', saveState === 'error' && 'text-bad')}>{label}</span>
+      <span className={cx('inline', saveState === 'error' && 'text-bad')}>{label}</span>
       {user && saveState !== 'idle' ? (
         <span
           className={cx('size-2 shrink-0 rounded-full', saveState === 'error' ? 'bg-bad' : saveState === 'saving' ? 'bg-flame' : 'bg-ok')}
@@ -83,12 +83,13 @@ function Trigger({ onClick, className }: { onClick: () => void; className?: stri
 
 export function AccountControl() {
   const [open, setOpen] = useState(false)
-  const { configured, loading, user, storageError, guestData, mergeState, mergeError, signOut, mergeGuest, authResult, signingOut, logoutError } = useAccount()
+  return <><Trigger onClick={() => setOpen(true)} /><Sheet open={open} onClose={() => setOpen(false)} title="Your account"><AccountPanel /></Sheet></>
+}
+
+export function AccountPanel() {
+  const { loading, user, storageError, guestData, mergeState, mergeError, signOut, mergeGuest, authResult, signingOut, logoutError } = useAccount()
 
   return (
-    <>
-      <Trigger onClick={() => setOpen(true)} />
-      <Sheet open={open} onClose={() => setOpen(false)} title="Your account">
         <div className="flex flex-col gap-5 pb-8">
           {loading ? (
             <div className="flex items-center gap-2 text-[14px] text-muted">
@@ -133,40 +134,7 @@ export function AccountControl() {
             </div>
           ) : null}
 
-          {!loading && !configured ? (
-            <div>
-              <h3 className="font-display text-[17px] font-medium text-ink">Save your progress across devices</h3>
-              <p className="mt-2 text-[13.5px] leading-relaxed text-muted">
-                Google sign-in is optional and is not set up on this site yet. Everything stays free to read, and highlights, notes and
-                progress are saved in this browser.
-              </p>
-            </div>
-          ) : null}
-
-          {!loading && configured && !user ? (
-            <>
-              <div>
-                <h3 className="font-display text-[17px] font-medium text-ink">Save across your devices</h3>
-                <p className="mt-2 text-[13.5px] leading-relaxed text-muted">
-                  Sign in with Google to save Bible highlights, notes, bookmarks, reading progress, plan progress, quiz best scores and
-                  your reader preferences to your account. Reading never needs an account.
-                </p>
-              </div>
-              <a
-                href={googleUrl()}
-                className="inline-flex h-11 items-center justify-center gap-2.5 rounded-[10px] border border-line-strong bg-card px-4 font-display text-[15px] font-medium text-ink shadow-[0_1px_2px_rgb(18_18_20/0.05)] transition-colors hover:bg-wash focus-visible:outline-2 focus-visible:outline-flame-strong"
-              >
-                <span className="grid size-5 place-items-center rounded-full bg-wash-2 text-[12px] font-semibold text-ink" aria-hidden>
-                  G
-                </span>
-                Continue with Google
-              </a>
-              <p className="text-[12.5px] leading-relaxed text-muted">
-                We ask Google only for your name, email address and profile picture. We never post anything. You can keep using the site
-                without signing in.
-              </p>
-            </>
-          ) : null}
+          {!loading ? <EmailAuth /> : null}
 
           {user && guestData ? (
             <div className="rounded-[12px] border border-line bg-card p-3.5">
@@ -204,7 +172,5 @@ export function AccountControl() {
             Without an account, your progress stays in this browser. Clearing browser data removes it.
           </p>
         </div>
-      </Sheet>
-    </>
   )
 }

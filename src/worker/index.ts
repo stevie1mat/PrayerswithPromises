@@ -2,7 +2,8 @@ import { Hono } from 'hono'
 import site from '../site.json'
 import { canonicalRedirect } from './canonical'
 
-import { currentUser, googleCallback, googleConfigured, logout, sessionInfo, startGoogle } from './auth'
+import { accountsConfigured, currentUser, googleCallback, logout, sessionInfo, startGoogle } from './auth'
+import { completeEmail, loginEmail, requestEmail } from './email-auth'
 import { PayloadError, StorageUnavailable, accountState, readItems, saveItems } from './records'
 import { type AccountUser, type Env, csrfValid, noStore, rateLimit, sameOrigin, tooMany } from './security'
 
@@ -24,6 +25,11 @@ app.use('*', async (c, next) => {
   c.header('X-Frame-Options', 'DENY')
   c.header('Permissions-Policy', 'camera=(), microphone=(), geolocation=()')
   if (c.req.path.startsWith('/api/')) noStore(c)
+  if (c.req.path === '/account') {
+    noStore(c)
+    c.header('X-Robots-Tag', 'noindex, nofollow')
+    c.header('Referrer-Policy', 'no-referrer')
+  }
   if (c.res.headers.get('content-type')?.includes('text/html')) {
     c.header('Content-Type', 'text/html; charset=utf-8')
   }
@@ -62,7 +68,7 @@ function unavailable(c: Parameters<typeof noStore>[0], error = 'Account storage 
 
 /** Resolve the session user from the cookie only; never from the request body. */
 app.use('/api/account/*', async (c, next) => {
-  if (!c.env.DB || !googleConfigured(c.env)) return unavailable(c)
+  if (!accountsConfigured(c.env)) return unavailable(c)
   let user: AccountUser | null
   try {
     user = await currentUser(c)
@@ -88,6 +94,10 @@ app.get('/api/auth/google/start', (c) => startGoogle(c))
 app.get('/api/auth/google/callback', (c) => googleCallback(c))
 
 app.post('/api/auth/logout', (c) => logout(c))
+app.post('/api/auth/email/register', (c) => requestEmail(c, 'register'))
+app.post('/api/auth/email/forgot', (c) => requestEmail(c, 'reset'))
+app.post('/api/auth/email/complete', (c) => completeEmail(c))
+app.post('/api/auth/email/login', (c) => loginEmail(c))
 
 app.get('/api/account/state', async (c) => {
   if (!rateLimit(c, 'account-read', 120, 60_000)) return tooMany(c)

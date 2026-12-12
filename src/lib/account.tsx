@@ -38,6 +38,11 @@ type AuthResult = { status: 'ok' | 'error'; reason?: string } | null
 
 type AccountValue = {
   configured: boolean
+  google: boolean
+  email: boolean
+  emailDelivery: boolean
+  googleLinked: boolean
+  hasPassword: boolean
   loading: boolean
   user: AccountUser | null
   storageError: string
@@ -66,10 +71,11 @@ export function useAccount(): AccountValue {
   return value
 }
 
-type SessionResponse = { configured: boolean; user: AccountUser | null; csrfToken: string | null; storage: boolean; unavailable?: boolean }
+type SessionResponse = { google?: boolean; email?: boolean; emailDelivery?: boolean; googleLinked?: boolean; hasPassword?: boolean; configured: boolean; user: AccountUser | null; csrfToken: string | null; storage: boolean; unavailable?: boolean }
 
 export function AccountProvider({ children }: { children: ReactNode }) {
   const [configured, setConfigured] = useState(false)
+  const [methods, setMethods] = useState({ google: false, email: false, emailDelivery: false, googleLinked: false, hasPassword: false })
   const [loading, setLoading] = useState(true)
   const [user, setUser] = useState<AccountUser | null>(null)
   const [storageError, setStorageError] = useState('')
@@ -101,6 +107,7 @@ export function AccountProvider({ children }: { children: ReactNode }) {
     }
     const data = response.data
     setConfigured(Boolean(data.configured))
+    setMethods({ google: Boolean(data.google), email: Boolean(data.email), emailDelivery: Boolean(data.emailDelivery), googleLinked: Boolean(data.googleLinked), hasPassword: Boolean(data.hasPassword) })
     if (data.user && data.csrfToken) {
       const gen = beginSession(data.user, data.csrfToken)
       if (gen === null) {
@@ -231,6 +238,7 @@ export function AccountProvider({ children }: { children: ReactNode }) {
   const value = useMemo<AccountValue>(
     () => ({
       configured,
+      ...methods,
       loading,
       user,
       storageError,
@@ -246,12 +254,13 @@ export function AccountProvider({ children }: { children: ReactNode }) {
       signIn,
       signOut,
       retry,
-      reload: boot,
+      reload: () => boot({ silent: true }),
       mergeGuest,
       clearAuthResult: () => setAuthResult(null),
     }),
     [
       configured,
+      methods,
       loading,
       user,
       storageError,

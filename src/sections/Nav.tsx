@@ -138,7 +138,7 @@ export function Nav() {
           ))}
         </nav>
         <div className="mt-auto flex flex-col gap-2 pt-8">
-          <AccountControl />
+          <Button href="/account" variant="outline" onClick={() => setOpen(false)}>Your account</Button>
           <Button href="/read" size="lg" arrow>
             Start reading
           </Button>

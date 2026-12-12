@@ -9,5 +9,7 @@ dist
 .freebuff
 .cloud-attachments
 .env
+.env.*
+!.env.example
 read-highlight.png
 .import

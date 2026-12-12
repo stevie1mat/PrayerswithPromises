@@ -24,14 +24,16 @@ export function AuthNotice() {
     } else {
       const reason = authResult.reason
       const message =
-        reason === 'cancelled'
+        reason === 'link'
+          ? 'Sign in with your email and password first, then choose Connect Google in your account. Both methods must use the same email.'
+          : reason === 'cancelled'
           ? 'Sign-in was cancelled. You can keep using the site without an account.'
           : reason === 'state'
             ? 'The sign-in attempt expired. Please try again.'
             : reason === 'unconfigured'
               ? 'Google sign-in is not set up on this site yet. Your progress stays in this browser.'
               : 'Google sign-in did not finish. Please try again.'
-      toast(message, reason === 'unconfigured' || reason === 'cancelled' ? undefined : { action: { label: 'Try again', run: signIn } })
+      toast(message, reason === 'unconfigured' || reason === 'cancelled' || reason === 'link' ? undefined : { action: { label: 'Try again', run: signIn } })
     }
     clearAuthResult()
   }, [authResult, clearAuthResult, signIn, toast])
