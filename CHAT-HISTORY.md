@@ -2,6 +2,72 @@
 
 Saved December 10, 2026. Workspace: `/Users/stevenmathew/Downloads/Lampstand`.
 
+## Registration details cancelled — December 12, 2026
+
+The owner reversed the request for names/emails in Slack: "no lets leave the
+details". Keep alerts anonymous with sign-in method and registration time only.
+A detailed resend was blocked by automatic approval review and never executed.
+The briefly deployed detailed-message version df0fa87e-e562-4815-8a4d-7a2e90868497
+was rolled back toward the working anonymous version
+e3f40aad-f2ae-4234-9187-7141ca615ee0. Confirm active deployment before reporting
+rollback completion. Local code, tests and public-policy source were restored to
+anonymous alerts. The earlier details-request section below is superseded.
+
+## Registration alert details requested — December 12, 2026
+
+The owner explicitly requested the new registrant's name and email in Slack
+alerts, superseding the initial anonymous format. The message now includes
+name (or Not provided), email, sign-in method and registration time. Slack
+fields use plain text and the fallback escapes mention syntax. Passwords,
+tokens, saved content and internal user IDs are excluded. Updated the privacy
+policy to describe this operational sharing with Slack. No real-account or
+browser sign-in test was performed for this change.
+
+## Slack delivery fixed and deployed — December 12, 2026
+
+The owner reported a missing alert after a new Google registration. Production
+D1 confirmed that registration queued a Google alert, with one failed delivery
+attempt. The Slack secret was present. Root cause: the notification fetch used
+redirect: error, which is unsupported at compatibility_date 2026-09-29 without
+an additional compatibility flag. Reproduced the TypeError in workerd.
+
+Changed to redirect: manual; response.ok rejects redirects without following.
+Added scripts/check-slack-runtime.mjs, which executes the real helper in
+workerd with temporary D1 and a fake Slack transport. Delivery, duplicate
+prevention and redirect rejection passed. No browser or real-account sign-in
+test was run.
+
+Deployed Worker version e3f40aad-f2ae-4234-9187-7141ca615ee0, preserving bindings,
+secrets, domains and the five-minute cron. This supersedes the notification
+code's earlier undeployed status. Retried the reported queued alert through the
+corrected delivery handler against production D1; Slack accepted it, and D1
+recorded sent_at on delivery attempt 2. No email/name/account ID was sent to
+Slack. The actual webhook remains only in ignored local settings and Cloudflare
+secrets. Source changes remain local until the pending Git publication scope
+is resolved; do not retry the blocked analytics/audit push without approval.
+
+## Slack registration alerts — December 12, 2026 (implementation)
+
+Added a durable registration-notification outbox, Google/email new-account hooks
+and a five-minute retry cron. Alerts contain only method and time. Logins,
+password resets and adding a password to an existing Google account do not
+create registration alerts. Local account checks passed 28/28 and email/Slack
+transport checks passed 12/12 using mocks; no real registration was performed.
+
+The user created the Slack app Prayers With Promises Registrations in workspace
+T0CRZ0BKBLN, granting only incoming-webhook. Their selected destination is
+#all-prayers-with-promises. The supplied webhook is stored only in ignored local
+.dev.vars and Cloudflare secret SLACK_REGISTRATION_WEBHOOK_URL; never reproduce
+it in project documentation, reports or commits. Website browser tests remain
+stopped at the user's request. Notification code requires migration 0003 and a
+Worker deployment before alerts are active on production.
+
+Commit 27066a6 contains the earlier remaining project work locally. Its push was
+blocked by automatic approval review because the public repository would receive
+analytics/audit artifacts; explicit publication approval is still pending. Do
+not retry that push or publish those artifacts through another route without
+resolving that approval.
+
 ## Remaining project work committed — December 12, 2026
 
 The user clarified that all pending project changes should be committed and

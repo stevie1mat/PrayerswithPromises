@@ -4,6 +4,7 @@ import { canonicalRedirect } from './canonical'
 
 import { accountsConfigured, currentUser, googleCallback, logout, sessionInfo, startGoogle } from './auth'
 import { completeEmail, loginEmail, requestEmail } from './email-auth'
+import { deliverRegistrationNotifications } from './notifications'
 import { PayloadError, StorageUnavailable, accountState, readItems, saveItems } from './records'
 import { type AccountUser, type Env, csrfValid, noStore, rateLimit, sameOrigin, tooMany } from './security'
 
@@ -149,4 +150,8 @@ app.onError((error, c) => {
   return c.text('Something went wrong.', 500)
 })
 
-export default app
+export default Object.assign(app, {
+  async scheduled(_event: ScheduledController, env: Env): Promise<void> {
+    await deliverRegistrationNotifications(env)
+  },
+})

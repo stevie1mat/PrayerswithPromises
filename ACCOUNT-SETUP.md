@@ -58,8 +58,21 @@ password-hashing path. No real-account production login was performed.
 - Verifying password setup for an existing Google email preserves its account
   and saves. An email-only user connects Google explicitly while signed in; an
   email match alone does not silently link a Google login.
-- Slack registration alerts are not implemented yet; the user requested accounts
-  first and Slack afterward.
+- Slack registration alerts are queued only when a new Google account or verified
+  email account is created. Adding a password to an existing account, ordinary
+  sign-ins and password resets do not create registration alerts. Messages
+  contain only method and time, without names, emails, IDs or saved content.
+- Set the incoming webhook in the secret `SLACK_REGISTRATION_WEBHOOK_URL`, locally
+  in ignored `.dev.vars` and in Cloudflare's secret store. The selected channel is
+  `#all-prayers-with-promises`. Never put the real URL in source control.
+- Apply `0003_registration_notifications.sql` before deploying the new Worker.
+  A durable outbox saves an alert in the same transaction as its account. Delivery
+  runs after registration and retries via a five-minute cron. Failed alerts back
+  off, up to eight attempts; failed rows remain available for operator inspection.
+  A crash after Slack accepts a message but before D1 marks it sent may duplicate
+  delivery. Slack failure does not fail registration.
+- The webhook is configured separately from deploying the notification code.
+  Saving the secret alone does not activate registration alerts on an older Worker.
 
 ## Validation
 

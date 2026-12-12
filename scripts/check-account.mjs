@@ -120,7 +120,7 @@ async function main() {
   try {
     await runtime.ready
     const localDb = await runtime.getD1Database('DB')
-    for (const name of ['0001_accounts.sql', '0002_email_accounts.sql']) {
+    for (const name of ['0001_accounts.sql', '0002_email_accounts.sql', '0003_registration_notifications.sql']) {
       const sql = readFileSync(join(root, 'migrations', name), 'utf8').replace(/--[^\n]*/g, '').split(';').map(x => x.trim()).filter(Boolean)
       for (const statement of sql) await localDb.prepare(statement).run()
     }

@@ -1,5 +1,6 @@
 import { deleteCookie, getCookie, setCookie } from 'hono/cookie'
 import { emailConfigured } from './email-auth'
+import { registrationNotification, scheduleRegistrationNotifications } from './notifications'
 
 import {
   CSRF_COOKIE,
@@ -262,9 +263,10 @@ async function upsertUser(c: AppContext, claims: Claims, linkUserId?: string): P
   const passwordAccount = await db.prepare('SELECT user_id FROM email_credentials WHERE email = ?').bind(email).first()
   if (passwordAccount) throw new Error('link')
   const id = `usr_${randomToken(16)}`
-  await db.prepare('INSERT INTO users (id, google_sub, email, name, picture, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)')
-    .bind(id, sub, email, name, picture, now, now)
-    .run()
+  await db.batch([
+    db.prepare('INSERT INTO users (id, google_sub, email, name, picture, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)').bind(id, sub, email, name, picture, now, now),
+    registrationNotification(db, id, 'google', now),
+  ])
   return id
 }
 
@@ -320,6 +322,7 @@ export async function googleCallback(c: AppContext) {
     const claims = await verifyIdToken(token.id_token, clientId, attempt.nonce)
     const userId = await upsertUser(c, claims, attempt.linkUserId)
     await registerSessionCookie(c, userId)
+    scheduleRegistrationNotifications(c)
     return c.redirect(backTo(origin, attempt.returnTo, 'ok'), 302)
   } catch (error) {
     return c.redirect(backTo(origin, attempt.returnTo, 'error', error instanceof Error && error.message === 'link' ? 'link' : 'verify'), 302)

@@ -13,6 +13,7 @@ export type Env = {
   SITE_ORIGIN?: string
   RESEND_API_KEY?: string
   EMAIL_FROM?: string
+  SLACK_REGISTRATION_WEBHOOK_URL?: string
 }
 
 export type AccountUser = { id: string; email: string; name: string | null; picture: string | null }

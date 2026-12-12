@@ -8,7 +8,7 @@ import { resolve } from 'node:path'
 
 const sqlite = new DatabaseSync(':memory:')
 sqlite.exec('PRAGMA foreign_keys = ON;')
-for (const name of ['0001_accounts.sql', '0002_email_accounts.sql']) sqlite.exec(readFileSync(`migrations/${name}`, 'utf8'))
+for (const name of ['0001_accounts.sql', '0002_email_accounts.sql', '0003_registration_notifications.sql']) sqlite.exec(readFileSync(`migrations/${name}`, 'utf8'))
 const db = {
   prepare(sql) {
     let args = []
@@ -32,6 +32,8 @@ const app = (await import(pathToFileURL(resolve('dist/prayers_with_promises/inde
 const cookies = new Map()
 const originalFetch = globalThis.fetch
 const mail = []
+const slack = []
+let failSlack = false
 let failDelivery = false
 let passed = 0
 function check(name) { passed++; console.log(`  ok  ${name}`) }
@@ -47,6 +49,11 @@ const call = async (path, body, extra = {}) => {
 }
 const tokenFrom = text => new URLSearchParams(new URL(text.match(/http:\/\/localhost\/account#[^\s]+/)[0]).hash.slice(1)).get('token')
 globalThis.fetch = async (url, options) => {
+  if (new URL(url).hostname === 'hooks.slack.com') {
+    assert.equal(options.redirect, 'manual', 'Use the redirect mode supported by the deployed Worker compatibility date')
+    slack.push(JSON.parse(options.body))
+    return new Response(failSlack ? 'unavailable' : 'ok', { status: failSlack ? 503 : 200 })
+  }
   assert.equal(String(url), 'https://api.resend.com/emails', 'Unexpected outgoing request')
   assert.equal(options.headers.authorization, 'Bearer local-test-key')
   if (failDelivery) return Response.json({ error: 'unavailable' }, { status: 503 })
@@ -119,5 +126,32 @@ try {
   assert.match(credential.password_hash,/^scrypt:16384:8:5:/)
   assert.ok(!credential.password_hash.includes('passphrase'))
   check('passwords are salted scrypt hashes, never plaintext')
+  assert.equal(sqlite.prepare('SELECT count(*) AS n FROM registration_notifications').get().n, 1)
+  assert.equal(sqlite.prepare('SELECT method FROM registration_notifications').get().method, 'email')
+  check('only completed new registrations queue alerts; login and recovery do not')
+  await app.scheduled({}, env)
+  assert.equal(slack.length, 0)
+  env.SLACK_REGISTRATION_WEBHOOK_URL = 'https://' + 'hooks.slack.com/services/' + ['TTEST','BTEST','LOCALTEST'].join('/')
+  failSlack = true
+  await app.scheduled({}, env)
+  assert.equal(slack.length, 1)
+  let notification = sqlite.prepare('SELECT * FROM registration_notifications').get()
+  assert.equal(notification.sent_at, null)
+  assert.equal(notification.attempts, 1)
+  assert.ok(notification.next_attempt_at > Date.now())
+  check('Slack failures remain queued with bounded retries instead of breaking registration')
+  failSlack = false
+  sqlite.exec('UPDATE registration_notifications SET next_attempt_at = 0')
+  await Promise.all([app.scheduled({}, env), app.scheduled({}, env)])
+  notification = sqlite.prepare('SELECT * FROM registration_notifications').get()
+  assert.ok(notification.sent_at)
+  assert.equal(slack.length, 2)
+  assert.match(slack[1].text, /Email \(verified\)/)
+  assert.ok(!JSON.stringify(slack[1]).includes('reader@example.com'))
+  assert.ok(!JSON.stringify(slack[1]).includes('Reader'))
+  assert.ok(!JSON.stringify(slack[1]).includes(registrationToken))
+  await app.scheduled({}, env)
+  assert.equal(slack.length, 2)
+  check('concurrent workers send once, completed alerts stay sent, and messages omit personal data')
   console.log(`Email delivery checks passed: ${passed}/${passed}. No real email sent.`)
 } finally { globalThis.fetch = originalFetch; sqlite.close() }

@@ -2,6 +2,7 @@ import { deleteCookie } from 'hono/cookie'
 import { registerSessionCookie } from './auth'
 import { type AppContext, CSRF_COOKIE, DAY_MS, SESSION_COOKIE, csrfValid, hmac, noStore, randomToken, sameOrigin, secureCookies, sha256Hex, siteOrigin, tooMany } from './security'
 import { checkPassword, hashPassword, validPassword } from './passwords'
+import { registrationNotification, scheduleRegistrationNotifications } from './notifications'
 
 export function emailConfigured(env: AppContext['env']): boolean {
   return Boolean(env.DB && env.SESSION_SECRET && env.RESEND_API_KEY && env.EMAIL_FROM)
@@ -144,6 +145,7 @@ export async function completeEmail(c: AppContext) {
   userId = existing?.id || `usr_${randomToken(16)}`
   const statements = []
   if (!existing) statements.push(db.prepare('INSERT INTO users (id, google_sub, email, name, picture, created_at, updated_at) VALUES (?, ?, ?, ?, NULL, ?, ?)').bind(userId, `local:${userId}`, token.email, token.name, now, now))
+  if (!existing) statements.push(registrationNotification(db, userId, 'email', now))
   statements.push(
     db.prepare('INSERT INTO email_credentials (email, user_id, password_hash, verified_at, updated_at) VALUES (?, ?, ?, ?, ?)').bind(token.email, userId, passwordHash, now, now),
     db.prepare('DELETE FROM email_tokens WHERE email = ?').bind(token.email),
@@ -151,6 +153,7 @@ export async function completeEmail(c: AppContext) {
   try { await db.batch(statements) } catch {
     return c.json({ error: 'Account setup did not finish. If already registered, sign in; otherwise request a new verification link.' }, 409)
   }
+  scheduleRegistrationNotifications(c)
   if (!await registerSessionCookie(c, userId, passwordHash)) return c.json({ ok: true, message: 'Your account is ready. Sign in with your current password.' })
   return c.json({ ok: true, message: 'Email verified. Your account is ready.' })
 }
