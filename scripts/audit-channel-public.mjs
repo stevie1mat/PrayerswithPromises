@@ -1,6 +1,6 @@
 // Read-only public audit of the Prayers With Promises channel.
 // Uses YouTube's public web data only. No API key, cookies or account access.
-// Writes channel-audit/website-audit/public-backup.json
+// Writes a public metadata snapshot; CHANNEL_AUDIT_OUTPUT can preserve an earlier backup.
 import { writeFile, mkdir } from "node:fs/promises";
 
 const CHANNEL = "UCLYAvOLIC0vYV9mnIaqXLXQ";
@@ -121,6 +121,8 @@ async function details(id) {
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       const j = await r.json();
       return {
+        metadataAvailable: Boolean(j.videoDetails),
+        channelId: j.videoDetails?.channelId || "",
         description: j.videoDetails?.shortDescription || "",
         keywords: j.videoDetails?.keywords || [],
         category: j.microformat?.playerMicroformatRenderer?.category || "",
@@ -176,37 +178,26 @@ console.log("uploads playlist:", uploads.size);
 const all = new Map([...uploads, ...videos, ...shorts]);
 console.log("unique uploads:", all.size);
 
+const path = process.env.CHANNEL_AUDIT_OUTPUT || "channel-audit/website-audit/public-backup.json";
+const { dirname } = await import("node:path");
+await mkdir(dirname(path), { recursive: true });
 const out = [];
-let n = 0;
-for (const v of all.values()) {
-  const d = await details(v.id);
-  out.push({ ...v, ...d, kind: shorts.has(v.id) && !videos.has(v.id) ? "short" : "video" });
-  n++;
-  if (n % 25 === 0) console.log("descriptions:", n);
-  await sleep(200);
-}
-
-await mkdir("channel-audit/website-audit", { recursive: true });
-const path = "channel-audit/website-audit/public-backup.json";
-await writeFile(
-  path,
-  JSON.stringify(
-    {
-      capturedAt: new Date().toISOString(),
-      channel: CHANNEL,
-      source: "public YouTube web data (no account access)",
-      channelDescription: channel.description,
-      channelLinks: channel.links,
-      counts: {
-        videosTab: videos.size,
-        shortsTab: shorts.size,
-        uploadsPlaylist: uploads.size,
-        total: out.length,
-      },
-      items: out,
-    },
-    null,
-    2,
-  ) + "\n",
-);
-console.log("wrote", path);
+const pending = [...all.values()];
+let cursor = 0;
+const snapshot = () => ({capturedAt:new Date().toISOString(),channel:CHANNEL,source:"public YouTube web data (no account access; no API key)",channelDescription:channel.description,channelLinks:channel.links,counts:{videosTab:videos.size,shortsTab:shorts.size,uploadsPlaylist:uploads.size,total:all.size,captured:out.length},items:out});
+// Each completed description is flushed so an interrupted audit remains reviewable.
+const { appendFile } = await import("node:fs/promises");
+const incremental = path.replace(/\.json$/, ".jsonl");
+await writeFile(incremental, "");
+await Promise.all(Array.from({length:4}, async()=>{
+ while(cursor<pending.length){
+  const v=pending[cursor++];
+  const d=await details(v.id);
+  const item={...v,...d,kind:shorts.has(v.id)&&!videos.has(v.id)?"short":"upload"};
+  out.push(item);
+  await appendFile(incremental,JSON.stringify(item)+"\n");
+  if(out.length%25===0)console.log("descriptions:",out.length,"/",pending.length);
+ }
+}));
+await writeFile(path,JSON.stringify(snapshot(),null,2)+"\n");
+console.log("wrote",path);

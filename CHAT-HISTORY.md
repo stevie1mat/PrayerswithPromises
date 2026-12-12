@@ -2,6 +2,16 @@
 
 Saved December 10, 2026. Workspace: `/Users/stevenmathew/Downloads/Lampstand`.
 
+## Remaining project work committed — December 12, 2026
+
+The user clarified that all pending project changes should be committed and
+pushed, including the earlier homepage promise implementation, audit helpers,
+reports and test evidence. The follow-up includes that work and the npm lockfile.
+Python caches and local secrets remain ignored. No browser checks or manual
+production deployment were performed for this follow-up. The account code was
+already pushed in 9e8c12d; the earlier note that homepage/audit work remains
+local is superseded once this follow-up push completes.
+
 ## Email accounts — December 12, 2026 (implemented; Worker not deployed)
 
 Added optional email registration, verified password creation, email/password
@@ -31,6 +41,77 @@ are not implemented yet; the user requested accounts first, Slack afterward.
 
 This commit is scoped to account code/configuration, its migration and docs.
 Pending homepage promise and channel-audit work remain local.
+
+## Promise for the day — December 12, 2026 (local, not deployed)
+
+A daily promise is now the highlight of the home page. There is no promise
+page: the owner asked to show only the home page section. Only today's promise
+is shown; the other days are never listed.
+
+- `scripts/promise-sources.mjs` holds 365 rows in year order:
+  `[book, chapter, from, to|null, theme, start, prayer]`. `start` is the opening
+  words of the verse, so a wrong verse number fails the build. The verse text
+  is never typed by hand: `npm run build:promises`
+  (`scripts/build-promises.mjs`) reads `public/bible/` and writes
+  `src/promises.json` with theme, text, reference, link, prayer and source
+  fields. Change the source file, never the generated JSON.
+- `src/content.ts` re-exports `promises` from that JSON and keeps
+  `todayPromise()` and `dateLabel()`, which use the same UTC day rule as
+  `todayVerse()`. The promise is the same for every visitor all day and turns
+  over at midnight UTC. A leap-year day 366 repeats the first promise.
+- The home section sits directly after the hero and shows the theme, the
+  prayer, the verse, a link to the chapter, and a vertical (9:16) short prayer
+  film. The film is click-to-load: a portrait poster from `i.ytimg.com/.../
+  oardefault.jpg` opens a `youtube-nocookie.com` player in place, so no YouTube
+  page opens.
+- `src/promise-videos.json` maps a public film's publish date (UTC, e.g.
+  `2026-12-08`) to its video id and title: 8–11 December 2026 are filled.
+  `promiseVideo()` uses today's film, or the most recent one before today, so
+  the section always has a film and picks up a new film on its own date. Add
+  each new film to that file when it goes public; scheduled films have no
+  public id yet (12–14 December were scheduled, not public, on this date).
+- The `/promise` route, page, route metadata, prerender entry, Study menu item
+  and footer link were removed.
+- `scripts/check-content.mjs` checks all 365 entries (quoted text matches the
+  KJV file, label and link point at the quoted chapter, unique references,
+  count is 365) and checks the film map (valid dates, 11-character ids, unique
+  ids, titles). `scripts/check-seo.py` now checks alt text and dimensions on
+  every homepage image and the two local photographs, because the poster is a
+  third, remote image.
+
+Build passed (8,750 documents, 7,560 canonical sitemap URLs), typecheck passed,
+`check:content` (365 promises and 4 films), `check:seo` and `check:security`
+passed. The home section was viewed at 1280px and 390px; the poster opens the
+portrait player. Nothing is deployed and no git commit was made.
+
+## YouTube website-reference audit — December 11, 2026 (read-only)
+
+User clarified that “all pages” meant the YouTube channel, not the website.
+Refreshed all 255 public upload titles/descriptions with no API key or account
+access. All 255 metadata records were available and belong to the intended
+channel. The uploads playlist covers videos and Shorts; the separate Shorts-tab
+parser returned no items, so no separate Shorts count is claimed.
+
+Other-domain upload counts (titles/descriptions combined): biblequizcompetition.com
+80 (56 titles, 24 descriptions); phinstudio.com 26; thegospelwords.com 12;
+cherrydove.blogspot.com 14; instagram.com 34. There are 118 distinct uploads
+referencing the three retired domains. Counts overlap across domains. Some
+song-specific URLs are source/lyric credits rather than homepage promotion.
+YouTube links are inventoried separately. Current profile header website link
+and channel description point to prayerswithpromises.com; none of the 255
+upload descriptions currently contains that domain.
+
+Primary report: channel-audit/youtube-domain-audit/REPORT.md. Per-upload URLs
+and exact fields/line numbers: affected-uploads.md and external-references.csv.
+Fresh metadata: public-snapshot.json and incremental public-snapshot.jsonl.
+Original website-audit/public-backup.json remains intact. The audit helper now
+supports CHANNEL_AUDIT_OUTPUT and incremental four-worker metadata capture.
+
+Also checked available metadata for seven public playlists; no description
+text was supplied for those playlist records and their titles contain no website.
+No YouTube metadata/settings were edited. Comments, pinned comments, upload
+defaults, private/unlisted uploads and on-screen video/audio website references
+were not inspected. No website changes or deployment were made for this audit.
 
 ## Google OAuth production — December 11, 2026
 

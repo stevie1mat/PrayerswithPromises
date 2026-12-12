@@ -1,0 +1,20 @@
+Your account
+
+Local QA Reader
+
+qa.reader@example.test
+
+Saved to your account
+Sign-in methods
+
+Email and password are enabled.
+
+Connect Google to this account
+
+You’re signed in.
+
+Saved items are private to your account. Signing out removes them from this device’s view.
+
+Sign out
+
+Without an account, your progress stays in this browser. Clearing browser data removes it.

@@ -47,10 +47,12 @@ for route,meta in manifest.items():
     if route=='/':
         for heading in ['Go deeper than a verse.', 'Begin where you are.', 'Read freely. Return when you need.']:
             assert heading in html,('homepage section missing from initial HTML',heading)
-        assert len(page.images)==2,'Homepage photographs missing from initial HTML'
         for image in page.images:
             assert image.get('alt','').strip(),'Homepage image needs descriptive alt text'
             assert image.get('width') and image.get('height'),'Homepage image dimensions missing'
+        photos=[i for i in page.images if i.get('src','').startswith('/')]
+        assert len(photos)==2,'Homepage photographs missing from initial HTML'
+        for image in photos:
             assert (root/image['src'].lstrip('/')).is_file(),('Missing homepage image',image['src'])
         assert 'opacity:0' not in html,'Initial homepage content must be visible without JavaScript'
     assert urlsplit(page.canonical[0]).netloc=='prayerswithpromises.com',(route,'incorrect canonical domain')

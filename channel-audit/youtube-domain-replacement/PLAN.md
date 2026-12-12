@@ -1,0 +1,128 @@
+# Website replacements
+
+124 affected public uploads. Existing YouTube recording/channel/playlist links and lyric text are retained. Original metadata is backed up before applying changes.
+
+- uhx4Uy2ZOTU — title, description — Prayers With Promises | Daily Blessed Prayer #59 #prayers #morningprayer #prayeroftheday
+- mdUmXyDbuy4 — title, description — Prayers With Promises | Daily Blessed Prayer #58 #prayers #morningprayer #prayeroftheday
+- R7rt7sAEko0 — title, description — Prayers With Promises | Daily Blessed Prayer #56 #prayers #morningprayer #prayeroftheday
+- h7QqUE5xDVY — title, description — Prayers With Promises | Daily Blessed Prayer #54 #prayers #morningprayer #prayeroftheday
+- 47NdjqdVMJQ — title, description — Prayers With Promises | Daily Blessed Prayer #57 #prayers #morningprayer #prayeroftheday
+- G28a5kpWXXY — title, description — Prayers With Promises | Daily Blessed Prayer #55 #prayers #morningprayer #prayeroftheday
+- 4Hxa_9_XNjQ — title, description — Prayers With Promises | Daily Blessed Prayer #53 #prayers #morningprayer #prayeroftheday
+- F5bkpYumYY0 — title, description — Prayers With Promises | Daily Blessed Prayer #52 #prayers #morningprayer #prayeroftheday
+- qWUGGOuyEaA — title, description — Prayers With Promises | Daily Blessed Prayer #50 #prayers #morningprayer #prayeroftheday
+- YQDmOJPpBps — title, description — Prayers With Promises | Daily Blessed Prayer #51 #prayers #morningprayer #prayeroftheday
+- FBOJJ1Mz038 — title, description — Prayers With Promises | Daily Blessed Prayer #50 #prayers #morningprayer #prayeroftheday
+- UTI9eV9Nl5Y — title, description — Prayers With Promises | Daily Blessed Prayer #47 #prayers #morningprayer #prayeroftheday
+- 75sPgWlbcXo — title, description — Prayers With Promises | Daily Blessed Prayer #49 #prayers #morningprayer #prayeroftheday
+- PhftUxy4JB8 — title, description — Prayers With Promises | Daily Blessed Prayer #46 #prayers #morningprayer #prayeroftheday
+- QftdhAiD2-k — title, description — Prayers With Promises | Daily Blessed Prayer #48 #prayers #morningprayer #prayeroftheday
+- N3blPmMppIE — title, description — Prayers With Promises | Daily Blessed Prayer #45 #prayers #morningprayer #prayeroftheday
+- HeBPle0bhx8 — title, description — Prayers With Promises | Daily Blessed Prayer #46 #prayers #morningprayer #prayeroftheday
+- 9NLKJr4XAvk — title, description — Prayers With Promises | Daily Blessed Prayer #44 #prayers #morningprayer #prayeroftheday
+- 7I3vjMGO3qk — title, description — Prayers With Promises | Daily Blessed Prayer #47 #prayers #morningprayer #prayeroftheday
+- e1s7ASlaUlA — title, description — Prayers With Promises | Daily Blessed Prayer #43 #prayers #morningprayer #prayeroftheday
+- SgZybgcaR6o — title, description — Prayers With Promises | Daily Blessed Prayer #42  #prayers #morningprayer #prayeroftheday
+- gJoXbG2o93U — title, description — Prayers With Promises | Daily Blessed Prayer #41  #prayers #morningprayer #prayeroftheday
+- i7XY4qjIxzM — title, description — Prayers With Promises | Daily Blessed Prayer #39  #prayers #morningprayer #prayer #nightprayer
+- b6uDP9t7Xh0 — title, description — Prayers With Promises | Daily Blessed Prayer #37 #prayers #morningprayer #prayer #nightprayer
+- vzIDmCabn8U — title, description — Prayers With Promises | Daily Blessed Prayer #36 #prayers #morningprayer #prayer #nightprayer
+- 02N8vdQkmM8 — title, description — Prayers With Promises | Daily Blessed Prayer #38 #prayers #morningprayer #prayer #nightprayer
+- ifM3XCZetwk — title, description — Prayers With Promises | Daily Blessed Prayer #35 #prayers #morningprayer #prayer #nightprayer
+- -BWM9rj9_TY — title, description — Prayers With Promises | Daily Blessed Prayer #35 #prayers #morningprayer #prayer #nightprayer
+- ICOX4Eg3WQs — title, description — Prayers With Promises | Daily Blessed Prayer #33 #prayers #morningprayer #prayer #nightprayer
+- MD5lmtO6cQc — title, description — Prayers With Promises | Daily Blessed Prayer #34 #prayers #morningprayer #prayer #nightprayer
+- GN4uWsYP2SU — title, description — Prayers With Promises | Daily Blessed Prayer #32 #prayers #morningprayer #prayer #nightprayer
+- 5sIs1bKqayc — title, description — Prayers With Promises | Daily Blessed Prayer #31 #prayers #morningprayer #prayer #nightprayer
+- dZy5vg2qcc0 — title, description — Prayers With Promises | Daily Blessed Prayer #30 #prayers #morningprayer #prayer #nightprayer
+- Dp41zPcHRF0 — title, description — Prayers With Promises | Daily Blessed Prayer #29 #prayers #morningprayer #prayer #nightprayer
+- 3okJvh83c3I — title, description — Prayers With Promises | Daily Blessed Prayer #30 #prayers #morningprayer #prayer #nightprayer
+- 5HbaIGqU6P8 — title, description — Prayers With Promises | Daily Blessed Prayer #28 #prayers #morningprayer #prayer #nightprayer
+- LROG9hBYLZE — title, description — Prayers With Promises | Daily Blessed Morning Prayer #28 #prayers #morningprayer #prayer
+- NtXUh3IRnpo — title, description — Prayers With Promises | Daily Blessed Morning Prayer #27 #prayers #morningprayer #prayer
+- DC-6wC0N-LI — title, description — Prayers With Promises | Daily Blessed Morning Prayer #26 #prayers #morningprayer #prayer
+- 5956rpcuCwg — title, description — Prayers With Promises | Daily Blessed Morning Prayer #24 #prayers #morningprayer #prayer
+- YaWQ_gNVCD0 — title, description — Prayers With Promises | Daily Blessed Morning Prayer #25 #prayers #morningprayer #prayer
+- RJho4cbb4mA — title, description — Prayers With Promises | Daily Blessed Evening Prayer #prayers #eveningprayer  #prayerrequest
+- mrknPUFyiU0 — title, description — Prayers With Promises | Daily Blessed Morning Prayer #21 #prayers #morningprayer #prayer
+- c4XMxAaqjCE — title, description — Prayers With Promises | Daily Blessed Morning Prayer #23 #prayers #morningprayer #prayer
+- mk9Iv7NWj-k — title, description — Prayers With Promises | Daily Blessed Morning Prayer #22 #prayers #morningprayer #prayer
+- IkorofWR9BI — title, description — Prayers With Promises | Daily Blessed Evening Prayer #prayers #eveningprayer  #prayerrequest
+- xYSCUZcqmEE — title, description — Prayers With Promises | Daily Blessed Morning Prayer #18 #prayers #morningprayer #prayer
+- IoyAPD_Fzjs — title, description — Prayers With Promises | Daily Blessed Morning Prayer #20 #prayers #morningprayer #prayer
+- 6qxxff7V01Y — title, description — Prayers With Promises | Daily Blessed Morning Prayer #19 #prayers #morningprayer #prayer
+- ck_gRdJWqzE — title, description — Prayers With Promises | Daily Blessed Morning Prayer #17 #prayers #morningprayer #prayer
+- 23OfGj4IvLM — title, description — Prayers With Promises | Daily Blessed Morning Prayer #15 #prayers #morningprayer #prayer
+- 8ebWbC-YN8k — title, description — Prayers With Promises | Daily Blessed Morning Prayer #16 #prayers #morningprayer #prayer
+- u9N15DXzaSM — title, description — Prayers With Promises | Daily Blessed Morning Prayer #14 #prayers #morningprayer #prayer
+- hLVfow8sFao — title, description — Prayers With Promises | Daily Blessed Morning Prayer #13 #prayers #morningprayer #prayer
+- o7fXxoctOEU — title, description — Prayers With Promises | Daily Blessed Morning Prayer #12 #prayers #morningprayer #prayer
+- _yBZcD6Q5C8 — title, description — Prayers With Promises | Daily Blessed Morning Prayer #12 #prayers #morningprayer #prayer
+- 0G5ToatI01w — description — Aakasha Lakshanangal Kando Kando With Lyrics | Malayalam Christian Devotional Song
+- qn_7IRzlJ_w — description — SUN MERI PRATHANA UTAR DE SUNKE | HINDI DEVOTIONAL SONG
+- khmY4SUDmRQ — description — Yeshu Enikethra Nallavanaam Kleshameshaathenne  |  യേശു എനിക്കെത്ര Devotional Malayalam Song
+- ndYjpg9_E8c — description — Ho Teri Stuti Aur Aradhana | हो तेरी स्तुति और आराधना Hindi Christian Devotional Song With Lyrics
+- E3KJvzs3CUc — description — HALLELUJAH STUTI GAYE HUM | हालेलुयाह स्तुति गायें हम - LYRICS, CHORDS & MP3 DOWNLOAD
+- 6ZiXPgeXtNk — description — Psalm 14 Bible Reading In Malayalam | Daily Bible Reading | Sis. Laly Johnson
+- N0RKbtByjVI — description — Stuti Aaraadhnaa Upar Jaati Hai | स्तुति आराधना ऊपर  Full Song With Lyrics, Chords & MP3 Download
+- j0WZjODZoL8 — description — Psalm 1 Bible Reading In Malayalam | Daily Bible Reading | Sis. Laly Johnson
+- XJDz64NQXLc — description — Puthiyathu Cheyunna Daivam -  God Who Does New Things | Short Malayalam Christian Morning Message
+- tTlH82D6Kv4 — description — Morning Manna: Allavillata Anugraham - Immeasurable Blessings | Malayalam Message -Sis. Laly Johnson
+- FkO6EUS5m-Q — description — Morning Manna | Ulsava Vasthram | Short Malayalam Message | Sis. Laly Johnson
+- UwmzFoiVPto — description — Morning Manna | Isaiah 41:10-11 | Malayalam Short Message | Morning Devotional | Sis. Laly Johnson
+- 17TRB6liXdM — description — Morning Manna | Thakkasamayathu Karudunna Daivam | God Who Provides | Sis. Laly Johnson
+- m7A0puPYG3Y — description — Morning Manna | Kashtada - Suffering | Malayalam Short Message | Sis. Laly Johnson
+- aKaZBinGHOg — description — Morning Manna | Anuthapam - Repentance | Malayalam Short Message | Sis. Laly Johnson
+- X1DQxH4JuMg — description — Morning Manna | Vishwasthada - Faithfulness | Malayalam Short Message | Sis. Laly Johnson
+- GoHB9OVKxpU — description — Njan Ninne Kai Vidumo With Lyrics | Full Malayalam Devotional Music
+- FoCIvJ_UYW0 — description — Aa Aa Ennum Kanum Yeshu Rajane | Malayalam Christian Song With Lyrics
+- tEBRXOYLjz0 — description — Aakasame Kelkka Bhoomiye | Christian Malayalam Whatsapp Status | Instagram Status
+- TtTYECgK0bo — description — Teri ichchha poori ho jaye | तेरी इच्छा पूरी हो जाये | With Lyrics  | Amit Kamble
+- CyjT-G-WHDA — description — Yeshuvil En Thozhane Kande | Full Malayalam Christian Song With Lyrics | Singer : Kester
+- LcS0UCIv-1M — description — Pranapriya Yeshunaadha by Lt. Bro Chikku Kuriakose with lyrics
+- CHV_aOyQ3og — description — Yeshuvil En Thozhane Kande | Christian Malayalam Devotional Songs Whatsapp Status, Instagram & Reels
+- wj5W1MoWIA0 — description — Mera Yeshu Hai Mujhko Bhala | Ente Yeshu Enikku Nallavan Hindi Version With Lyrics
+- IKQZPU76v_E — description — Iniyethra Naalippadakil Njan | Christian Malayalam Song with Lyrics | Pr Woeilson | Sruthy Joy
+- 9nvW5Hy3vFY — description — Ninnoden Daivame Njan Cheratte | Christian Malayalam Devotional Songs Whatsapp Status
+- eQmZiPO6Ozk — description — Saadhu Enne Kai Vidathe | Christian Malayalam Devotional Status | With Lyrics
+- dOjwNf0ZEV0 — description — Aashwaasathin Uravidamaam Kristhu | Christian Malayalam Devotional Status | With Lyrics
+- IK-R0YC31Qo — description — DailyPictureBibleVerses | Psalm 105:1 | Daily Video Bible Verses
+- J9UdUbQrH1w — description — DailyPictureBibleVerses | Proverbs 23:4 | Daily Video Bible Verses
+- iaGQP3Nz35o — description — Thee pole Iranganame | Anthyakala abhishekam | Christian Malayalam Song with Lyrics
+- RED0b8Hc48I — description — Azhalerum jeevitha maruvil | Christian Malayalam Devotional Status | With Lyrics
+- DXxqETIQyWs — description — DailyPictureBibleVerses | 1 Corinthians 2:27 | Daily Video Bible Verses
+- aOmAnM0U5_k — description — DailyPictureBibleVerses | John 14:6 | Daily Video Bible Verses
+- Qo8hBLbcPEc — description — DailyPictureBibleVerses | 2 Timothy 1:7 | Daily Video Bible Verses
+- VtWi46OvikI — description — Innayolam Enne Nadathi | Christian Malayalam Devotional Status | With Lyrics
+- s1x8-3w19xs — description — DailyPictureBibleVerses | Psalm 62:7 | Daily Video Bible Verses
+- EVkZZS7qcpg — description — DailyPictureBibleVerses | Luke 6:28 | Daily Video Bible Verses
+- 7PFXilDzGYc — description — DailyPictureBibleVerses | Isaiah 40:8 | Daily Video Bible Verses
+- 8XVdRsrEo5A — description — DailyPictureBibleVerses | Jeremiah 29:11 | Daily Video Bible Verses
+- 1dC0vWmr1hA — description — DailyPictureBibleVerses | Romans 1:17 | Daily Video Bible Verses
+- DDfwkjaPUc4 — description — Manna Jaya Jaya | Christian Malayalam Devotional Status | With Lyrics
+- _NJd1r2gPmo — description — Ente daivam swarga simhaassanam thannile | Christian Devotional Malayalam Status | With Lyrics
+- 9-CF_f4H4HI — description — Ithratholam Yahova Sahayichu | Christian Malayalam Devotional Status | With Lyrics
+- FcsqvBuNYfc — description — Lokamam gambhira varidhiyil | Christian Malayalam Devotional Songs | Whatsapp Status
+- 0iKUxiCfq_4 — description — गिन गिन के स्तुति करूँ | Gin Gin Ke Stuthi Karu | Hindi Christian Devotional Songs Whatsapp Status |
+- toymNijL4JM — description — Ente Daivam Mahathwathil | Christian Malayalam Devotional Whatsapp Status | With Lyrics
+- 3Ghw0jLRCzs — description — Aswasame Enikkere Thingeedunnu | Christian Malayalam Devotional Song Status | With Lyrics
+- 7o2Iu_CHt9s — description — Ellam Ange Mahathwatthinay | Christian Devotional Songs Whatsapp Status | Malayalam Christian Songs
+- eYV-DZRk1H0 — description — Neeyente Sarvavum | Christian Malayalam Devotional Status | Lt. Bro. Chikku Kuriakose
+- u1qz6uOejSc — description — Penthicostu Naalil Munmazha Peyaicha | Christian Malayalam Devotional Status | Kester Orginals
+- k8H0X8Z8-9k — description — Anugrahathin Adhipathiye | Malayalam Devotional Status | Lt. Bro. Chikku Kuriakose
+- yS7FHdiVtVk — description — Aaswassatthin Uravidamam Kristthu | Christian Malayalam Devotional Song | Whatsapp Status
+- 6F4eflhU7FM — description — Seeyon Sanchari Njan | സീയോൻ സഞ്ചാരി | Malayalam Christian Devotional Whatsapp Status | Instagram
+- Zzi-p355vzA — description — Nanniyode njan Sthuthi Paadidum | നന്ദിയോടെ ഞാൻ സ്തുതിപാടിടും |  Christian Malayalam Status
+- ydAAFtLdfJg — description — Athyunnathante Maravinkal | | Christian Malayalam Status | Christian Devotional Songs |
+- gWAlDGmUOLc — description — Psalm 150 Short Meditation | Scripture Reading | Daily Devotionals | Daily Verse | Daily Bible
+- CpCe93jf46w — description — Katte Kadale Vaa Daivathe Sthuthipin| Christian Malayalam Status | Christian Devotional Songs |
+- QCb8nUWTsC0 — description — You Are All In All | Christian English Status | Hillsong Orginals | With Lyrics
+- jhXhnmgXN84 — description — Loke njanen ottam thikachu swarga | Christian Malayalam Status |  | Pr. Lordson Antony
+- Ez0wxyiWt0Q — description — Ente Daivam Swarga Simhaassanam | Christian Malayalam Status | Devotional Songs
+- 0wI40ns1NO4 — description — Enikkai karuthunnavan | Christian Malayalam Status | Christian Devotional Song
+- 45uKhoZXahc — description — Onnumillaykayil ninnenne ninnude | Christian Malayalam Status | Devotional Songs | Stephen Devassy
+- CKTeVx9Ykhg — description — En Sankadangal Sakalavum | Christian Malayalam Status | Stephen Devassy
+- u6E1MgSMhM0 — description — Kannin Manipol Enne Karuthum – കണ്ണിൻ മണിപോൽ എന്നെ | Christian Malayalam Status | With Lyrics
+- 2gj-czV22fA — description — Azhalerum Jeevitha Maruvil - അഴലേറുംജീവിതമരുവിൽ | Christian Malayalam Status | With Lyrics
+- VwGSr72Qpho — description — Christian Malayalam Status | Rakshitavine Kanka Paapi - Chikku Kuriakose | Whatsapp | Instagram
+- dYEUiIBu-gc — description — Nee Mathram Mathi – നീ മാത്രം മതി | Christian Malayalam Status | Kester Orginals

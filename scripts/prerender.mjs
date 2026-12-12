@@ -11,7 +11,8 @@ if (base.protocol !== 'https:' || base.pathname !== '/' || base.search || base.h
 const origin=base.origin
 const read=p=>JSON.parse(readFileSync(p,'utf8'))
 const importTs=async p=>{
- const js=ts.transpileModule(readFileSync(p,'utf8').replace(/import site from ['"]\.\/site\.json['"];?/, `const site = ${JSON.stringify(site)};`),{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText
+ const src=readFileSync(p,'utf8').replace(/import site from ['"]\.\/site\.json['"];?/, `const site = ${JSON.stringify(site)};`).replace(/import promiseData from ['"]\.\/promises\.json['"];?/, `const promiseData = ${readFileSync('src/promises.json','utf8')};`).replace(/import videoData from ['"]\.\/promise-videos\.json['"];?/, `const videoData = ${readFileSync('src/promise-videos.json','utf8')};`)
+ const js=ts.transpileModule(src,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText
  return import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'))
 }
 const content=await importTs('src/content.ts')

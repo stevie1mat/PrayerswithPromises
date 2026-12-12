@@ -1,10 +1,10 @@
-import { ArrowRight, ArrowUpRight, BookOpen, Check, Feather, Music4, Shield, Smile, Sun, Trophy } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, BookOpen, Check, Feather, Music4, Play, Shield, Smile, Sun, Trophy } from 'lucide-react'
 import { useState } from 'react'
 import { Button } from '../components/Button'
 import { Container } from '../components/Container'
 import { Reveal } from '../components/Reveal'
 import { Scaled } from '../components/Scaled'
-import { images, quizzes, stories, verseOfDay } from '../content'
+import { images, promiseVideo, quizzes, stories, todayPromise, verseOfDay } from '../content'
 import discover from '../discover.json'
 import { cx } from '../lib/cx'
 import { usePageMeta } from '../lib/meta'
@@ -24,6 +24,47 @@ function HeroCards(){
  </div>
 }
 function Hero(){return <section className="relative overflow-hidden" aria-labelledby="hero-title"><Container className="grid grid-cols-1 items-center gap-14 pb-16 pt-8 lg:grid-cols-[1fr_540px] lg:gap-10 lg:pb-20 lg:pt-[106px]"><div className="max-w-[560px]"><h1 id="hero-title" className="font-display text-[46px] leading-[1.08] tracking-[-0.03em] text-ink sm:text-[58px] lg:text-[62px]"><span className="block font-light">Prayers With</span><span className="block font-medium">Promises.</span></h1><p className="mt-7 max-w-[490px] text-[17px] leading-[1.6] text-muted">A quiet place for Christian prayers, Malayalam devotional songs, and the Bible. Continue from our YouTube channel into a moment of Scripture, reflection, or learning together.</p><div className="mt-9 flex flex-wrap gap-3.5"><Button href="/prayers" size="lg" arrow>Find a prayer</Button><Button href="/songs" size="lg" variant="outline">Explore songs</Button></div><p className="mt-6 flex items-center gap-2 text-[14px] text-ink"><Check className="size-4 text-flame-ink" /><span className="text-muted">Complete content. No login, email or payment required.</span></p></div><div className="mx-auto w-full max-w-[540px]"><Scaled width={540} height={430}><HeroCards /></Scaled></div></Container></section>}
+function PromiseVideo({video}:{video:{id:string;title:string;date:string;isToday:boolean}}){
+ const [loaded,setLoaded]=useState(false)
+ return <div className="mx-auto w-full max-w-[248px]">
+   {loaded
+    ? <iframe className="aspect-[9/16] w-full rounded-[18px] border border-line bg-ink/5" src={`https://www.youtube-nocookie.com/embed/${video.id}?rel=0`} title={video.title} loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen />
+    : <button type="button" onClick={()=>setLoaded(true)} className="group relative block aspect-[9/16] w-full overflow-hidden rounded-[18px] border border-line bg-ink/5" aria-label={`Play the short prayer: ${video.title}`}>
+        <img src={`https://i.ytimg.com/vi/${video.id}/oardefault.jpg`} alt={`${video.title} — short prayer video`} width={720} height={1280} loading="lazy" className="size-full object-cover" />
+        <span className="absolute inset-0 grid place-items-center bg-ink/10 transition-colors group-hover:bg-ink/20"><span className="grid size-16 place-items-center rounded-full bg-flame-strong text-white shadow-glow"><Play className="ml-0.5 size-7" aria-hidden /></span></span>
+      </button>}
+   <p className="mt-4 text-[12px] font-medium uppercase tracking-[0.14em] text-gold-ink">{video.isToday?'Prayer short for today':'Latest prayer short'} · {video.date.slice(8)}/{video.date.slice(5,7)}</p>
+   <p className="mt-1.5 text-[13.5px] leading-snug text-muted">{video.title}</p>
+ </div>
+}
+function PromiseOfDay(){
+ const {promise,index,total,date}=todayPromise()
+ const video=promiseVideo()
+ return <section aria-labelledby="promise-title" className="pb-4">
+  <Container>
+   <Reveal>
+    <div className="relative overflow-hidden rounded-[var(--radius-panel)] border border-flame-tint bg-flame-soft px-6 py-10 sm:px-10 lg:px-14 lg:py-14">
+     <div className="grid-dots pointer-events-none absolute inset-0 opacity-60 [mask-image:radial-gradient(70%_70%_at_85%_15%,black,transparent)]" />
+     <div className="relative grid gap-10 lg:grid-cols-[1fr_248px] lg:gap-14">
+      <div>
+       <h2 id="promise-title" className="font-display text-[12px] font-medium uppercase tracking-[0.16em] text-gold-ink">Promise for today</h2>
+       <p className="mt-2 text-[13px] text-muted">{date} · Promise {index+1} of {total}</p>
+       <h3 className="mt-5 text-balance font-display text-[26px] font-medium leading-[1.15] tracking-[-0.02em] text-ink sm:text-[32px]">{promise.theme}</h3>
+       <p className="reading-sm mt-4 text-[15px] italic text-flame-ink">{promise.prayer}</p>
+       <blockquote className="reading-sm mt-6 max-w-[620px] text-[22px] leading-[1.55] text-ink sm:text-[26px] lg:text-[28px]">“{promise.text}”</blockquote>
+       <p className="mt-6 max-w-[470px] text-[15px] leading-[1.72] text-muted">Start with the prayer above. Say it slowly, in your own words. Then read the verse and let it answer the prayer. When you are ready, watch the short film. It prays this same promise.</p>
+       <div className="mt-5 flex flex-wrap items-center gap-4">
+        <Link href={promise.href} className="font-display text-[13px] text-muted hover:text-flame-ink">{promise.ref} · KJV</Link>
+        <Button href={promise.href} size="md" arrow>Read the verse in context</Button>
+       </div>
+      </div>
+      {video ? <div className="lg:border-l lg:border-flame-tint lg:pl-10"><PromiseVideo video={video} /></div> : null}
+     </div>
+    </div>
+   </Reveal>
+  </Container>
+ </section>
+}
 function ContentLinks(){return <section className="pb-20 pt-4"><Container><h2 className="text-center text-[14.5px] text-muted">Open the part of the library you need today</h2><ul className="mt-9 grid grid-cols-2 items-center gap-x-6 gap-y-8 sm:grid-cols-3 lg:flex lg:justify-between">{[{name:'Prayers',href:'/prayers',Icon:Feather},{name:'Songs',href:'/songs',Icon:Music4},{name:'Bible',href:'/read',Icon:BookOpen},{name:'Quizzes',href:'/quizzes',Icon:Trophy},{name:'For families',href:'/activities',Icon:Smile}].map(x=><li key={x.href}><Link href={x.href} className="flex items-center justify-center gap-2 font-display text-[24px] font-medium text-ink"><x.Icon className="size-6 text-flame-ink" />{x.name}</Link></li>)}</ul></Container></section>}
 function ReadingDashboard(){
  const [last]=useStored<{href:string;label:string}|null>('read:last',null)
@@ -48,5 +89,5 @@ function Reflections(){return <section className="bg-canvas py-20 lg:py-28" aria
 function Closing(){return <section className="py-20 lg:py-24"><Container><Reveal><div className="relative overflow-hidden rounded-[var(--radius-panel)] bg-flame-soft px-6 py-16 text-center sm:px-12"><div className="grid-dots pointer-events-none absolute inset-0 opacity-70 [mask-image:radial-gradient(60%_60%_at_50%_50%,black,transparent)]" /><h2 className="relative mx-auto max-w-[640px] text-balance font-display text-[34px] font-medium leading-[1.1] tracking-[-0.025em] text-ink sm:text-[44px]">Your next quiet moment starts here.</h2><p className="relative mx-auto mt-4 max-w-[480px] text-[16px] text-muted">A prayer, a song, a chapter, or one good question. Open without an account.</p><div className="relative mt-8 flex flex-wrap justify-center gap-3"><Button href="/prayers" size="lg" arrow>Find a prayer</Button><Button href="/read" size="lg" variant="outline">Read the Bible</Button></div></div></Reveal></Container></section>}
 export function Home(){
  usePageMeta({title:'Prayers With Promises — Prayers, Songs & Bible',description:'Read Christian prayers, explore the KJV Bible, enjoy Malayalam devotional songs and play Bible quizzes. Free, with no login required.',path:'/'})
- return <><Hero /><ContentLinks /><Workspace /><Features /><Library /><HowItWorks /><Band /><Reflections /><Closing /></>
+ return <><Hero /><PromiseOfDay /><ContentLinks /><Workspace /><Features /><Library /><HowItWorks /><Band /><Reflections /><Closing /></>
 }

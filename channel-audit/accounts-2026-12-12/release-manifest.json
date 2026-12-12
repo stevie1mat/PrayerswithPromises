@@ -1,0 +1,28 @@
+{
+  "base": "7078463e872253f78de11709ec6263357d4eb951",
+  "files": [
+    "src/App.tsx",
+    "src/components/AccountControl.tsx",
+    "src/components/AccountFeedback.tsx",
+    "src/components/EmailAuth.tsx",
+    "src/lib/account.tsx",
+    "src/pages/AccountPage.tsx",
+    "src/pages/AboutPage.tsx",
+    "src/pages/PolicyPage.tsx",
+    "src/policies.ts",
+    "src/sections/Nav.tsx",
+    "src/worker/auth.ts",
+    "src/worker/email-auth.ts",
+    "src/worker/passwords.ts",
+    "src/worker/index.ts",
+    "src/worker/security.ts",
+    "migrations/0002_email_accounts.sql",
+    "wrangler.jsonc",
+    "bun.lock",
+    "scripts/check-account.mjs",
+    "scripts/check-email-delivery.mjs",
+    "package.json",
+    "scripts/prerender.mjs"
+  ],
+  "scope": "Account implementation and policy updates; pending homepage work excluded"
+}

@@ -1,0 +1,105 @@
+[
+  {
+    "key": "attributionViewModel",
+    "value": {
+      "text": {
+        "content": " prayerswithpromises.com",
+        "commandRuns": [
+          {
+            "startIndex": 0,
+            "length": 24,
+            "onTap": {
+              "innertubeCommand": {
+                "clickTrackingParams": "CBUQmokLGAAiEwji9IOo_MuYAxUur_8EHaMiCrbKAQSCiQOG",
+                "commandMetadata": {
+                  "webCommandMetadata": {
+                    "url": "https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IYmxMbHA2RlE5Y1VTOWJuSThUd0s1d3xBQnJ0Njlud2t1bWFpZDFZNDRubWFkS1pjUkZ0bXdhRzJFdHQ5dlliakRpdEtSVDRuUUxYZzMzYWRaTzUwWWZwcVhjdHRQS2hEUmdid1E3ZmxnZ3BwVXdjdjFOWnZGYTdTQmNO&q=https%3A%2F%2Fprayerswithpromises.com",
+                    "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                    "rootVe": 83769
+                  }
+                },
+                "urlEndpoint": {
+                  "url": "https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IYmxMbHA2RlE5Y1VTOWJuSThUd0s1d3xBQnJ0Njlud2t1bWFpZDFZNDRubWFkS1pjUkZ0bXdhRzJFdHQ5dlliakRpdEtSVDRuUUxYZzMzYWRaTzUwWWZwcVhjdHRQS2hEUmdid1E3ZmxnZ3BwVXdjdjFOWnZGYTdTQmNO&q=https%3A%2F%2Fprayerswithpromises.com",
+                  "target": "TARGET_NEW_WINDOW"
+                }
+              }
+            },
+            "loggingDirectives": {
+              "trackingParams": "CBUQmokLGAAiEwji9IOo_MuYAxUur_8EHaMiCrY=",
+              "visibility": {
+                "types": "12"
+              }
+            }
+          }
+        ],
+        "styleRuns": [
+          {
+            "weightLabel": "FONT_WEIGHT_NORMAL",
+            "styleRunExtensions": {
+              "styleRunColorMapExtension": {
+                "colorMap": [
+                  {
+                    "key": "USER_INTERFACE_THEME_DARK",
+                    "value": 4282296063
+                  },
+                  {
+                    "key": "USER_INTERFACE_THEME_LIGHT",
+                    "value": 4278607828
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "attachmentRuns": [
+          {
+            "startIndex": 0,
+            "length": 0,
+            "element": {
+              "type": {
+                "imageType": {
+                  "image": {
+                    "sources": [
+                      {
+                        "customImageSource": {
+                          "youtubeIconSource": {
+                            "clientResource": {
+                              "icon": "YTICON_OUTLINE_LINK_S24"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "properties": {
+                "layoutProperties": {
+                  "height": {
+                    "value": 14,
+                    "unit": "DIMENSION_UNIT_POINT"
+                  },
+                  "width": {
+                    "value": 14,
+                    "unit": "DIMENSION_UNIT_POINT"
+                  }
+                }
+              }
+            },
+            "alignment": "ALIGNMENT_VERTICAL_CENTER"
+          }
+        ]
+      },
+      "rendererContext": {
+        "loggingContext": {
+          "loggingDirectives": {
+            "trackingParams": "CBQQjaULIhMI4vSDqPzLmAMVLq__BB2jIgq2",
+            "visibility": {
+              "types": "12"
+            }
+          }
+        }
+      }
+    }
+  }
+]
