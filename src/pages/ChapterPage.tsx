@@ -1,3 +1,4 @@
+import { SearchGuide } from '../components/SearchGuide'
 import { ArrowLeft, ArrowRight, BookOpen, Check, Link2, Minus, Plus } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 
@@ -146,7 +147,7 @@ export function ChapterPage({ slug = '' }: { slug?: string }) {
             {books.find((b) => b.id === bookId)?.testament === 'old' ? 'Old Testament' : 'New Testament'}
           </p>
           <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
-            <h1 className="font-display text-[40px] font-medium leading-[1.05] tracking-[-0.03em] text-ink sm:text-[52px]">{book.name}</h1>
+            <h1 className="font-display text-[40px] font-medium leading-[1.05] tracking-[-0.03em] text-ink sm:text-[52px]">{book.name} {chapter}</h1>
             <label className="flex items-center gap-2 text-[13px] text-muted">
               <span className="max-sm:sr-only">Chapter</span>
               <select
@@ -176,6 +177,8 @@ export function ChapterPage({ slug = '' }: { slug?: string }) {
             </p>
           ))}
         </article>
+
+        <SearchGuide path={`/bible/${bookId}/${chapter}`} />
 
         <nav aria-label="Chapter navigation" className="mt-14 grid gap-3 border-t border-line pt-8 sm:grid-cols-2">
           {nav.prev ? (

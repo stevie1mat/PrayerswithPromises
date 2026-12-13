@@ -15,6 +15,7 @@ const importTs=async p=>{
  const js=ts.transpileModule(src,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText
  return import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'))
 }
+const searchGuides=read('src/search-guides.json')
 const content=await importTs('src/content.ts')
 const impQ=(await importTs('src/imported/quiz-bank.ts')).importedQuizzes
 const impS=(await importTs('src/imported/stories.ts')).importedStories
@@ -37,9 +38,10 @@ const paragraphs=values=>values.map(p).join('')
 const safeJson=v=>JSON.stringify(v).replace(/</g,'\\u003c')
 const template=readFileSync('dist/client/index.html','utf8')
 const renderer = await createServer({ configFile: false, server: { middlewareMode: true, hmr: false, ws: false, watch: null }, optimizeDeps: { noDiscovery: true }, appType: 'custom', esbuild: { jsx: 'automatic' } })
-let homeMarkup, renderSongLanguage, renderArchiveSong, renderChannelSongs, renderChannelCompanion, renderPolicy, renderAbout
+let renderSearchGuide, homeMarkup, renderSongLanguage, renderArchiveSong, renderChannelSongs, renderChannelCompanion, renderPolicy, renderAbout
 try {
  const rendered = await renderer.ssrLoadModule('/scripts/render-home.tsx')
+ renderSearchGuide = rendered.renderSearchGuide
  const { renderHome } = rendered
  renderSongLanguage = rendered.renderSongLanguage
  renderArchiveSong = rendered.renderArchiveSong
@@ -56,13 +58,15 @@ const website={ '@type':'WebSite','@id':origin+'/#website',name:site.name,altern
 const routes=new Map()
 const pageTitle=title=>title.includes(site.name)?title:`${title} | ${site.name}`
 function add(path,title,description,body,{type='website',noindex=false,canonical=path,video,fullMarkup,inLanguage,channelVideos=[]}={}){
+ const guide=searchGuides.find(x=>x.path===path)
+ if(guide){title=guide.title;description=guide.description;body+=renderSearchGuide(path);type='article'}
  if(routes.has(path))throw Error('Duplicate route: '+path)
  const breadcrumb={'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Prayers With Promises',item:origin+'/'},...(path==='/'?[]:[{'@type':'ListItem',position:2,name:title,item:origin+canonical}])]}
  const songPath=path.match(/^\/songs\/(malayalam|english|hindi)(?:\/(.*))?$/)
  if(songPath){const language=songPath[1],name=language[0].toUpperCase()+language.slice(1);breadcrumb.itemListElement=[breadcrumb.itemListElement[0],{'@type':'ListItem',position:2,name:'Songs',item:origin+'/songs'},{'@type':'ListItem',position:3,name:name+' Christian songs',item:origin+'/songs/'+language},...(songPath[2]?[{'@type':'ListItem',position:4,name:title,item:origin+canonical}]:[])]}
  const graph=[publisher,website,breadcrumb]
  for(const v of channelVideos)graph.push({'@type':'VideoObject',name:v.youtubeTitle,description:`${v.title} on the Prayers With Promises YouTube channel.`,uploadDate:v.publishDate,duration:`PT${v.lengthSeconds}S`,thumbnailUrl:`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,embedUrl:`https://www.youtube.com/embed/${v.id}`,url:`https://www.youtube.com/watch?v=${v.id}`,publisher:{'@id':publisher['@id']}})
- if(type==='article')graph.push({'@type':inLanguage?'CreativeWork':'Article',headline:title,description,mainEntityOfPage:origin+canonical,publisher:{'@id':publisher['@id']},...(inLanguage?{inLanguage}:{author:{'@id':publisher['@id']}})})
+ if(type==='article')graph.push({'@type':inLanguage?'CreativeWork':'Article',headline:title,description,mainEntityOfPage:origin+canonical,...(guide?{image:origin+guide.image}:{}),publisher:{'@id':publisher['@id']},...(inLanguage?{inLanguage}:{author:{'@id':publisher['@id']}})})
  if(video)graph.push({'@type':'VideoObject',name:video.title,description:video.summary,uploadDate:video.uploadDate,duration:video.duration,thumbnailUrl:video.thumbnailUrl,embedUrl:`https://www.youtube.com/embed/${video.videoId}`,url:`https://www.youtube.com/watch?v=${video.videoId}`,publisher:{'@id':publisher['@id']}})
  let html=template.replace(/<title>[\s\S]*?<\/title>/,`<title>${e(pageTitle(title))}</title>`)
  for(const key of ['description','og:description','twitter:description'])html=html.replace(new RegExp(`<meta\\s+(?:name|property)="${key}"\\s+content="[^"]*"\\s*\\/?>(?:\\s*)`),`<meta ${key.startsWith('og:')?'property':'name'}="${key}" content="${e(description)}" />\n`)
@@ -70,6 +74,9 @@ function add(path,title,description,body,{type='website',noindex=false,canonical
  html=html.replace(/<meta name="robots"[^>]*>/,`<meta name="robots" content="${noindex?'noindex,follow':'index,follow'}" />`)
  html=html.replace(/<link rel="canonical"[^>]*>/,`<link rel="canonical" href="${e(origin+canonical)}" />`)
  html=html.replace(/<meta property="og:url"[^>]*>/,`<meta property="og:url" content="${e(origin+canonical)}" />`).replace(/<meta property="og:type"[^>]*>/,`<meta property="og:type" content="${type}" />`)
+ if(guide) {
+  html=html.replace(/<meta property="og:image"[^>]*>/,`<meta property="og:image" content="${e(origin+guide.image)}" />`).replace(/<meta name="twitter:image"[^>]*>/,`<meta name="twitter:image" content="${e(origin+guide.image)}" />`)
+ }
  html=html.replaceAll(site.origin,origin)
  html=html.replace(/<script type="application\/ld\+json" id="publisher-schema">[\s\S]*?<\/script>/,`<script type="application/ld+json" id="publisher-schema">${safeJson({'@context':'https://schema.org','@graph':[publisher,website]})}</script><script type="application/ld+json" data-page="schema">${safeJson({'@context':'https://schema.org','@graph':graph.slice(2)})}</script>`)
  const markup=`<header class="border-b border-line bg-paper"><nav aria-label="Main" class="mx-auto flex max-w-[1140px] flex-wrap items-center gap-5 px-5 py-6"><a href="/" class="font-display text-[21px] font-medium text-ink">${e(site.name)}</a>${[['/prayers','Prayers'],['/songs','Songs'],['/bible','Bible'],['/quizzes','Quizzes'],['/kids','Kids'],['/about','About']].map(([href,label])=>link(href,label)).join(' ')}</nav></header><main id="main" class="mx-auto max-w-[1140px] px-5 py-14 sm:px-8"><p class="text-[12px] uppercase tracking-[0.14em] text-gold-ink">Prayers With Promises</p><h1 class="mt-3 font-display text-[44px] font-medium leading-[1.1] text-ink">${e(title)}</h1>${p(description)}${body}</main><footer class="border-t border-line px-5 py-10 text-center text-[14px] text-muted">${link(content.brand.youtube,'Prayers With Promises on YouTube')} · ${link('/read','Bible Reader')} · ${link('/about','Sources and privacy')}</footer>`

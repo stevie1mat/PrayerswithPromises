@@ -29,3 +29,6 @@ import { AboutPage } from '../src/pages/AboutPage'
 import type { PolicyKind } from '../src/policies'
 export const renderPolicy = (kind: PolicyKind) => shell(<PolicyView kind={kind} />)
 export const renderAbout = () => shell(<AboutPage />)
+
+import { SearchGuide } from '../src/components/SearchGuide'
+export const renderSearchGuide = (path: string) => renderToString(<SearchGuide path={path} />)

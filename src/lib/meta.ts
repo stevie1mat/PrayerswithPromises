@@ -9,6 +9,7 @@
 import { useEffect } from 'react'
 
 import { brand } from '../content'
+import searchGuides from '../search-guides.json'
 
 export type PageMeta = {
   title: string
@@ -47,6 +48,13 @@ function setMeta(attr: 'name' | 'property', key: string, content: string) {
 }
 
 export function applyPageMeta({ title, description, path, type = 'website', jsonLd }: PageMeta, remember = true) {
+    const guide = searchGuides.find((item) => item.path === path)
+    if (guide) {
+      title = guide.title
+      description = guide.description
+      type = 'article'
+      jsonLd = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, mainEntityOfPage: `https://${brand.domain}${path}`, image: `https://${brand.domain}${guide.image}`, author: { '@type': 'Organization', name: brand.name, url: `https://${brand.domain}/` } }
+    }
     if (remember) current = { path, title }
     document.title = pageTitle(title)
     const canonicalPath = path.startsWith('/read/') ? path.replace('/read/', '/bible/') : path
@@ -62,6 +70,9 @@ export function applyPageMeta({ title, description, path, type = 'website', json
     setMeta('property', 'og:description', description)
     setMeta('property', 'og:url', url)
     setMeta('property', 'og:type', type)
+    const image = `https://${brand.domain}${guide?.image ?? '/images/hero.jpg'}`
+    setMeta('property', 'og:image', image)
+    setMeta('name', 'twitter:image', image)
     setMeta('name', 'twitter:title', pageTitle(title))
     setMeta('name', 'twitter:description', description)
     document.head.querySelector('script[data-page="schema"]')?.remove()

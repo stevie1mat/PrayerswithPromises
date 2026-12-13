@@ -1,3 +1,4 @@
+import { SearchGuide } from '../components/SearchGuide'
 import { ArrowLeft, ArrowRight, BookMarked } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import type { ReactNode } from 'react'
@@ -219,6 +220,8 @@ export function DictionaryTermPage({ slug = '' }: { slug?: string }) {
         <article className="prose-page text-[16.5px] leading-[1.85] text-body">
           <p>{linkify(entry.body, counts)}</p>
         </article>
+
+        <SearchGuide path={`/dictionary/${encodeURIComponent(slug)}`} />
 
         <div className="mt-8 flex flex-wrap gap-2 border-t border-line pt-6">
           <Button href="/bible" size="md">

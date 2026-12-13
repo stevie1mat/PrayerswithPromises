@@ -1,3 +1,4 @@
+import { SearchGuide } from '../components/SearchGuide'
 import { brand } from '../content'
 import { ArrowRight, BookOpen, Clock } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
@@ -174,6 +175,8 @@ export function TopicPage({ slug = '' }: { slug?: string }) {
             </article>
           ))}
         </div>
+
+        <SearchGuide path={`/topics/${slug}`} />
 
         <div className="mt-10 rounded-[16px] border border-flame-tint bg-flame-soft p-6">
           <p className="font-display text-[18px] font-medium text-flame-ink">Do not stop at the list</p>

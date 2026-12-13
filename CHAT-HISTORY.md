@@ -2,6 +2,24 @@
 
 Saved December 10, 2026. Workspace: `/Users/stevenmathew/Downloads/Lampstand`.
 
+## Search query content improvements — December 12, 2026 (local)
+
+Owner clarified that the seven Search Console queries require assessment and
+site improvements, including 300+ words and images. All seven already had
+matching URLs. Expanded the existing pavilion, Keren-happuch and Chaldee
+language dictionary entries; patience and work topics; and Matthew 24 and
+Exodus 34 chapter pages. Each receives 371–411 original explanatory words,
+an original local PNG study diagram, descriptive alt text, Scripture links,
+query-relevant metadata and Article data. Preserved URLs, complete KJV text,
+historical dictionary attribution, theme/fonts and no-login access.
+
+Shared content: src/search-guides.json; view: src/components/SearchGuide.tsx.
+Both initial HTML and the interactive site render the guides. Report:
+SEARCH-QUERY-CONTENT-AUDIT.md. Added check-search-guides.mjs to check:content.
+Build and automated checks verify the content; no website browser tests,
+account interactions, indexing requests, commit, push or deployment occurred.
+Public deployment still requires explicit approval under project instructions.
+
 ## Registration details cancelled — December 12, 2026
 
 The owner reversed the request for names/emails in Slack: "no lets leave the
