@@ -112,11 +112,11 @@ export function StudiesPage() {
               <h2 className="font-display text-[13px] font-medium uppercase tracking-[0.14em] text-faint">{name}</h2>
               <div className="mt-4 grid gap-4 md:grid-cols-2">
                 {list.map((study) => (
-                  <Link key={study.slug} href={`/studies/${study.slug}`} className="group block h-full">
+                  <div key={study.slug} className="group block h-full">
                     <article className="flex h-full flex-col rounded-[16px] border border-line bg-card p-6 shadow-card transition-[transform,box-shadow] duration-300 group-hover:-translate-y-1 group-hover:shadow-float">
-                      <h3 className="font-display text-[22px] font-medium leading-[1.22] tracking-[-0.02em] text-ink group-hover:text-flame-ink">
+                      <h3 className="font-display text-[22px] font-medium leading-[1.22] tracking-[-0.02em] text-ink group-hover:text-flame-ink"><Link href={`/studies/${study.slug}`} className="hover:underline focus-visible:outline-2 focus-visible:outline-flame-strong">
                         {study.title}
-                      </h3>
+                      </Link></h3>
                       <p className="mt-2.5 flex-1 text-[14.5px] leading-[1.7] text-muted">{study.excerpt}</p>
                       <p className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-line pt-3 text-[12px] text-faint">
                         {formatDate(study.published) ? (
@@ -131,7 +131,7 @@ export function StudiesPage() {
                         ) : null}
                       </p>
                     </article>
-                  </Link>
+                  </div>
                 ))}
               </div>
             </section>

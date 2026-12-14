@@ -883,5 +883,48 @@
       { "book": "titus", "chapter": 3, "from": 5 },
       { "book": "acts", "chapter": 16, "from": 33 }
     ]
-  }
+  },
+{
+  "slug": "invocation",
+  "title": "Invocation and opening worship",
+  "category": "Everyday life",
+  "intro": "Bible verses for an invocation or opening prayer: approach God with thanksgiving, ask for wisdom, and begin worship with attention to his word. Read each KJV passage in context.",
+  "refs": [
+    {
+      "book": "psalms",
+      "chapter": 95,
+      "from": 1,
+      "to": 7
+    },
+    {
+      "book": "psalms",
+      "chapter": 100,
+      "from": 1,
+      "to": 5
+    },
+    {
+      "book": "psalms",
+      "chapter": 121,
+      "from": 1,
+      "to": 2
+    },
+    {
+      "book": "james",
+      "chapter": 1,
+      "from": 5
+    },
+    {
+      "book": "john",
+      "chapter": 4,
+      "from": 23,
+      "to": 24
+    },
+    {
+      "book": "colossians",
+      "chapter": 3,
+      "from": 16,
+      "to": 17
+    }
+  ]
+}
 ]

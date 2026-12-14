@@ -16,6 +16,10 @@ const importTs=async p=>{
  return import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'))
 }
 const searchGuides=read('src/search-guides.json')
+const searchImprovements=read('src/search-performance.json')
+const normalizeSearchPath=path=>decodeURIComponent(path).replace(/^\/read\//,'/bible/')
+const searchImprovementByPath=new Map(searchImprovements.map(item=>[normalizeSearchPath(item.path),item]))
+const { readerHref }=await importTs('src/lib/readerHref.ts')
 const content=await importTs('src/content.ts')
 const impQ=(await importTs('src/imported/quiz-bank.ts')).importedQuizzes
 const impS=(await importTs('src/imported/stories.ts')).importedStories
@@ -24,6 +28,7 @@ const impA=(await importTs('src/imported/answers.ts')).importedAnswers
 const impSt=(await importTs('src/imported/studies.ts')).importedStudies
 const plansModule=await importTs('src/plans.ts')
 const { prayers, channelSongs }=read('src/discover.json')
+const mainPages=read('src/main-page-seo.json'),mainGuides=read('src/main-page-guides.json')
 const books=read('public/bible/books.json'), topics=read('public/data/topics.json')
 const bible=new Map(books.map(b=>[b.id,read(`public/bible/${b.id}.json`)]))
 const intros=read('public/study/intros.json')
@@ -38,15 +43,18 @@ const paragraphs=values=>values.map(p).join('')
 const safeJson=v=>JSON.stringify(v).replace(/</g,'\\u003c')
 const template=readFileSync('dist/client/index.html','utf8')
 const renderer = await createServer({ configFile: false, server: { middlewareMode: true, hmr: false, ws: false, watch: null }, optimizeDeps: { noDiscovery: true }, appType: 'custom', esbuild: { jsx: 'automatic' } })
-let renderPrayers, renderPrayer, footerMarkup, renderSongs, renderSearchGuide, homeMarkup, renderSongLanguage, renderArchiveSong, renderChannelSongs, renderChannelCompanion, renderPolicy, renderAbout
+let renderSearchLandingContext, renderMainGuide, renderMainCollection, renderPrayers, renderPrayer, footerMarkup, renderSongs, renderSearchGuide, homeMarkup, renderSongLanguage, renderArchiveSong, renderChannelSongs, renderChannelCompanion, renderPolicy, renderAbout
 try {
  const rendered = await renderer.ssrLoadModule('/scripts/render-home.tsx')
  renderSearchGuide = rendered.renderSearchGuide
+ renderSearchLandingContext = rendered.renderSearchLandingContext
  const { renderHome } = rendered
  renderSongLanguage = rendered.renderSongLanguage
  renderArchiveSong = rendered.renderArchiveSong
  renderPolicy = rendered.renderPolicy
  renderAbout = rendered.renderAbout
+ renderMainGuide = rendered.renderMainGuide
+ renderMainCollection = rendered.renderMainCollection
  renderPrayers = rendered.renderPrayers
  renderPrayer = rendered.renderPrayer
  footerMarkup = rendered.renderFooter()
@@ -62,6 +70,10 @@ const website={ '@type':'WebSite','@id':origin+'/#website',name:site.name,altern
 const routes=new Map()
 const pageTitle=(title,path='')=>(/^\/songs\/.+/.test(path)||title.includes(site.name))?title:`${title} | ${site.name}`
 function add(path,title,description,body,{type='website',noindex=false,canonical=path,video,fullMarkup,inLanguage,channelVideos=[]}={}){
+ const mainPage=mainPages.find(page=>page.path===path)
+ if(mainPage){title=mainPage.title;description=mainPage.description;fullMarkup=renderMainCollection(path)||fullMarkup}
+ const improvement=searchImprovementByPath.get(normalizeSearchPath(path))
+ if(improvement){title=improvement.title;description=improvement.description}
  const guide=searchGuides.find(x=>x.path===path)
  if(guide){title=guide.title;description=guide.description;body+=renderSearchGuide(path);type='article'}
  if(routes.has(path))throw Error('Duplicate route: '+path)
@@ -69,6 +81,8 @@ function add(path,title,description,body,{type='website',noindex=false,canonical
  const songPath=path.match(/^\/songs\/(malayalam|english|hindi)(?:\/(.*))?$/)
  if(songPath){const language=songPath[1],name=language[0].toUpperCase()+language.slice(1);breadcrumb.itemListElement=[breadcrumb.itemListElement[0],{'@type':'ListItem',position:2,name:'Songs',item:origin+'/songs'},{'@type':'ListItem',position:3,name:name+' Christian songs',item:origin+'/songs/'+language},...(songPath[2]?[{'@type':'ListItem',position:4,name:title,item:origin+canonical}]:[])]}
  const graph=[publisher,website,breadcrumb]
+ const mainGuide=mainGuides.find(guide=>guide.path===path)
+ if(mainPage)graph.push({'@type':mainPage.kind,name:title,description,url:origin+canonical,inLanguage:'en',...(mainGuide?{primaryImageOfPage:{'@type':'ImageObject',url:origin+mainGuide.image}}:{})})
  for(const v of channelVideos)graph.push({'@type':'VideoObject',name:v.youtubeTitle,description:`${v.title} on the Prayers With Promises YouTube channel.`,uploadDate:v.publishDate,duration:`PT${v.lengthSeconds}S`,thumbnailUrl:`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,embedUrl:`https://www.youtube.com/embed/${v.id}`,url:`https://www.youtube.com/watch?v=${v.id}`,publisher:{'@id':publisher['@id']}})
  if(type==='article')graph.push({'@type':inLanguage?'CreativeWork':'Article',headline:title,description,mainEntityOfPage:origin+canonical,...(guide?{image:origin+guide.image}:{}),publisher:{'@id':publisher['@id']},...(inLanguage?{inLanguage}:{author:{'@id':publisher['@id']}})})
  if(video)graph.push({'@type':'VideoObject',name:video.title,description:video.summary,uploadDate:video.uploadDate,duration:video.duration,thumbnailUrl:video.thumbnailUrl,embedUrl:`https://www.youtube.com/embed/${video.videoId}`,url:`https://www.youtube.com/watch?v=${video.videoId}`,publisher:{'@id':publisher['@id']}})
@@ -78,13 +92,16 @@ function add(path,title,description,body,{type='website',noindex=false,canonical
  html=html.replace(/<meta name="robots"[^>]*>/,`<meta name="robots" content="${noindex?'noindex,follow':'index,follow'}" />`)
  html=html.replace(/<link rel="canonical"[^>]*>/,`<link rel="canonical" href="${e(origin+canonical)}" />`)
  html=html.replace(/<meta property="og:url"[^>]*>/,`<meta property="og:url" content="${e(origin+canonical)}" />`).replace(/<meta property="og:type"[^>]*>/,`<meta property="og:type" content="${type}" />`)
- if(guide) {
-  html=html.replace(/<meta property="og:image"[^>]*>/,`<meta property="og:image" content="${e(origin+guide.image)}" />`).replace(/<meta name="twitter:image"[^>]*>/,`<meta name="twitter:image" content="${e(origin+guide.image)}" />`)
+ if(guide || improvement?.image) {
+  const image=guide?.image || improvement.image
+  html=html.replace(/<meta property="og:image"[^>]*>/,`<meta property="og:image" content="${e(origin+image)}" />`).replace(/<meta name="twitter:image"[^>]*>/,`<meta name="twitter:image" content="${e(origin+image)}" />`)
  }
  html=html.replaceAll(site.origin,origin)
  html=html.replace(/<script type="application\/ld\+json" id="publisher-schema">[\s\S]*?<\/script>/,`<script type="application/ld+json" id="publisher-schema">${safeJson({'@context':'https://schema.org','@graph':[publisher,website]})}</script><script type="application/ld+json" data-page="schema">${safeJson({'@context':'https://schema.org','@graph':graph.slice(2)})}</script>`)
  const markup=`<header class="border-b border-line bg-paper"><nav aria-label="Main" class="mx-auto flex max-w-[1140px] flex-wrap items-center gap-5 px-5 py-6"><a href="/" class="font-display text-[21px] font-medium text-ink">${e(site.name)}</a>${[['/prayers','Prayers'],['/songs','Songs'],['/bible','Bible'],['/quizzes','Quizzes'],['/kids','Kids'],['/about','About']].map(([href,label])=>link(href,label)).join(' ')}</nav></header><main id="main" class="mx-auto max-w-[1140px] px-5 py-14 sm:px-8"><p class="text-[12px] uppercase tracking-[0.14em] text-gold-ink">Prayers With Promises</p><h1 class="mt-3 font-display text-[44px] font-medium leading-[1.1] text-ink">${e(title)}</h1>${p(description)}${body}</main>${footerMarkup}`
- html=html.replace('<div id="root"></div>',`<div id="root">${fullMarkup || (path==='/'?homeMarkup:markup)}</div>`)
+ const pageMarkup=(fullMarkup || (path==='/'?homeMarkup:markup)).replace('</main>',renderMainGuide(path)+renderSearchLandingContext(path)+'</main>')
+  .replace(/(<a\b[^>]*\bhref=")([^"<>]*)(")/g, (_all,before,href,after)=>before+readerHref(href)+after)
+ html=html.replace('<div id="root"></div>',`<div id="root">${pageMarkup}</div>`)
  const out=path==='/'?'dist/client/index.html':`dist/client${decodeURIComponent(path)}.html`
  mkdirSync(dirname(out),{recursive:true});writeFileSync(out,html)
  routes.set(path,{title,description,noindex,canonical})
@@ -98,7 +115,7 @@ add('/prayer-review','Prayer request review','Private moderation of community pr
 
 const channelLinks=read('src/channel-song-links.json').entries
 add('/songs/channel','Christian songs from the Prayers With Promises YouTube channel','Watch Malayalam, Hindi and English Christian songs from Prayers With Promises, with full recordings, short clips and links to available lyrics.','',{fullMarkup:renderChannelSongs()})
-add('/songs','Christian songs by language: Malayalam, English & Hindi','Choose Malayalam, English or Hindi Christian songs. Browse by title or first line and read song lyrics, verses and choruses freely without login.','',{fullMarkup:renderSongs()})
+add('/songs','Christian songs by language','Choose Malayalam, English or Hindi Christian songs. Browse by title or first line and read song lyrics, verses and choruses freely without login.','',{fullMarkup:renderSongs()})
 for(const x of channelSongs)add('/songs/'+x.slug,x.title+' — Malayalam Christian song',x.summary,p(x.nativeTitle)+h('Watch the lyric video')+p('Load the video player in the interactive page, or watch directly on YouTube. The Scripture reflection below is available in full.')+link(`https://www.youtube.com/watch?v=${x.videoId}`,'Watch '+x.title+' on Prayers With Promises')+h('Read, listen, reflect')+p(x.reflection)+link(`/bible/${x.book}/${x.chapter}`,`Read ${x.book} ${x.chapter}`)+p('This is original companion reflection, not a claim about the songwriter’s intended meaning. Lyrics and recordings remain with their respective rights holders. No recording downloads are provided.')+h('Continue with a prayer')+link('/prayers/'+x.prayerSlug,prayers.find(p=>p.slug===x.prayerSlug).title),{type:'article',fullMarkup:renderChannelCompanion(x.slug),channelVideos:channelLinks.filter(v=>v.href==='/songs/'+x.slug)})
 for(const x of content.songs)add('/songs/'+x.slug,x.title+' — hymn lyrics and story',`Read ${x.title} by ${x.author}, with complete hymn words, the story behind the hymn and a Bible passage.`,p(`${x.author} · ${x.year}`)+x.verses.map(v=>p(v.replaceAll('\n',' '))+(x.refrain?p(x.refrain):'')).join('')+h('The story behind the hymn')+paragraphs(Array.isArray(x.story)?x.story:[x.story])+link(x.scripture.href,x.scripture.ref),{type:'article'})
 const { songLanguages, songPageSize, songHref, catalogHref, songSeoTitle } = await importTs('src/songCatalog.ts')
@@ -138,7 +155,7 @@ for(const book of books){
   add(`/read/${book.id}/${i+1}`,title,`Read ${book.name} ${i+1} with notes and highlights in the Bible Reader.`,body,{canonical:path})
  }
 }
-add('/topics','Bible verses by topic','Explore 44 Bible topics, with complete KJV passages and links to the surrounding chapters.',list(topics.map(x=>({title:x.title,href:'/topics/'+x.slug}))))
+add('/topics','Bible verses by topic',`Explore ${topics.length} Bible topics, with complete KJV passages and links to the surrounding chapters.`,list(topics.map(x=>({title:x.title,href:'/topics/'+x.slug}))))
 for(const x of topics)add('/topics/'+x.slug,'Bible verses about '+x.title,x.intro,x.refs.map(r=>{const b=bible.get(r.book);const end=r.to??r.from;return h(`${b.name} ${r.chapter}:${r.from}${end!==r.from?'–'+end:''}`)+paragraphs(b.chapters[r.chapter-1].slice(r.from-1,end))+link(`/bible/${r.book}/${r.chapter}#v${r.from}`,'Read the chapter')}).join(''),{type:'article'})
 add('/dictionary','Easton’s Bible Dictionary','Browse 3,961 historical Bible dictionary entries, with definitions of people, places and words.',list([...letters.keys()].sort().map(l=>({title:l.toUpperCase(),href:'/dictionary#'+l})))+[...letters.keys()].sort().map(l=>`<h2 id="${e(l)}" class="mt-8 font-display text-[26px] text-ink">${e(l.toUpperCase())}</h2>`+list(Object.keys(index).filter(term=>index[term]===l).map(term=>({title:term,href:'/dictionary/'+encodeURIComponent(term)})))).join(''))
 for(const [slug,letter] of Object.entries(index)){

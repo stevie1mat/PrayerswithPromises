@@ -1,3 +1,5 @@
+import mainPages from '../main-page-seo.json'
+import mainGuides from '../main-page-guides.json'
 /*
   Page metadata. The router sets a title for every route; a page can call
   `usePageMeta` to give a better one (after its data loads) plus a
@@ -10,6 +12,7 @@ import { useEffect } from 'react'
 
 import { brand } from '../content'
 import searchGuides from '../search-guides.json'
+import { searchImprovement } from './searchPerformance'
 
 export type PageMeta = {
   title: string
@@ -48,6 +51,10 @@ function setMeta(attr: 'name' | 'property', key: string, content: string) {
 }
 
 export function applyPageMeta({ title, description, path, type = 'website', jsonLd }: PageMeta, remember = true) {
+    const mainPage = mainPages.find(page => page.path === path)
+    if (mainPage) { title = mainPage.title; description = mainPage.description }
+    const improvement = searchImprovement(path)
+    if (improvement) { title = improvement.title; description = improvement.description }
     const guide = searchGuides.find((item) => item.path === path)
     if (guide) {
       title = guide.title
@@ -70,7 +77,7 @@ export function applyPageMeta({ title, description, path, type = 'website', json
     setMeta('property', 'og:description', description)
     setMeta('property', 'og:url', url)
     setMeta('property', 'og:type', type)
-    const image = `https://${brand.domain}${guide?.image ?? '/images/hero.jpg'}`
+    const image = `https://${brand.domain}${guide?.image ?? (improvement?.image || '/images/hero.jpg')}`
     setMeta('property', 'og:image', image)
     setMeta('name', 'twitter:image', image)
     setMeta('name', 'twitter:title', pageTitle(title, path))
@@ -83,8 +90,10 @@ export function applyPageMeta({ title, description, path, type = 'website', json
     const script = document.createElement('script')
     script.type = 'application/ld+json'
     script.dataset.page = 'schema'
+    const mainGuide = mainGuides.find(guide => guide.path === path)
+    const collection = mainPage ? [{ '@type': mainPage.kind, name: mainPage.title, description: mainPage.description, url, inLanguage: 'en', ...(mainGuide ? { primaryImageOfPage: { '@type': 'ImageObject', url: `https://${brand.domain}${mainGuide.image}` } } : {}) }] : []
     const extra = jsonLd && Array.isArray(jsonLd['@graph']) ? jsonLd['@graph'] : jsonLd ? [jsonLd] : []
-    script.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': [breadcrumb, ...extra] })
+    script.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': [breadcrumb, ...collection, ...extra] })
     document.head.appendChild(script)
 
 }

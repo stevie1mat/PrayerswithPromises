@@ -40,7 +40,7 @@ function MemoryCard({ index, covered }: { index: number; covered: boolean }) {
         </div>
       )}
       <Link href={verse.href} className="mt-3 inline-flex items-center gap-1.5 text-[12.5px] text-flame-ink hover:underline">
-        Read it in the Bible
+        Read {verse.ref} in the Bible
       </Link>
     </div>
   )
@@ -58,7 +58,7 @@ export function KidsPage() {
             <div>
               <p className="font-display text-[12.5px] font-medium uppercase tracking-[0.16em] text-gold-ink">The kids’ corner</p>
               <h1 className="mt-3 text-balance font-display text-[42px] font-medium leading-[1.02] tracking-[-0.035em] text-ink sm:text-[56px]">
-                Big stories for
+                Bible stories for
                 <br />
                 <span className="italic text-flame-ink">small people.</span>
               </h1>
@@ -85,6 +85,8 @@ export function KidsPage() {
               <img
                 src={images.kids}
                 alt="A warm children’s illustration of Noah’s ark with pairs of animals and a dove carrying an olive branch"
+                width={1184}
+                height={880}
                 className="aspect-[5/4] w-full object-cover"
               />
             </div>
@@ -109,7 +111,7 @@ export function KidsPage() {
               const tone = toneClasses[story.tone]
               const Icon = storyIcons[i % storyIcons.length]
               return (
-                <Link key={story.slug} href={`/kids/${story.slug}`} className="group block h-full">
+                <div key={story.slug} className="group block h-full">
                   <article className="flex h-full flex-col overflow-hidden rounded-[16px] border border-line bg-card shadow-card transition-[transform,box-shadow] duration-300 group-hover:-translate-y-1 group-hover:shadow-float">
                     <div className={`flex h-[92px] items-center justify-between px-5 ${tone.panel}`}>
                       <span className={`round grid size-11 place-items-center rounded-full bg-white/55 ${tone.ink}`}>
@@ -118,13 +120,13 @@ export function KidsPage() {
                       <span className={`text-[11.5px] font-medium ${tone.ink}`}>{story.minutes} min</span>
                     </div>
                     <div className="flex flex-1 flex-col p-5">
-                      <h3 className="font-display text-[20px] font-medium leading-[1.2] tracking-[-0.02em] text-ink group-hover:text-flame-ink">{story.title}</h3>
+                      <h3 className="font-display text-[20px] font-medium leading-[1.2] tracking-[-0.02em] text-ink group-hover:text-flame-ink"><Link href={`/kids/${story.slug}`} className="hover:underline focus-visible:outline-2 focus-visible:outline-flame-strong">{story.title}</Link></h3>
                       <p className="mt-1.5 flex-1 text-[13.5px] leading-relaxed text-muted">{story.subtitle}</p>
                       <p className="mt-3 text-[11.5px] uppercase tracking-[0.1em] text-faint">{story.scripture}</p>
                       {story.count ? <p className="mt-1 text-[11.5px] text-gold-ink">{story.count}-question quiz</p> : null}
                     </div>
                   </article>
-                </Link>
+                </div>
               )
             })}
           </div>

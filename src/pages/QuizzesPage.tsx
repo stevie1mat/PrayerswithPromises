@@ -109,7 +109,7 @@ export function QuizzesPage() {
               const tone = toneClasses[quiz.tone]
               const Icon = categoryIcon[quiz.category]
               return (
-                <Link key={quiz.slug} href={`/quizzes/${quiz.slug}`} className="group block h-full">
+                <div key={quiz.slug} className="group block h-full">
                   <article className="flex h-full flex-col overflow-hidden rounded-[16px] border border-line bg-card shadow-card transition-[transform,box-shadow] duration-300 group-hover:-translate-y-1 group-hover:shadow-float">
                     <div className={`flex items-center justify-between px-5 py-4 ${tone.panel}`}>
                       <span className={`inline-flex items-center gap-2 text-[12px] font-medium ${tone.ink}`}>
@@ -118,7 +118,7 @@ export function QuizzesPage() {
                       <span className={`rounded-[6px] bg-white/60 px-2 py-1 text-[11px] font-medium ${tone.ink}`}>{quiz.level}</span>
                     </div>
                     <div className="flex flex-1 flex-col p-5">
-                      <h2 className="font-display text-[22px] font-medium leading-[1.15] tracking-[-0.02em] text-ink group-hover:text-flame-ink">{quiz.title}</h2>
+                      <h2 className="font-display text-[22px] font-medium leading-[1.15] tracking-[-0.02em] text-ink group-hover:text-flame-ink"><Link href={`/quizzes/${quiz.slug}`} className="hover:underline focus-visible:outline-2 focus-visible:outline-flame-strong">{quiz.title}</Link></h2>
                       <p className="mt-2 flex-1 text-[14px] leading-relaxed text-muted">{quiz.blurb}</p>
                       <div className="mt-5 flex items-center justify-between border-t border-line pt-3 text-[12.5px] text-faint">
                         <span>{quiz.count} questions</span>
@@ -128,7 +128,7 @@ export function QuizzesPage() {
                       </div>
                     </div>
                   </article>
-                </Link>
+                </div>
               )
             })}
           </div>

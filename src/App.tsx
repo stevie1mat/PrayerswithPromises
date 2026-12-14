@@ -1,3 +1,6 @@
+import { MainPageGuide } from './components/MainPageGuide'
+const SearchLandingContext = lazy(() => import('./components/SearchLandingContext').then(module => ({ default: module.SearchLandingContext })))
+const ReaderStudyGuide = lazy(() => import('./components/ReaderStudyGuide').then(module => ({ default: module.ReaderStudyGuide })))
 import { lazy, Suspense, useEffect, useRef } from 'react'
 import type { ComponentType, ReactNode } from 'react'
 
@@ -12,7 +15,8 @@ import { importedStoryTitle } from './imported/story-meta'
 import { importedStudyTitle } from './imported/studies-meta'
 import { importedAnswers } from './imported/answers'
 import discover from './discover.json'
-import { match, scrollToHash, useLocation } from './lib/router'
+import { match, navigate, scrollToHash, useLocation } from './lib/router'
+import { readerHref } from './lib/readerHref'
 import { Home } from './pages/Home'
 import { NotFound } from './pages/NotFound'
 import { Footer } from './sections/Footer'
@@ -31,8 +35,6 @@ const AccountPage = page(() => import('./pages/AccountPage'), 'AccountPage')
 const AboutPage = page(() => import('./pages/AboutPage'), 'AboutPage')
 const ActivitiesPage = page(() => import('./pages/ActivitiesPage'), 'ActivitiesPage')
 
-const BiblePage = page(() => import('./pages/BiblePage'), 'BiblePage')
-const ChapterPage = page(() => import('./pages/ChapterPage'), 'ChapterPage')
 const QuizzesPage = page(() => import('./pages/QuizzesPage'), 'QuizzesPage')
 const QuizPage = page(() => import('./pages/QuizPage'), 'QuizPage')
 const SongLanguagePage = page(() => import('./pages/SongArchivePages'), 'SongLanguagePage')
@@ -80,10 +82,10 @@ const routes: Route[] = [
   { path: '/account', title: 'Your account', render: () => <AccountPage /> },
   { path: '/about', title: 'About Prayers With Promises', render: () => <AboutPage /> },
   { path: '/activities', title: 'Family Bible activities', render: () => <ActivitiesPage /> },
-  { path: '/bible', title: 'Read the Bible', render: () => <BiblePage /> },
+  { path: '/bible', title: 'Bible Reader', render: () => <ReadPage /> },
   { path: '/read', title: 'Reader', render: () => <ReadPage /> },
   { path: '/read/:book/:chapter', title: (p) => labelFromSlug(p.book, p.chapter), render: (p) => <ReadPage key={`read-${p.book}${p.chapter}`} slug={`${p.book}/${p.chapter}`} /> },
-  { path: '/bible/:book/:chapter', title: (p) => labelFromSlug(p.book, p.chapter), render: (p) => <ChapterPage key={p.book + p.chapter} slug={`${p.book}/${p.chapter}`} /> },
+  { path: '/bible/:book/:chapter', title: (p) => labelFromSlug(p.book, p.chapter), render: (p) => <ReadPage key={p.book + p.chapter} slug={`${p.book}/${p.chapter}`} /> },
   { path: '/topics', title: 'Bible verses by topic', render: () => <TopicsPage /> },
   { path: '/topics/:slug', title: 'Bible verses by topic', render: (p) => <TopicPage key={p.slug} slug={p.slug} /> },
   { path: '/plans', title: 'Bible reading plans', render: () => <PlansPage /> },
@@ -126,6 +128,13 @@ function resolve(path: string) {
 
 export function App() {
   const { path, hash } = useLocation()
+  useEffect(() => {
+    // The reader's own landing effect resumes the last chapter for /bible.
+    // Do not override a navigation the reader already completed on mount.
+    if (!path.startsWith('/bible/') || window.location.pathname !== path) return
+    const destination = readerHref(path + window.location.search + hash)
+    if (destination !== path + window.location.search + hash) navigate(destination, { replace: true })
+  }, [path, hash])
   const hit = resolve(path)
   const main = useRef<HTMLElement>(null)
   const lastPath = useRef<string | null>(null)
@@ -183,6 +192,9 @@ export function App() {
       <SaveNotifier />
       <main id="main" ref={main} tabIndex={-1} className="outline-none">
         <Suspense fallback={<div className="min-h-screen" />}>{hit ? hit.route.render(hit.params) : <NotFound />}</Suspense>
+        {hit && <MainPageGuide path={path} />}
+        {hit && /^\/(?:read|bible)\//.test(path) && <Suspense fallback={null}><ReaderStudyGuide path={path} /></Suspense>}
+        {hit && <Suspense fallback={null}><SearchLandingContext path={path} /></Suspense>}
       </main>
       <Footer />
     </ToastProvider>

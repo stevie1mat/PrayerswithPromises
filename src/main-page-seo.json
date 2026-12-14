@@ -1,0 +1,163 @@
+[
+  {
+    "path": "/",
+    "title": "Prayers With Promises — Prayers, Songs & Bible",
+    "description": "Read Christian prayers, explore the KJV Bible, find Malayalam, English and Hindi song lyrics, and enjoy Bible quizzes and family resources.",
+    "share": true,
+    "kind": "WebPage"
+  },
+  {
+    "path": "/prayers",
+    "title": "Christian prayers by topic",
+    "description": "Find 98 Christian prayers for strength, healing, protection, peace, family, relationships, work, hope and gratitude. Share an anonymous prayer request.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/songs",
+    "title": "Christian songs by language",
+    "description": "Choose Malayalam, English or Hindi Christian songs. Browse by title or first line and read song lyrics, verses and choruses freely without login.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/songs/malayalam",
+    "title": "Malayalam Christian songs and lyrics",
+    "description": "Find Malayalam Christian songs by title or first line. Read Malayalam-script and Manglish lyrics where available, with links to supplied recordings.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/songs/english",
+    "title": "English Christian songs and hymn lyrics",
+    "description": "Browse English Christian songs and hymns, read the supplied verses and choruses, and explore hymn stories with Scripture. No account required.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/songs/hindi",
+    "title": "Hindi Christian songs and lyrics",
+    "description": "Find Hindi Christian songs by romanized title or Hindi first line. Read Devanagari lyrics, verses and choruses with available recording links.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/songs/channel",
+    "title": "Prayers With Promises song recordings",
+    "description": "Watch Malayalam, Hindi and English Christian recordings from Prayers With Promises. Find full songs, clips, available lyrics and Scripture reflections.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/bible",
+    "title": "Read the King James Bible",
+    "description": "Read all 66 books and 1,189 chapters of the King James Bible. Choose a book, explore its chapters and follow study links freely without login.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/read",
+    "title": "KJV Bible Reader",
+    "description": "Read the KJV Bible with notes, bookmarks, highlights and study tools. Guest progress stays on this browser; an optional account supports saved progress.",
+    "share": true,
+    "kind": "WebPage"
+  },
+  {
+    "path": "/books",
+    "title": "Books of the Bible",
+    "description": "Explore all 66 books of the Bible with introductions, historical setting, themes and chapter links. Read the complete KJV text without an account.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/topics",
+    "title": "Bible verses by topic",
+    "description": "Browse 44 Bible topics with KJV passages and full-chapter links. Explore hope, patience, work, faith and other themes with Scripture in context.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/plans",
+    "title": "Bible reading plans",
+    "description": "Choose from eight Bible reading plans, including a week of hope and a full-year plan. Read daily KJV passages and track progress without signing in.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/dictionary",
+    "title": "Easton’s Bible Dictionary",
+    "description": "Explore 3,961 historical entries in Easton’s Bible Dictionary. Find Bible people, places and terms, then read the relevant Scripture in context.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/map",
+    "title": "Bible map and places",
+    "description": "Explore places named in Scripture using the Bible map. Search by name, filter by book and follow references; some historical locations are approximate.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/quizzes",
+    "title": "Bible quizzes with answers",
+    "description": "Play Bible quizzes by book and topic, including questions about Jesus, Bible people and hymns. Review answers and Scripture references without signup.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/devotions",
+    "title": "Christian devotions and prayer",
+    "description": "Read seven Christian devotions with KJV Scripture, original reflections, prayers and practical steps. Explore the full Bible passage without login.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/kids",
+    "title": "Bible stories for children",
+    "description": "Read Bible stories for children, practise memory verses and explore family quizzes. Stories include discussion prompts and freely accessible activities.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/activities",
+    "title": "Family Bible activities",
+    "description": "Try family Bible activities: a printable gratitude week, story discussions, memory verse practice and quizzes. No email or account is needed.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/studies",
+    "title": "Bible studies and character guides",
+    "description": "Read 16 Bible studies about people, themes and study methods. Explore Scripture references and longer explanations freely, without an account.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/answers",
+    "title": "Bible questions answered",
+    "description": "Explore answers to common Bible questions, with supporting Scripture references. Read the surrounding chapters and compare the explanation with the text.",
+    "share": true,
+    "kind": "CollectionPage"
+  },
+  {
+    "path": "/about",
+    "title": "About Prayers With Promises",
+    "description": "Learn about Prayers With Promises, its YouTube channel, prayer library and Bible resources. Find source information and content-correction details.",
+    "share": true,
+    "kind": "WebPage"
+  },
+  {
+    "path": "/privacy",
+    "title": "Privacy policy",
+    "description": "Learn how Prayers With Promises handles optional accounts, public prayer requests, browser storage, cookies and third-party services, including deletion.",
+    "share": false,
+    "kind": "WebPage"
+  },
+  {
+    "path": "/terms",
+    "title": "Terms of use",
+    "description": "Read the terms for Prayers With Promises, including free Bible resources, optional accounts, content permissions, external recordings and corrections.",
+    "share": false,
+    "kind": "WebPage"
+  }
+]

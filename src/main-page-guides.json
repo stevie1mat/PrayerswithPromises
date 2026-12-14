@@ -1,0 +1,679 @@
+[
+  {
+    "path": "/songs",
+    "heading": "Find the song and text you need",
+    "image": "/images/guides/song-languages.svg",
+    "intro": "Begin with the language in which you want to read or sing. This directory separates Malayalam, English and Hindi collections so you can search within a useful set of results rather than start with a video feed. Each collection opens individual song pages, while recordings from the Prayers With Promises channel have their own secondary directory.",
+    "sections": [
+      {
+        "heading": "Search by a title or first line",
+        "text": "A familiar song may circulate under more than one English-letter spelling. Start with a short, distinctive part of the title or a phrase from the opening line. In the Malayalam and Hindi collections, try the supplied native-script first line if you have that keyboard available. Browse the collection pages when you do not know an exact spelling. Open a result to check the actual words before deciding it is the song you remember."
+      },
+      {
+        "heading": "Understand the language labels",
+        "text": "Malayalam-script lyrics and Manglish are different ways of writing Malayalam, not automatically different songs. Manglish uses Latin letters to help readers pronounce Malayalam words. A song includes both forms only where the source supplied them. Hindi pages preserve the primary Devanagari text, while their titles may use romanized spellings. The English collection includes song lyrics and links to a separate hymn collection with stories and Scripture references."
+      },
+      {
+        "heading": "Choose between words and recordings",
+        "text": "A lyric page is useful when you want to follow verses, revisit a chorus or prepare for shared singing. A recording can help you recognize the tune or version. Available video links are shown on the relevant page, but not every archive song has a channel recording. Some source links lead to other creators. Our channel directory groups full recordings and short clips so you can find related material without confusing every clip with a different song."
+      },
+      {
+        "heading": "Read and share with care",
+        "text": "Keep the song title and language together when sharing a page, especially where spellings are similar. Use the page link instead of assuming that lyrics, translations or a recording can be republished elsewhere. Rights may differ between the words, an arrangement and a particular performance. Source information and corrections belong on the site’s About page. Reading a song here does not by itself establish permission to redistribute the material."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Do I need to sign in to read lyrics?",
+        "answer": "No. The language collections, individual lyrics, hymn stories and available recordings are accessible without an account. Open the language you need and browse or search directly."
+      },
+      {
+        "question": "Does every song come from your YouTube channel?",
+        "answer": "No. The language libraries also contain archive material. Official channel recordings are identified separately; other supplied YouTube links retain their source context."
+      }
+    ],
+    "refs": [
+      {
+        "href": "/songs/malayalam",
+        "label": "Malayalam lyrics"
+      },
+      {
+        "href": "/songs/english",
+        "label": "English songs and hymns"
+      },
+      {
+        "href": "/songs/hindi",
+        "label": "Hindi lyrics"
+      },
+      {
+        "href": "/about",
+        "label": "Sources and corrections"
+      }
+    ],
+    "alt": "Choose Malayalam, English or Hindi before searching for a title or first line and opening a song."
+  },
+  {
+    "path": "/bible",
+    "heading": "Choose a starting point in the KJV Bible",
+    "image": "/images/guides/bible-structure.svg",
+    "intro": "The King James Bible collection contains the complete text of 66 books. You can choose a book directly, open a chapter and move to the next passage without creating an account. The reading tools and the study resources serve different needs: begin with the text, then use a book guide, topic or dictionary entry when a question arises.",
+    "sections": [
+      {
+        "heading": "Read a manageable passage",
+        "text": "You do not need to read a large section to begin. Choose a chapter or a short connected passage and read it slowly enough to notice who is speaking, what is happening and what questions remain. For an introduction to the life of Jesus, begin with a Gospel such as Mark or Luke. For prayers and poetry, explore Psalms. These are starting suggestions rather than a claim that one reading order suits everyone."
+      },
+      {
+        "heading": "Keep the surrounding context open",
+        "text": "A verse may sound different when read alongside the paragraph or chapter around it. Notice whether a passage is a narrative, poem, letter, command or spoken teaching. Ask who first received the words and how the thought develops. The full-chapter links throughout the site help you move beyond an isolated quotation. A topic collection can gather relevant passages, but the surrounding text remains the best place to check how each passage is being used."
+      },
+      {
+        "heading": "Use the book guides when you need orientation",
+        "text": "The Books of the Bible directory introduces each book and provides chapter links. It can help you distinguish historical setting, literary form and major themes before you begin a longer section. Treat explanations as study aids alongside the Bible rather than replacements for it. The dictionary offers historical definitions and background, while the map helps with places. Move between those resources when they answer a specific question instead of opening every tool at once."
+      },
+      {
+        "heading": "Build a reading rhythm that fits your day",
+        "text": "A sustainable habit often begins with a small amount of time and a clear next passage. Reading plans provide structure if choosing each day feels difficult. The interactive Bible Reader supports notes and highlights; guest information stays in the browser, and clearing browser data can remove it. An optional account supports saved progress across devices. Neither option is required to read the public Bible text. Keep the focus on attentive reading rather than catching up with an imagined pace."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Is the whole KJV Bible available?",
+        "answer": "Yes. The collection includes the Old and New Testaments, all 66 books and 1,189 chapters. Use the book links to reach the chapter you want."
+      },
+      {
+        "question": "Where should a new reader start?",
+        "answer": "A Gospel offers a focused way to begin learning about Jesus. You can also choose a short reading plan, then return to the full chapter whenever a verse raises a question."
+      }
+    ],
+    "refs": [
+      {
+        "href": "/bible/mark/1",
+        "label": "Begin with Mark 1"
+      },
+      {
+        "href": "/books",
+        "label": "Bible book guides"
+      },
+      {
+        "href": "/plans",
+        "label": "Choose a reading plan"
+      },
+      {
+        "href": "/read",
+        "label": "Open the Bible Reader"
+      }
+    ],
+    "alt": "The 66-book Bible collection is divided into 39 Old Testament books and 27 New Testament books."
+  },
+  {
+    "path": "/books",
+    "heading": "Use the Bible book guides thoughtfully",
+    "image": "/images/guides/bible-structure.svg",
+    "intro": "The Bible is a collection of books written in different settings and literary forms. This directory helps you orient yourself before opening a chapter. Explore the Old or New Testament, choose a book, read its introduction and follow the chapter links. The guides are study aids; the complete King James text remains available alongside them.",
+    "sections": [
+      {
+        "heading": "Start with the kind of writing",
+        "text": "A poem, a historical narrative and a letter do not communicate in exactly the same way. Before applying a sentence to your own situation, ask what kind of writing you are reading and how it works within the book. Notice repeated phrases, changes of speaker and the shape of an argument. Literary form is a useful first question because it helps prevent treating every line as though it were a standalone instruction."
+      },
+      {
+        "heading": "Distinguish background from the passage itself",
+        "text": "Introductions can summarize authorship, setting and dates, but those topics sometimes involve interpretation or uncertainty. Read the wording of a guide carefully rather than assuming that every historical detail has the same level of certainty. Use an introduction to frame better questions as you read. If a claim seems important, return to the relevant passage and compare the explanation with what the text actually says in its immediate context."
+      },
+      {
+        "heading": "Follow a book beyond its familiar verses",
+        "text": "A well-known quotation may be only one point in a larger account or argument. Open the chapters before and after it to see what leads up to it and what follows. For letters, trace the movement from explanation to instruction. For narratives, follow the people, events and consequences. For poetry, allow images and parallel lines to work together. The chapter links make this kind of reading possible without turning the guide into the final destination."
+      },
+      {
+        "heading": "Connect related resources without losing your place",
+        "text": "Use Bible topics to compare passages across books, the dictionary to investigate an unfamiliar term, and the map to explore a place named in the text. Bring what you learn back to the book you started with. A reading plan can help you continue over several days when a book is longer than you can read at once. Personal notes can record questions as well as conclusions; leaving a question open is often better than forcing a quick answer."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Do the guides replace reading the book?",
+        "answer": "No. They introduce the book and point to its chapters. Their purpose is to support direct reading, not to make a summary stand in for the whole text."
+      },
+      {
+        "question": "Can I open any chapter from a book guide?",
+        "answer": "Yes. Each book page includes chapter links to the KJV Bible text. You can move between the introduction and the chapter you want without signing in."
+      }
+    ],
+    "refs": [
+      {
+        "href": "/bible",
+        "label": "Read the Bible"
+      },
+      {
+        "href": "/topics",
+        "label": "Compare Bible topics"
+      },
+      {
+        "href": "/dictionary",
+        "label": "Look up a Bible term"
+      },
+      {
+        "href": "/map",
+        "label": "Explore biblical places"
+      }
+    ],
+    "alt": "The 66-book Bible collection is divided into 39 Old Testament books and 27 New Testament books."
+  },
+  {
+    "path": "/topics",
+    "heading": "Read Bible verses with their context",
+    "image": "/images/guides/study-steps.svg",
+    "intro": "A topic collection is a starting point for exploring what Scripture says about a subject. It gathers passages that might otherwise be scattered across many books. Use the theme to find a relevant place to begin, then open the surrounding chapters to understand how each passage contributes to the subject.",
+    "sections": [
+      {
+        "heading": "Choose the question behind your search",
+        "text": "A broad word such as faith, peace or work can contain several different concerns. Decide what you want to understand: a word’s meaning, a situation in your life, a teaching of Jesus or the way a Bible writer addresses a community. A clear question helps you read attentively rather than collect quotations that sound reassuring. You can refine the question as you encounter passages that challenge your first assumptions."
+      },
+      {
+        "heading": "Notice who is speaking and being addressed",
+        "text": "Passages grouped under one theme may come from different periods, genres and situations. A prayer in Psalms is not the same kind of text as advice in a letter or a command given in a historical narrative. Before applying a verse, identify its speaker and audience where the passage makes them clear. Look at what problem or event surrounds the words. Those details can make an apparent contradiction easier to understand or reveal where more study is needed."
+      },
+      {
+        "heading": "Compare passages without flattening their differences",
+        "text": "Reading several texts together can deepen a theme, but it should not erase the distinct concern of each passage. Notice repeated ideas as well as differences in emphasis. Keep a short note of what each text actually contributes. If one verse seems to say exactly what you hoped to find, spend additional time with its chapter rather than treating agreement as a reason to stop reading. Questions and tensions can be useful invitations to further study."
+      },
+      {
+        "heading": "Turn study into a considered response",
+        "text": "After reading, ask what you have learned and what remains uncertain. A response might be a prayer, a conversation, an act of kindness or a decision to investigate a historical term. It need not be an immediate personal application of every sentence. The site’s prayer library and devotions provide companion reflections, while book guides and dictionary entries support further investigation. Keep the distinction clear between the Bible text, a writer’s explanation and your own response."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Are the verses shown in the KJV?",
+        "answer": "The topic collections use the King James Version and provide links to full chapters. Some other imported study material on the site may quote a different translation."
+      },
+      {
+        "question": "Can I use a topic page instead of a reading plan?",
+        "answer": "You can explore a topic at your own pace. A reading plan offers a sequence of passages, while a topic collection lets you choose a subject and compare related references."
+      }
+    ],
+    "refs": [
+      {
+        "href": "/topics/patience",
+        "label": "Verses about patience"
+      },
+      {
+        "href": "/topics/work",
+        "label": "Verses about work"
+      },
+      {
+        "href": "/books",
+        "label": "Explore a book guide"
+      },
+      {
+        "href": "/prayers",
+        "label": "Find a companion prayer"
+      }
+    ],
+    "alt": "Read the passage, explore the surrounding context, then reflect and choose an appropriate response."
+  },
+  {
+    "path": "/plans",
+    "heading": "Build a Bible reading rhythm you can keep",
+    "image": "/images/guides/study-steps.svg",
+    "intro": "A reading plan removes the daily question of what to read next. This collection includes eight plans with different lengths and focuses. Choose a commitment that fits the time and attention you actually have, then open the assigned passages. Reading every passage is available without an account; tracking is a separate convenience.",
+    "sections": [
+      {
+        "heading": "Choose by purpose before choosing by speed",
+        "text": "Think about why you want a plan. You may want to follow the life of Jesus, explore hope during a difficult week or read a much broader portion of Scripture over time. A shorter plan is not a lesser achievement. It can give you space to ask questions and return to important passages. Read the plan’s description and daily commitment before beginning so its pace supports your purpose rather than becoming another source of pressure."
+      },
+      {
+        "heading": "Set a practical time and place",
+        "text": "A small regular appointment can be easier to sustain than an ambitious promise about every free moment. Connect reading with a routine you already have, such as breakfast or the end of the working day. Keep distractions manageable and leave a little room to reflect. The goal is not to recreate someone else’s devotional schedule; it is to make attentive reading possible in the circumstances of your own household, health and responsibilities."
+      },
+      {
+        "heading": "Read the whole assigned passage",
+        "text": "A plan is more useful when its references lead you back to the text. Notice how a passage begins and ends, what links its ideas, and whether you need the previous chapter for context. Use a book guide when the setting is unfamiliar. You can note a question and continue rather than resolve every issue immediately. A day’s completion marker records progress, but it cannot measure how thoughtfully a passage has been read."
+      },
+      {
+        "heading": "Resume without turning missed days into a burden",
+        "text": "If your routine changes, choose a reasonable point from which to continue. You can repeat a day, slow the pace or choose a shorter plan. Guest progress is stored on this browser, so clearing browser data can remove it and another device will not automatically know where you stopped. An optional account supports saved progress across devices. Reading remains accessible either way. Treat the tools as support for the habit rather than a demand to maintain a perfect record."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Do I have to create an account?",
+        "answer": "No. You can read every plan and its Bible passages as a guest. Browser-saved progress is local to that browser; account saving is optional."
+      },
+      {
+        "question": "What happens if I miss a day?",
+        "answer": "You can continue from where you stopped or adjust your pace. The passages remain available, and the collection does not require you to finish on a fixed public deadline."
+      }
+    ],
+    "refs": [
+      {
+        "href": "/plans/week-of-hope",
+        "label": "A week of hope"
+      },
+      {
+        "href": "/bible",
+        "label": "Browse the KJV Bible"
+      },
+      {
+        "href": "/books",
+        "label": "Read a book introduction"
+      },
+      {
+        "href": "/devotions",
+        "label": "Try a short devotion"
+      }
+    ],
+    "alt": "Read the passage, explore the surrounding context, then reflect and choose an appropriate response."
+  },
+  {
+    "path": "/map",
+    "heading": "Explore Bible places alongside the passages",
+    "image": "/images/guides/place-study.svg",
+    "intro": "The Bible map is a study tool for connecting place names with the passages that mention them. Search by name or filter by a Bible book to narrow what you see. Its value comes from returning to the text with a clearer sense of setting, not from treating every plotted location as a precisely established modern address.",
+    "sections": [
+      {
+        "heading": "Begin with a place named in your reading",
+        "text": "Choose a name you encountered in a chapter instead of trying to understand the entire map at once. Read the surrounding passage and note whether the location is a town, region, river or other geographical feature. Similar names can occur in different contexts, and a name may be written differently in different sources. Keep the book and reference beside the place name as you investigate it so the search remains connected to the passage."
+      },
+      {
+        "heading": "Use filters to make the map readable",
+        "text": "A map with many locations can become difficult to interpret. Narrowing to the book you are reading helps reduce visual noise and focuses attention on the places relevant to that text. Search for a particular name when you already know it, then use the listed references to check the surrounding chapters. If a result is not what you expected, compare the reference rather than assuming that a familiar name must describe the same place in every instance."
+      },
+      {
+        "heading": "Treat approximate locations honestly",
+        "text": "Historical place identification can be uncertain, and some entries are marked approximate. A point on a digital map can look more exact than the evidence behind it. Do not infer a precise journey length, modern boundary or archaeological conclusion from a marker alone. Geography can clarify the movement of a story, but it does not settle every question about its date, interpretation or historical background. Keep uncertainty visible when you discuss or share a location."
+      },
+      {
+        "heading": "Combine the map with book and word study",
+        "text": "After locating a place, return to the chapter and consider what the setting contributes. Is the passage describing travel, a public gathering, conflict or a change of home? A book guide may explain the broader setting, and a historical dictionary may provide additional background. These resources serve different purposes and can contain different kinds of uncertainty. Use them to ask more precise questions rather than replace the passage with a geographical summary."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Are all map locations exact?",
+        "answer": "No. Some historical identifications are approximate and are marked accordingly. Treat the map as a reference aid rather than a claim that every ancient location is settled."
+      },
+      {
+        "question": "Can I read the references without using the map?",
+        "answer": "Yes. Use the Bible book guides and chapter pages below. Scripture remains available even when you prefer not to interact with the map."
+      }
+    ],
+    "refs": [
+      {
+        "href": "/bible/luke/2",
+        "label": "Bethlehem in Luke 2"
+      },
+      {
+        "href": "/bible/mark/1",
+        "label": "Places in Mark 1"
+      },
+      {
+        "href": "/books",
+        "label": "Bible book guides"
+      },
+      {
+        "href": "/dictionary",
+        "label": "Historical place definitions"
+      }
+    ],
+    "alt": "Find a Bible place, read its references and consider the setting while respecting approximate locations."
+  },
+  {
+    "path": "/quizzes",
+    "heading": "Use Bible quizzes to learn from the answers",
+    "image": "/images/guides/study-steps.svg",
+    "intro": "A quiz can reveal both what you remember and what you would like to understand better. This collection includes original short quizzes and longer book-based collections from the site’s archive. Choose a subject, answer at your own pace and use the feedback as a reason to return to Scripture rather than only a way to count correct choices.",
+    "sections": [
+      {
+        "heading": "Choose a suitable starting level",
+        "text": "Begin with a familiar person, book or theme if you are new to Bible quizzes. Shorter quizzes make it easier to pause and investigate an answer. Longer book-based collections can support a group or a more focused study session. A category is a browsing aid rather than a promise that every question has the same difficulty. Read the description before starting and choose a set that encourages curiosity instead of frustration."
+      },
+      {
+        "heading": "Read the answer and its reference",
+        "text": "A correct choice matters less than understanding why it fits the question. After answering, look at the supplied explanation and Scripture reference. Open the full chapter to see whether an event, name or teaching is being used in its proper setting. If you guessed correctly, the passage can still teach you something new. If you answered incorrectly, use that moment to clarify the detail instead of treating it as a verdict on your knowledge or faith."
+      },
+      {
+        "heading": "Use quizzes thoughtfully with children or groups",
+        "text": "For shared learning, allow time for people to explain their reasoning and ask questions. Read a story or passage first, then try a related quiz as a conversation starter. Avoid making someone’s score a public measure of their worth or spiritual maturity. Children may benefit from reading the options aloud and exploring an unfamiliar word together. A cooperative approach can make a quiz more useful than a competition focused entirely on speed."
+      },
+      {
+        "heading": "Return to the text after the activity",
+        "text": "Choose one answer that surprised you and read its chapter in more depth. You might use the book guide to understand the setting or the dictionary to check a historical term. Retrying a quiz can help with recall, but it is not a substitute for thoughtful reading. The site’s Bible, stories, studies and prayers remain open without an account, so you can move from a brief activity into a longer exploration when you have time."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Can I see answers and Scripture references?",
+        "answer": "Quizzes provide answer feedback and supporting references where supplied. Follow the passage link to check the detail in its wider context."
+      },
+      {
+        "question": "Do I need an account to play?",
+        "answer": "No. The quizzes are freely accessible. Optional account features relate to saved progress rather than permission to read a question or check an answer."
+      }
+    ],
+    "refs": [
+      {
+        "href": "/bible",
+        "label": "Read the Bible"
+      },
+      {
+        "href": "/kids",
+        "label": "Family stories and quizzes"
+      },
+      {
+        "href": "/studies",
+        "label": "Explore Bible studies"
+      },
+      {
+        "href": "/answers",
+        "label": "Investigate a Bible question"
+      }
+    ],
+    "alt": "Read the passage, explore the surrounding context, then reflect and choose an appropriate response."
+  },
+  {
+    "path": "/devotions",
+    "heading": "Make room for a short, thoughtful devotion",
+    "image": "/images/guides/study-steps.svg",
+    "intro": "Each devotion combines a Bible passage, an original reflection, a prayer and one practical step. The collection offers seven short readings, which you can follow through a week or choose individually. Read at the pace your circumstances allow. A devotion is companion writing, so keep the distinction between the quoted Scripture and the reflection that follows it.",
+    "sections": [
+      {
+        "heading": "Begin with the Scripture rather than the summary",
+        "text": "Read the quoted passage slowly before moving to the reflection. Notice a phrase that draws your attention and a question you would like to understand. Open the linked chapter when a verse seems unfamiliar or when the surrounding story matters. The reflection may suggest a way to think about the passage, but it should not replace your own reading of the text. Keeping the chapter available helps you assess the explanation rather than simply accept its tone."
+      },
+      {
+        "heading": "Let the reflection prompt honest thought",
+        "text": "A useful devotion makes room for the life you are actually living, including uncertainty and difficulty. You do not need to produce an encouraging feeling on demand or agree with every application immediately. Ask what the passage communicates, what the writer adds and what you might need to investigate further. If a reflection raises an important question, you can explore a book guide, a longer Bible study or another relevant passage before forming a conclusion."
+      },
+      {
+        "heading": "Use the prayer in your own words",
+        "text": "The written prayer offers a starting place, not a script you must recite perfectly. Read it as it stands or adapt it to express your own concern. Leave out details that do not fit your situation and add the people or responsibilities on your mind. A short honest prayer can be meaningful even when you have little energy. The wider prayer library includes topics such as peace, strength, family and gratitude when a particular need calls for more space."
+      },
+      {
+        "heading": "Choose a practical response you can carry out",
+        "text": "The suggested step is deliberately small enough to connect reading with ordinary life. It might involve thanking someone, taking a pause or attending to a neglected conversation. Adjust it thoughtfully rather than turn it into another rule. You can also decide that today’s response is to keep reading or ask for help. Returning regularly matters more than recreating an ideal quiet time, and every devotion remains available without login or a purchase."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Must I read these in a fixed order?",
+        "answer": "No. You can follow the seven readings through a week or choose a devotion that suits the time and attention you have today."
+      },
+      {
+        "question": "Is the reflection part of the Bible quotation?",
+        "answer": "No. Scripture is identified separately. The reflections, prayers and practical suggestions are original companion content and should be read alongside the full passage."
+      }
+    ],
+    "refs": [
+      {
+        "href": "/prayers",
+        "label": "Explore the prayer library"
+      },
+      {
+        "href": "/bible",
+        "label": "Open the KJV Bible"
+      },
+      {
+        "href": "/plans",
+        "label": "Choose a longer reading rhythm"
+      },
+      {
+        "href": "/studies",
+        "label": "Read a longer Bible study"
+      }
+    ],
+    "alt": "Read the passage, explore the surrounding context, then reflect and choose an appropriate response."
+  },
+  {
+    "path": "/kids",
+    "heading": "Share Bible stories with care and curiosity",
+    "image": "/images/guides/family-steps.svg",
+    "intro": "The children’s collection brings stories, memory verses and quizzes into one place for families and small groups. Choose an activity that suits the child’s age, attention and questions. An adult can help distinguish the story retelling from the Bible passage, explain unfamiliar words and make room for a child to respond without needing a rehearsed answer.",
+    "sections": [
+      {
+        "heading": "Read a story together before asking questions",
+        "text": "Begin with the events and people in the story rather than an immediate lesson. Ask what the child noticed, what confused them and which moment they remember. Children can draw or retell the sequence in their own words. Return to the linked Bible passage when you want to compare the retelling with the source. A short conversation about one detail can be more useful than trying to explain every historical or theological question at once."
+      },
+      {
+        "heading": "Let questions remain real questions",
+        "text": "A child may ask about something you have never considered or may respond differently from the answer you expected. Listen before correcting and be willing to say when you need to look something up. Avoid suggesting that a troubling question is a failure of faith or good behavior. The book guides and Bible question pages can support an adult’s preparation, but they do not remove the value of an honest conversation appropriate to a child’s understanding."
+      },
+      {
+        "heading": "Practise memory verses with understanding",
+        "text": "Read the verse aloud, explain unfamiliar words and check its surrounding passage together. Repetition, drawing and taking turns can support recall without turning the activity into pressure. Use the show-and-hide controls when they help, or leave the text visible when a child needs it. Knowing the exact words and understanding the situation in which they appear are related goals. Encourage both, and avoid making memorization speed a comparison between children."
+      },
+      {
+        "heading": "Connect the story with a small shared action",
+        "text": "After reading, choose a response that fits the story and your household. It might be noticing a kindness, making space for someone or thanking a person who helps. The family activities page provides a printable gratitude week and discussion prompts. Keep personal information private when using online resources; stories and activities do not require a child’s name or an account. Let the time together be shaped by attention and care rather than the need to complete every activity."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Do children need to sign in?",
+        "answer": "No. Stories, memory verses and activities can be read without an account. Adults should supervise online use and help children avoid sharing personal information."
+      },
+      {
+        "question": "Are the retellings the complete Bible passage?",
+        "answer": "A story retelling is companion material written for shared reading. Use the Scripture links to compare it with the full passage in the Bible."
+      }
+    ],
+    "refs": [
+      {
+        "href": "/activities",
+        "label": "Free family activities"
+      },
+      {
+        "href": "/quizzes",
+        "label": "Explore Bible quizzes"
+      },
+      {
+        "href": "/bible",
+        "label": "Read the source passage"
+      },
+      {
+        "href": "/privacy",
+        "label": "Family privacy information"
+      }
+    ],
+    "alt": "Read together, ask and listen, then choose a small shared act of kindness."
+  },
+  {
+    "path": "/activities",
+    "heading": "Plan a simple family Bible activity",
+    "image": "/images/guides/family-steps.svg",
+    "intro": "These activities are designed for a family, a small group or a Sunday school setting without registration or a purchased pack. Use ordinary paper and conversation. Read the instructions, choose one activity and adapt it for the people present. You can print this page or use your browser’s option to save it as a PDF.",
+    "sections": [
+      {
+        "heading": "Prepare for attention rather than perfection",
+        "text": "Choose a time when the group can listen without being rushed. A short activity with enough space for each person to respond is often more useful than a long session. Check the Bible reference before beginning and decide which words may need explanation. You do not need elaborate materials or a performance-ready introduction. Leave room for a child or another participant to notice something you had not planned to discuss."
+      },
+      {
+        "heading": "Use gratitude as a daily practice",
+        "text": "The week of noticing good gifts begins with Psalm 103:1–5 and offers a different prompt each day. Participants can draw, write or simply speak their responses. Encourage specific observations about people, places and acts of care instead of requiring an impressive answer. Gratitude should not ask someone to deny a difficult experience. Make space for a person to name both a hard moment and the help they received within it."
+      },
+      {
+        "heading": "Ask questions that invite a conversation",
+        "text": "After a story, begin with what happened and what surprised each person. Then consider one kind or courageous response that fits the passage. Avoid pushing every story into exactly the same lesson or assuming that the first answer must be the right one. Read the source chapter together when you want to investigate a detail. Let a practical response grow out of the conversation rather than use the discussion only to arrive at an adult’s preselected instruction."
+      },
+      {
+        "heading": "Include different ways of participating",
+        "text": "Not everyone is comfortable reading aloud or writing an answer. Drawing, listening, pointing to a phrase or working with a partner can make the activity more accessible. A memory verse can be practised with the words visible before trying to recall it. A quiz can be cooperative rather than competitive. Keep names and private family information off public forms. End with a simple shared prayer or a plan for the next small act of kindness."
+      }
+    ],
+    "questions": [
+      {
+        "question": "How do I print an activity?",
+        "answer": "Use the page’s print button or your browser’s print command. You can choose paper or save as PDF, depending on the options available on your device."
+      },
+      {
+        "question": "Do I need to provide an email address?",
+        "answer": "No. The activities and instructions are directly available. You do not need to subscribe or create an account to read or print them."
+      }
+    ],
+    "refs": [
+      {
+        "href": "/bible/psalms/103",
+        "label": "Read Psalm 103"
+      },
+      {
+        "href": "/kids",
+        "label": "Choose a Bible story"
+      },
+      {
+        "href": "/quizzes",
+        "label": "Try a shared quiz"
+      },
+      {
+        "href": "/prayers",
+        "label": "Find a family prayer"
+      }
+    ],
+    "alt": "Read together, ask and listen, then choose a small shared act of kindness."
+  },
+  {
+    "path": "/studies",
+    "heading": "Read a longer Bible study with the text open",
+    "image": "/images/guides/study-steps.svg",
+    "intro": "Longer studies allow more space for a Bible person, theme or method than a short devotion. The collection includes character studies and thematic explanations from the site’s original archive. Choose a subject, follow the supplied references and keep a distinction between what a passage says and the interpretation offered by the study.",
+    "sections": [
+      {
+        "heading": "Begin by identifying the study’s question",
+        "text": "A character study might trace a person’s decisions across several chapters, while a thematic study may connect passages from different books. Read the introduction to understand what the writer is trying to explain. You can then assess whether each section contributes to that question. Keep your own question nearby as well, especially if you arrived through a search for one detail rather than a desire to read the whole article at once."
+      },
+      {
+        "heading": "Read references rather than relying on a quotation alone",
+        "text": "A study may quote only the portion needed for its immediate point. Open the full chapter to see the surrounding event, argument or instruction. Some imported articles preserve quotations from translations other than the KJV; the site’s Bible Reader provides the King James text for comparison. Differences in wording can invite closer reading. They should not automatically be treated as either a contradiction or evidence that the writer’s explanation is the only possible one."
+      },
+      {
+        "heading": "Distinguish description, interpretation and application",
+        "text": "A narrative may describe a decision without presenting it as an example to copy. An explanation may propose a connection that requires further support. An application may be appropriate for one situation and incomplete for another. Notice which kind of claim is being made before responding to it. Book guides, historical dictionary entries and the map can help with setting or language, but each resource remains an aid to reading rather than a replacement for the passage."
+      },
+      {
+        "heading": "Use the study in a group or personal notebook",
+        "text": "For a group, divide the reading into manageable sections and allow time to check the references. Invite people to explain their reasoning rather than only agree with a conclusion. For personal study, keep a short record of what the article clarified and what remains unresolved. You can return later through the collection page. Account-free access means that reading the article, checking a verse and comparing another resource do not depend on joining the site or completing a subscription form."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Are these studies freely readable?",
+        "answer": "Yes. The full study pages and their Bible references are open without login. An optional account supports saved reading tools, not permission to read the article."
+      },
+      {
+        "question": "Should I treat every explanation as a direct Bible statement?",
+        "answer": "No. The article is companion study material. Compare its claims with the cited passage and distinguish interpretation or application from the words of Scripture."
+      }
+    ],
+    "refs": [
+      {
+        "href": "/books",
+        "label": "Understand the book setting"
+      },
+      {
+        "href": "/dictionary",
+        "label": "Look up historical terms"
+      },
+      {
+        "href": "/bible",
+        "label": "Check the cited chapter"
+      },
+      {
+        "href": "/answers",
+        "label": "Explore related questions"
+      }
+    ],
+    "alt": "Read the passage, explore the surrounding context, then reflect and choose an appropriate response."
+  },
+  {
+    "path": "/answers",
+    "heading": "Investigate a Bible question carefully",
+    "image": "/images/guides/study-steps.svg",
+    "intro": "An answer page can help you begin with a specific question and a manageable set of references. The collection addresses questions about the Bible, Jesus and the way passages are understood. Read the explanation alongside the cited text and allow room for distinctions that a short answer may need to summarize.",
+    "sections": [
+      {
+        "heading": "Clarify what you are asking",
+        "text": "A question about who wrote a book is different from a question about what a passage means or how a teaching might be applied today. Identify the kind of answer you need before collecting references. If a term is unfamiliar, a historical dictionary definition may help you refine the question. If you are asking about an event, a book guide can orient you to the surrounding narrative and the people involved."
+      },
+      {
+        "heading": "Check the actual scope of the answer",
+        "text": "A short article may explain one common interpretation without settling every related question. Notice whether it names uncertainty, distinguishes several uses of a word or relies on a particular passage. Ask what the cited evidence supports and what goes beyond it. A confident tone is not a substitute for a careful reference. When a question has several parts, it can be useful to separate them rather than expect one paragraph to resolve everything at once."
+      },
+      {
+        "heading": "Read supporting passages together with their chapters",
+        "text": "Open the references rather than relying on a detached sentence. Look for who is speaking, the audience being addressed and the sequence of the argument or story. Compare related passages without assuming that each uses a word in exactly the same way. The site’s KJV chapter pages make that checking possible directly. You can also use a longer study when the question needs more historical or literary background than an answer page can provide."
+      },
+      {
+        "heading": "Keep learning and ask for corrections responsibly",
+        "text": "An answer may raise a better question or reveal something you would like to explore with a trusted teacher or group. Record the point that remains unclear and the references you have checked. If you notice a factual error or a broken source link, use the correction information on the About page and include the relevant URL. Focus on the specific passage or claim so a correction can be investigated without sharing unnecessary personal information."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Where can I check the answer’s references?",
+        "answer": "Open the linked KJV chapters and read the surrounding text. A Bible book guide or longer study can provide additional context when the short answer is not enough."
+      },
+      {
+        "question": "What if I disagree with an interpretation?",
+        "answer": "Compare the explanation with its cited passages and identify the particular claim you question. The site’s correction information explains how to report a factual or content concern."
+      }
+    ],
+    "refs": [
+      {
+        "href": "/bible",
+        "label": "Read supporting passages"
+      },
+      {
+        "href": "/books",
+        "label": "Explore book introductions"
+      },
+      {
+        "href": "/studies",
+        "label": "Read a longer study"
+      },
+      {
+        "href": "/about",
+        "label": "Sources and corrections"
+      }
+    ],
+    "alt": "Read the passage, explore the surrounding context, then reflect and choose an appropriate response."
+  },
+  {
+    "path": "/dictionary",
+    "heading": "Use a historical Bible dictionary in context",
+    "image": "/images/guides/bible-structure.svg",
+    "intro": "Easton’s Bible Dictionary is a historical reference work. Its entries can help identify people, places and older terms, but their language and interpretations reflect the period in which the work was written. Use a definition as a starting point for reading the relevant passages, not as a substitute for them.",
+    "sections": [
+      {
+        "heading": "Find a word, then read the passage",
+        "text": "Browse the alphabet or search for a term. Follow an entry’s references and compare the surrounding chapter with the explanation. Similar spellings may refer to different people or places; the reference helps you distinguish them."
+      },
+      {
+        "heading": "Keep the age of the source visible",
+        "text": "Historical explanations may use older terminology or reflect conclusions that require further investigation. The site preserves the source wording rather than silently presenting it as newly researched scholarship. Book guides and the map can support a broader reading."
+      },
+      {
+        "heading": "Separate a definition from an interpretation",
+        "text": "A definition explains a word or identifies a person or place. An interpretation makes a further claim about what a passage means. Check which kind of statement an entry is making, and whether its cited passage directly supports it. Where a location or ancient plant remains disputed, preserve that uncertainty."
+      }
+    ],
+    "questions": [
+      {
+        "question": "Is this a newly written dictionary?",
+        "answer": "No. It is a historical reference collection with its original period context. Read its explanations critically alongside Scripture and relevant further sources."
+      }
+    ],
+    "refs": [
+      {
+        "href": "/bible",
+        "label": "Read the chapter"
+      },
+      {
+        "href": "/books",
+        "label": "Bible book guides"
+      },
+      {
+        "href": "/map",
+        "label": "Explore Bible places"
+      }
+    ],
+    "alt": "The 66-book Bible collection is divided into 39 Old Testament books and 27 New Testament books."
+  }
+]

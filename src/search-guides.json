@@ -372,5 +372,68 @@
         "href": "/bible/exodus/35"
       }
     ]
+  },
+  {
+    "path": "/topics/invocation",
+    "title": "Invocation scriptures for opening worship and prayer",
+    "description": "Find Bible verses for an invocation or opening prayer, with KJV passages, context, a short original prayer and guidance for choosing a reading.",
+    "image": "/images/study/invocation.png",
+    "alt": "Opening worship reading guide: thanksgiving in Psalm 100, dependence in Psalm 121, and attentive worship in Colossians 3.",
+    "caption": "Three biblical starting points for an opening prayer: thanksgiving, dependence and attention to God’s word.",
+    "steps": [
+      "Give thanks",
+      "Ask for help",
+      "Listen and respond"
+    ],
+    "sections": [
+      {
+        "heading": "What is an invocation?",
+        "paragraphs": [
+          "An invocation is an opening prayer that turns a gathering’s attention toward God and asks for his help. Christians may use one at the beginning of a worship service, Bible study, family gathering or personal time of prayer. The purpose is not to persuade an absent God to enter a room through a special formula. It is to acknowledge dependence, give thanks and prepare to listen and respond faithfully.",
+          "The Bible contains many passages suitable for this opening movement, even when a passage is not labeled an invocation. Choose a reading for what it actually says. A short selection read with understanding is more useful than a string of disconnected verses selected only because they sound solemn."
+        ]
+      },
+      {
+        "heading": "Choosing Scripture for an opening prayer",
+        "paragraphs": [
+          "Psalm 100 invites worshippers to come with thanksgiving and remembers the Lord’s goodness, mercy and faithfulness. It offers a clear beginning for a service centered on praise. Psalm 95 similarly begins with singing and thanksgiving, then moves toward an invitation to hear God’s voice. Reading beyond the opening lines keeps praise connected to attentive obedience.",
+          "Psalm 121:1–2 directs the speaker’s dependence toward the Lord who made heaven and earth. It can help a gathering name its need for help without claiming control over what will happen. James 1:5 provides another starting point when a group is seeking wisdom: ask God with trust, and read the request within James’s wider teaching about trials and faithful conduct.",
+          "Colossians 3:16–17 joins singing, teaching, gratitude and action in the name of Jesus. It is especially useful when opening a Bible study or a service that includes congregational song. John 4:23–24 places worship in the setting of Jesus’s conversation with the Samaritan woman and emphasizes spirit and truth rather than rivalry over a sacred location."
+        ]
+      },
+      {
+        "heading": "A short prayer to begin",
+        "paragraphs": [
+          "Lord, thank you for your goodness and the opportunity to gather. Help us to listen carefully to your word, to pray honestly and to treat one another with love. Give us wisdom for what we do not understand and humility to respond to what we learn. May our songs, words and actions honor you. Amen.",
+          "This is an original prayer, not a quotation from Scripture. Adapt it to the gathering’s circumstances without presenting it as a required form. Allow a moment of quiet after the reading, and make space for people who are unfamiliar with church language. An opening prayer should help people participate with understanding, not test whether they know the correct expressions."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "href": "/bible/psalms/100",
+        "label": "Psalm 100 — thanksgiving and praise"
+      },
+      {
+        "href": "/bible/psalms/95",
+        "label": "Psalm 95 — praise and listening"
+      },
+      {
+        "href": "/bible/psalms/121",
+        "label": "Psalm 121 — help from the Lord"
+      },
+      {
+        "href": "/bible/colossians/3#v16",
+        "label": "Colossians 3:16–17 — word, song and gratitude"
+      },
+      {
+        "href": "/topics/prayer",
+        "label": "More Bible verses about prayer"
+      },
+      {
+        "href": "/topics/worship",
+        "label": "More Bible verses about worship"
+      }
+    ]
   }
 ]

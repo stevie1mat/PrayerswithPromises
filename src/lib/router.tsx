@@ -1,5 +1,6 @@
 import { forwardRef, useSyncExternalStore } from 'react'
 import type { AnchorHTMLAttributes, MouseEvent } from 'react'
+import { readerHref } from './readerHref'
 
 /*
   A tiny History API router. `useLocation()` re-renders on navigation,
@@ -40,7 +41,7 @@ export function useLocation(): Location {
 }
 
 export function navigate(to: string, { replace = false }: { replace?: boolean } = {}) {
-  const url = new URL(to, window.location.href)
+  const url = new URL(readerHref(to), window.location.href)
   const same = url.pathname === window.location.pathname && url.search === window.location.search
   if (same && url.hash === window.location.hash) {
     // Same URL: just re-run the scroll (e.g. clicking the active nav link).
@@ -78,7 +79,8 @@ export function match(pattern: string, path: string): Record<string, string> | n
 
 /** True when `href` points at the current page (ignoring the hash). */
 export function isCurrent(href: string, path: string, { exact = false } = {}) {
-  const target = normalise(href.split('#')[0].split('?')[0] || path)
+  const target = normalise(readerHref(href).split('#')[0].split('?')[0] || path)
+  path = readerHref(path)
   if (exact || target === '/') return target === path
   return path === target || path.startsWith(target + '/')
 }
@@ -86,6 +88,7 @@ export function isCurrent(href: string, path: string, { exact = false } = {}) {
 export type LinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & { href: string }
 
 export const Link = forwardRef<HTMLAnchorElement, LinkProps>(function Link({ href, onClick, target, ...rest }, ref) {
+  href = readerHref(href)
   const internal = href.startsWith('/') || href.startsWith('#')
   const handle = (e: MouseEvent<HTMLAnchorElement>) => {
     onClick?.(e)

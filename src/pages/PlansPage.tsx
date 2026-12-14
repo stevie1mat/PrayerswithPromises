@@ -92,15 +92,15 @@ export function PlansPage() {
           </div>
         ) : (
           <>
-            <Link href={`/plans/${first.slug}`} className="group block">
+            <div className="group block">
               <article className="overflow-hidden rounded-[20px] border border-line bg-card shadow-card transition-[transform,box-shadow] duration-300 group-hover:-translate-y-1 group-hover:shadow-float">
                 <div className="grid lg:grid-cols-[1.1fr_0.9fr]">
                   <div className={`flex flex-col justify-between p-7 sm:p-9 ${tone.panel}`}>
                     <div>
                       <p className={`font-display text-[11.5px] font-medium uppercase tracking-[0.16em] ${tone.ink}`}>Most popular</p>
-                      <h2 className="mt-3 text-balance font-display text-[32px] font-medium leading-[1.08] tracking-[-0.03em] text-ink sm:text-[38px]">
+                      <h2 className="mt-3 text-balance font-display text-[32px] font-medium leading-[1.08] tracking-[-0.03em] text-ink sm:text-[38px]"><Link href={`/plans/${first.slug}`} className="hover:underline focus-visible:outline-2 focus-visible:outline-flame-strong">
                         {first.title}
-                      </h2>
+                      </Link></h2>
                       <p className="mt-3 max-w-[440px] text-[15px] leading-relaxed text-body/80">{first.blurb}</p>
                     </div>
                     <p className={`mt-8 inline-flex items-center gap-2 text-[13px] font-medium ${tone.ink}`}>
@@ -123,25 +123,25 @@ export function PlansPage() {
                   </div>
                 </div>
               </article>
-            </Link>
+            </div>
 
             <div className="mt-4 grid gap-4 sm:grid-cols-2">
               {rest.map((plan) => {
                 const t = planToneClasses[plan.tone]
                 const chapters = totalChapters(plan.slug)
                 return (
-                  <Link key={plan.slug} href={`/plans/${plan.slug}`} className="group block h-full">
+                  <div key={plan.slug} className="group block h-full">
                     <article className="flex h-full flex-col rounded-[16px] border border-line bg-card p-6 shadow-card transition-[transform,box-shadow] duration-300 group-hover:-translate-y-1 group-hover:shadow-float">
                       <p className={`font-display text-[11.5px] font-medium uppercase tracking-[0.14em] ${t.ink}`}>
                         {plan.days} days · {chapters?.toLocaleString()} chapters
                       </p>
-                      <h3 className="mt-2.5 font-display text-[23px] font-medium leading-[1.2] tracking-[-0.02em] text-ink group-hover:text-flame-ink">
+                      <h3 className="mt-2.5 font-display text-[23px] font-medium leading-[1.2] tracking-[-0.02em] text-ink group-hover:text-flame-ink"><Link href={`/plans/${plan.slug}`} className="hover:underline focus-visible:outline-2 focus-visible:outline-flame-strong">
                         {plan.title}
-                      </h3>
+                      </Link></h3>
                       <p className="mt-2 flex-1 text-[14px] leading-relaxed text-muted">{plan.blurb}</p>
                       <p className="mt-4 border-t border-line pt-3 text-[12.5px] text-faint">{plan.commitment}</p>
                     </article>
-                  </Link>
+                  </div>
                 )
               })}
             </div>

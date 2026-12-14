@@ -15,3 +15,9 @@ read-highlight.png
 .import
 __pycache__/
 *.py[cod]
+
+# Private performance exports and operational diagnostics
+seo-audits/
+channel-audit/ahrefs-block-verification.json
+channel-audit/worker-quota-fix.json
+channel-audit/worker-traffic-cause.json

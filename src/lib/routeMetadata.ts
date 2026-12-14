@@ -1,3 +1,5 @@
+import mainPages from '../main-page-seo.json'
+import { searchImprovement } from './searchPerformance'
 import { brand, quizzes, songs, stories, devotions } from '../content'
 import { importedQuizMeta } from '../imported/quiz-meta'
 import { importedStudyMeta } from '../imported/studies-meta'
@@ -5,11 +7,15 @@ import { importedAnswers } from '../imported/answers'
 import type { PageMeta } from './meta'
 
 export function routeMetadata(path: string, fallback: string): PageMeta {
+  const improvement = searchImprovement(path)
+  if (improvement) return { title: improvement.title, description: improvement.description, path }
+  const mainPage = mainPages.find(page => page.path === path)
+  if (mainPage) return { title: mainPage.title, description: mainPage.description, path }
   const listings: Record<string, [string,string]> = {
     '/': ['Prayers With Promises — Prayers, Songs & Bible',brand.description],
     '/bible':['Read the complete King James Bible','Read all 66 books of the KJV Bible free, with chapter links, reading starters and study tools from Prayers With Promises.'],
     '/read':['Bible Reader','Read the KJV Bible with private notes, bookmarks, highlights and study tools. Progress stays on this device without an account.'],
-    '/songs':['Christian songs by language: Malayalam, English & Hindi','Choose Malayalam, English or Hindi Christian songs. Browse by title or first line and read song lyrics, verses and choruses freely without login.'],
+    '/songs':['Christian songs by language','Choose Malayalam, English or Hindi Christian songs. Browse by title or first line and read song lyrics, verses and choruses freely without login.'],
     '/quizzes':['Bible quizzes with answers and Scripture references','Play free Bible quizzes about Jesus, Genesis, Bible people, Psalms and hymns. Each answer includes a Scripture reference. No signup required.'],
     '/kids':['Bible stories and memory verses for children','Read eight Bible stories, practise memory verses and play children’s Bible quizzes. Free family activities without login.'],
     '/devotions':['Short Christian devotions with Scripture and prayer','Explore seven Christian devotions with a KJV passage, original reflection, a prayer and a practical step for the day.'],

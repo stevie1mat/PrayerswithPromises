@@ -37,4 +37,5 @@ for (const guide of guides) {
   }
   console.log(`${guide.path}: ${words} original words; image, built content and sources verified`)
 }
-assert.equal(guides.length, 7)
+assert(guides.some(guide => guide.path === '/topics/invocation'), 'Invocation guide missing')
+assert(guides.length >= 8, 'Existing search guides must be preserved')

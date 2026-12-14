@@ -17,7 +17,7 @@ export function DevotionsPage() {
             <div>
               <p className="font-display text-[12.5px] font-medium uppercase tracking-[0.16em] text-gold-ink">Seven short readings</p>
               <h1 className="mt-3 text-balance font-display text-[44px] font-medium leading-[1.02] tracking-[-0.035em] text-ink sm:text-[58px]">
-                A week with
+                Christian devotions,
                 <br />
                 <span className="italic text-flame-ink">the Word open.</span>
               </h1>
@@ -31,13 +31,13 @@ export function DevotionsPage() {
       </section>
 
       <Container className="pt-12">
-        <Link href={`/devotions/${first.slug}`} className="group block">
+        <div className="group block">
           <article className="overflow-hidden rounded-[20px] border border-line bg-card shadow-card transition-[transform,box-shadow] duration-300 group-hover:-translate-y-1 group-hover:shadow-float">
             <div className="grid lg:grid-cols-[0.9fr_1.1fr]">
               <div className={`flex flex-col justify-between p-7 sm:p-10 ${tone.panel}`}>
                 <div>
                   <p className={`font-display text-[11.5px] font-medium uppercase tracking-[0.16em] ${tone.ink}`}>{first.day}</p>
-                  <h2 className="mt-4 text-balance font-display text-[32px] font-medium leading-[1.08] tracking-[-0.03em] text-ink sm:text-[40px]">{first.title}</h2>
+                  <h2 className="mt-4 text-balance font-display text-[32px] font-medium leading-[1.08] tracking-[-0.03em] text-ink sm:text-[40px]"><Link href={`/devotions/${first.slug}`} className="hover:underline focus-visible:outline-2 focus-visible:outline-flame-strong">{first.title}</Link></h2>
                   <p className="reading-sm mt-5 text-[19px] leading-[1.6] text-body/80">“{first.scripture.text}”</p>
                   <p className="mt-2.5 font-display text-[12.5px] text-muted">{first.scripture.ref}</p>
                 </div>
@@ -54,20 +54,20 @@ export function DevotionsPage() {
               </div>
             </div>
           </article>
-        </Link>
+        </div>
 
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {rest.map((d) => {
             const t = toneClasses[d.tone]
             return (
-              <Link key={d.slug} href={`/devotions/${d.slug}`} className="group block h-full">
+              <div key={d.slug} className="group block h-full">
                 <article className="flex h-full flex-col rounded-[16px] border border-line bg-card p-6 shadow-card transition-[transform,box-shadow] duration-300 group-hover:-translate-y-1 group-hover:shadow-float">
                   <p className={`font-display text-[11.5px] font-medium uppercase tracking-[0.14em] ${t.ink}`}>{d.day}</p>
-                  <h3 className="mt-2.5 font-display text-[22px] font-medium leading-[1.2] tracking-[-0.02em] text-ink group-hover:text-flame-ink">{d.title}</h3>
+                  <h3 className="mt-2.5 font-display text-[22px] font-medium leading-[1.2] tracking-[-0.02em] text-ink group-hover:text-flame-ink"><Link href={`/devotions/${d.slug}`} className="hover:underline focus-visible:outline-2 focus-visible:outline-flame-strong">{d.title}</Link></h3>
                   <p className="reading-sm mt-3 flex-1 text-[14.5px] italic leading-relaxed text-muted">“{d.scripture.text}”</p>
                   <p className="mt-4 border-t border-line pt-3 text-[12px] text-faint">{d.scripture.ref}</p>
                 </article>
-              </Link>
+              </div>
             )
           })}
         </div>

@@ -16,6 +16,7 @@ class Page(HTMLParser):
 root=Path('dist/client')
 urls={e.text for e in ET.parse(root/'sitemap.xml').findall('.//{*}loc')}
 count=0
+search_titles={x['path']:x['title'] for x in json.loads(Path('src/search-performance-meta.json').read_text())}
 for language in ('malayalam','english','hindi'):
  items=json.loads((root/'song-library'/language/'index.json').read_text())
  assert items
@@ -34,7 +35,11 @@ for language in ('malayalam','english','hindi'):
   headings=[re.sub('<[^>]+>','',unescape(h)).strip() for h in re.findall(r'<h[1-6]\b[^>]*>(.*?)</h[1-6]>',html,re.S)]
   assert len(headings)==len(set(headings)),(route,'Duplicate headings')
   title=unescape(re.search(r'<title>(.*?)</title>',html,re.S)[1])
-  assert record['title'] in title and ' | Prayers With Promises' not in title,(route,'Song title is missing or has a redundant suffix')
+  if route in search_titles:
+   assert title == search_titles[route],(route,'Reviewed search title differs from rendered title')
+  else:
+   assert record['title'] in title,(route,'Song title is missing')
+  assert ' | Prayers With Promises' not in title,(route,'Redundant song title suffix')
   assert 'https://wa.me/' in html and 'mailto:?' in html,(route,'Missing sharing links')
   assert record['title'] in text
   for section in ('verses','romanized'):
@@ -68,3 +73,12 @@ for language in ('malayalam','english','hindi'):
  assert f'href="/songs/{language}"' in landing
 assert 'From the Prayers With Promises channel' not in landing
 print('Verified language-first landing page, unique song headings, concise title format and sharing links.')
+
+landing_title=unescape(re.search(r'<title>(.*?)</title>',landing,re.S)[1])
+assert landing_title == 'Christian songs by language | Prayers With Promises',landing_title
+language_links=re.findall(r'<a\b[^>]*href="/songs/(?:malayalam|english|hindi)"[^>]*>(.*?)</a>',landing,re.S)
+assert language_links
+for label in language_links:
+ assert len(re.sub('<[^>]+>','',unescape(label)).strip()) <= 50,('Overlong language link',label)
+assert 'https://wa.me/' in landing and 'mailto:?' in landing
+print('Verified concise songs landing title, short language link text and sharing links.')

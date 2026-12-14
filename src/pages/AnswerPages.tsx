@@ -41,7 +41,7 @@ export function AnswersPage() {
           <p className="font-display text-[12.5px] font-medium uppercase tracking-[0.16em] text-gold-ink">Bible questions</p>
           <div className="mt-3 grid gap-6 lg:grid-cols-[1fr_360px] lg:items-end">
             <h1 className="text-balance font-display text-[44px] font-medium leading-[1.02] tracking-[-0.035em] text-ink sm:text-[58px]">
-              Questions people
+              Bible questions people
               <br />
               <span className="italic text-flame-ink">actually ask.</span>
             </h1>
@@ -71,16 +71,16 @@ export function AnswersPage() {
           <ul className="mt-8 grid gap-4 md:grid-cols-2">
             {visible.map((answer) => (
               <li key={answer.slug}>
-                <Link href={`/answers/${answer.slug}`} className="group block h-full">
+                <div className="group block h-full">
                   <article className="flex h-full flex-col rounded-[16px] border border-line bg-card p-6 shadow-card transition-[transform,box-shadow] duration-300 group-hover:-translate-y-1 group-hover:shadow-float">
                     <p className="font-display text-[11.5px] font-medium uppercase tracking-[0.14em] text-gold-ink">{answer.category}</p>
-                    <h2 className="mt-2.5 font-display text-[22px] font-medium leading-[1.22] tracking-[-0.02em] text-ink group-hover:text-flame-ink">{answer.question}</h2>
+                    <h2 className="mt-2.5 font-display text-[22px] font-medium leading-[1.22] tracking-[-0.02em] text-ink group-hover:text-flame-ink"><Link href={`/answers/${answer.slug}`} className="hover:underline focus-visible:outline-2 focus-visible:outline-flame-strong">{answer.question}</Link></h2>
                     <p className="mt-2.5 flex-1 text-[14.5px] leading-[1.7] text-muted">{answer.excerpt}</p>
                     <p className="mt-4 flex items-center gap-1.5 border-t border-line pt-3 text-[12.5px] text-flame-ink">
                       Read the answer <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden />
                     </p>
                   </article>
-                </Link>
+                </div>
               </li>
             ))}
           </ul>
