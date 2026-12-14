@@ -1,3 +1,4 @@
+import { SongShare } from '../components/SongShare'
 import { ArrowLeft, ArrowRight, Check, Copy, Music4, Quote } from 'lucide-react'
 import { useState } from 'react'
 
@@ -88,6 +89,7 @@ export function SongPage({ slug }: { slug?: string }) {
               {song.scripture.ref} <ArrowRight className="size-3.5" aria-hidden />
             </Link>
           </div>
+          <SongShare path={`/songs/${song.slug}`} title={song.title} />
         </header>
 
         <figure className="mt-8 rounded-[14px] border border-gold-tint bg-gold-soft/60 p-5 sm:p-6">
@@ -104,7 +106,7 @@ export function SongPage({ slug }: { slug?: string }) {
               <p className="whitespace-pre-line leading-[1.8]">{verse}</p>
               {song.refrain ? (
                 <div className="mt-5 border-l-2 border-gold-tint pl-5">
-                  <h2 className="mb-1 font-sans text-[10.5px] font-medium uppercase tracking-[0.16em] text-gold-ink">Refrain</h2>
+                  <h2 className="mb-1 font-sans text-[10.5px] font-medium uppercase tracking-[0.16em] text-gold-ink">Refrain after verse {i + 1}</h2>
                   <p className="whitespace-pre-line italic leading-[1.8] text-ink/90">{song.refrain}</p>
                 </div>
               ) : null}

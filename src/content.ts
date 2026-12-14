@@ -46,10 +46,20 @@ export const studyNav = [
 
 export const footer = {
   blurb:
-    'Scripture, songs and stories for ordinary days. Free to read, free to share, and free of advertising.',
+    'Christian prayers, song lyrics and Bible resources for everyday faith. Read and explore freely without an account.',
   columns: [
     {
-      title: 'Read',
+      title: 'Songs & lyrics',
+      links: [
+        { label: 'Christian songs by language', href: '/songs' },
+        { label: 'Malayalam Christian songs', href: '/songs/malayalam' },
+        { label: 'English Christian songs', href: '/songs/english' },
+        { label: 'Hindi Christian songs', href: '/songs/hindi' },
+        { label: 'Channel recordings', href: '/songs/channel' },
+      ],
+    },
+    {
+      title: 'Read the Bible',
       links: [
         { label: 'The whole Bible', href: '/bible' },
         { label: 'Books of the Bible', href: '/books' },
@@ -59,7 +69,7 @@ export const footer = {
       ],
     },
     {
-      title: 'Study',
+      title: 'Grow in Scripture',
       links: [
         { label: 'Bible verses by topic', href: '/topics' },
         { label: 'Reading plans', href: '/plans' },
@@ -70,11 +80,9 @@ export const footer = {
       ],
     },
     {
-      title: 'Explore',
+      title: 'Prayer & family',
       links: [
         { label: 'Kids’ Bible stories', href: '/kids' },
-        { label: 'Kids’ quiz', href: '/quizzes?category=Kids' },
-        { label: 'Songs and hymns', href: '/songs' },
         { label: 'Prayers', href: '/prayers' },
         { label: 'Family activities', href: '/activities' },
         { label: 'About Prayers With Promises', href: '/about' },

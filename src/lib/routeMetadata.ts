@@ -9,7 +9,7 @@ export function routeMetadata(path: string, fallback: string): PageMeta {
     '/': ['Prayers With Promises — Prayers, Songs & Bible',brand.description],
     '/bible':['Read the complete King James Bible','Read all 66 books of the KJV Bible free, with chapter links, reading starters and study tools from Prayers With Promises.'],
     '/read':['Bible Reader','Read the KJV Bible with private notes, bookmarks, highlights and study tools. Progress stays on this device without an account.'],
-    '/songs':['Malayalam, English and Hindi Christian songs','Browse Malayalam, English and Hindi Christian song lyrics, watch channel companions and read public-domain hymns. Free without login.'],
+    '/songs':['Christian songs by language: Malayalam, English & Hindi','Choose Malayalam, English or Hindi Christian songs. Browse by title or first line and read song lyrics, verses and choruses freely without login.'],
     '/quizzes':['Bible quizzes with answers and Scripture references','Play free Bible quizzes about Jesus, Genesis, Bible people, Psalms and hymns. Each answer includes a Scripture reference. No signup required.'],
     '/kids':['Bible stories and memory verses for children','Read eight Bible stories, practise memory verses and play children’s Bible quizzes. Free family activities without login.'],
     '/devotions':['Short Christian devotions with Scripture and prayer','Explore seven Christian devotions with a KJV passage, original reflection, a prayer and a practical step for the day.'],

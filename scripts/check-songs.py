@@ -1,5 +1,6 @@
 """Check all generated song text, language catalogs, pagination and metadata."""
 import json
+import re
 from pathlib import Path
 from html.parser import HTMLParser
 from html import unescape
@@ -29,6 +30,12 @@ for language in ('malayalam','english','hindi'):
   route=f'/songs/{language}/{item["slug"]}'
   html=(root/(route.lstrip('/')+'.html')).read_text()
   page=Page();page.feed(html);text=' '.join(page.text)
+  assert len(re.findall(r'<h1(?:\s|>)',html)) == 1,(route,'Expected one H1')
+  headings=[re.sub('<[^>]+>','',unescape(h)).strip() for h in re.findall(r'<h[1-6]\b[^>]*>(.*?)</h[1-6]>',html,re.S)]
+  assert len(headings)==len(set(headings)),(route,'Duplicate headings')
+  title=unescape(re.search(r'<title>(.*?)</title>',html,re.S)[1])
+  assert record['title'] in title and ' | Prayers With Promises' not in title,(route,'Song title is missing or has a redundant suffix')
+  assert 'https://wa.me/' in html and 'mailto:?' in html,(route,'Missing sharing links')
   assert record['title'] in text
   for section in ('verses','romanized'):
    for verse in record.get(section,[]):
@@ -54,3 +61,10 @@ for video in mapping['entries']:
   assert any(x.get('@type')=='VideoObject' and x.get('url')==f'https://www.youtube.com/watch?v={video["id"]}' for x in graph),(href,'Missing video schema',video['id'])
  assert video['href'] in (root/'songs/channel.html').read_text(),('Missing channel-directory link',video['href'])
 print(f'Verified {len(mapping["entries"])} official-channel song uploads and their linked pages, video metadata and directory entries.')
+
+landing=(root/'songs.html').read_text()
+assert 'Choose a song language' in landing
+for language in ('malayalam','english','hindi'):
+ assert f'href="/songs/{language}"' in landing
+assert 'From the Prayers With Promises channel' not in landing
+print('Verified language-first landing page, unique song headings, concise title format and sharing links.')

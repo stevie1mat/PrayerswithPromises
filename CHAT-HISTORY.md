@@ -2,6 +2,65 @@
 
 Saved December 10, 2026. Workspace: `/Users/stevenmathew/Downloads/Lampstand`.
 
+## Git publication authorized — December 13, 2026
+
+Owner requested committing and pushing the current song navigation/SEO, footer,
+98-prayer library and community request feature with supporting checks/docs.
+Refreshed origin/main matched HEAD before this commit; no older unpublished
+commits are included. Ignored secrets/imports and unchanged audit files remain
+outside this change. No website deployment or remote migration is authorized
+by this Git publication request.
+
+## Prayer topics and request wall — December 13, 2026 (local)
+
+Owner approved the topic-based image concept and 10–15 prayers per topic, then
+requested implementation. Added 90 original prayers while retaining the existing
+eight: 98 total, with 10–12 in each of nine topic collections. New entries quote
+the committed KJV files. Shared React rendering covers all prayer/topic HTML,
+metadata, related links and sitemap coverage. Desktop uses a 2:1 library/wall;
+mobile stacks the wall after the library.
+
+Built anonymous requests, review-before-publication, a downward loop without a
+visible pause button, honest empty state, private removal codes, expiry, D1-backed
+limits and secret-protected moderator page /prayer-review. Review-first is the
+initial implementation choice; the owner did not answer the earlier standalone
+publication-policy question. No sample requests are seeded. Updated privacy text.
+Migration 0004 was applied locally only. A random local moderator key is in
+ignored .dev.vars, never documentation. See PRAYER-REQUESTS.md for operation.
+
+Owner explicitly requires nvm use 22; source the Herd nvm.sh and use Node 22 for
+all Node/npm/Wrangler commands. Explain each command before running it and report
+when updates are done. Do not stop or restart their preview servers. Both existing
+processes were preserved. Port 5330 timed out; existing port 5331 returned HTTP 200
+for the new prayer pages and an honest empty API list after a DEV-only page
+fallback fix. No website browser testing or real-account testing was performed.
+Build/typecheck/content/SEO/security/redirect checks passed; 24 isolated synthetic
+Worker/D1 checks passed. No deployment, remote migration, push or public-data
+collection occurred. Final generated build and typecheck passed after the DEV fix;
+all 24 request tests passed again. Pending requests are reviewed oldest first.
+A mobile link jumps directly to the request wall.
+
+## Footer refinement — December 13, 2026 (local)
+
+Owner requested a better, light-orange, SEO-friendly footer. Used the existing
+flame-soft/flame-tint palette and fonts. Added four descriptive resource groups,
+including direct language-song links; retained policies, YouTube and source
+credits. Removed the footer query-string quiz link and outdated save-later copy
+from the rendered footer. The shared Footer now renders in initial HTML on all
+prerendered pages, replacing the old minimal fallback. No deployment or browser
+testing performed. Build, typecheck, content, SEO, security and whitespace
+checks passed.
+
+## Song navigation and SEO — December 13, 2026 (local)
+
+Changed `/songs` to a language-first directory (Malayalam, English, Hindi), with
+channel recordings secondary. Preserved theme/fonts, existing URLs, lyrics,
+no-login access and per-language search/pagination. Shortened song metadata,
+removed duplicate lyric/recording headings and added WhatsApp/email sharing.
+Build/typecheck/content/SEO/security/redirect checks passed, including all 2,132
+archive pages. Initial landing HTML uses the React page. See SONG-SEO-UPDATE.md for scope and
+limits. No deployment, push, account interaction or browser testing performed.
+
 ## Search query content improvements — December 12, 2026 (local)
 
 Owner clarified that the seven Search Console queries require assessment and

@@ -14,7 +14,8 @@
       },
       "prayer": "Lord, thank You for this new day. Help me receive it with gratitude rather than hurry. Guide my words, steady my thoughts, and show me one practical way to care for someone today. When plans change, help me respond with patience. Give me wisdom for my work and courage to do what is right. Amen.",
       "reflection": "Psalm 143 is a prayer for guidance in difficulty. Its morning request invites us to begin by listening and trusting, rather than assuming that we must carry the whole day alone.",
-      "practice": "Before opening your next task, name one thing you are grateful for and one person you can encourage."
+      "practice": "Before opening your next task, name one thing you are grateful for and one person you can encourage.",
+      "topic": "gratitude"
     },
     {
       "slug": "evening-prayer",
@@ -30,7 +31,8 @@
       },
       "prayer": "Father, I bring You the work, conversations, and worries of this day. Thank You for the kindness I received. Forgive the ways I failed to love well, and help me make things right where I can. Hold what I cannot finish tonight. Give rest to those who are weary, comfort to those who feel alone, and peace for the hours ahead. Amen.",
       "reflection": "Psalm 4 turns from distress toward trust. The promise of rest is an invitation to place our concerns before God, not a demand that we never feel anxious or have a sleepless night.",
-      "practice": "Write down tomorrow’s first small task, then set it aside for tonight."
+      "practice": "Write down tomorrow’s first small task, then set it aside for tonight.",
+      "topic": "peace"
     },
     {
       "slug": "prayer-for-peace",
@@ -46,7 +48,8 @@
       },
       "prayer": "God of peace, You know the thoughts I struggle to quiet. Help me name what is troubling me without shame. Give me patience for this moment, wisdom for the next step, and people with whom I can share the burden. Teach me to notice what is good even in an unsettled day. Let Your peace shape the way I speak and act. Amen.",
       "reflection": "Paul connects prayer with thanksgiving and honest requests. Read Philippians 4:4–9 for the wider passage: prayer sits beside gentleness, worthwhile thoughts, and things we put into practice.",
-      "practice": "Pause for a minute, name one concern, and choose one manageable next step."
+      "practice": "Pause for a minute, name one concern, and choose one manageable next step.",
+      "topic": "peace"
     },
     {
       "slug": "prayer-for-hope",
@@ -62,7 +65,8 @@
       },
       "prayer": "God of hope, meet me in the part of life that feels uncertain. I do not want to pretend that everything is easy. Help me see the good that is still possible today. Give strength to those who support me and help me accept their care. Teach me to wait with honesty, to act with courage, and to remember that I am not alone. Amen.",
       "reflection": "Romans 15 places hope alongside endurance, encouragement, and welcome for one another. Hope is not a promise that every difficulty disappears immediately; it can grow through patient support and shared faith.",
-      "practice": "Reach out to someone you trust and tell them one specific way they could support you."
+      "practice": "Reach out to someone you trust and tell them one specific way they could support you.",
+      "topic": "hope"
     },
     {
       "slug": "prayer-of-gratitude",
@@ -78,7 +82,8 @@
       },
       "prayer": "Loving Father, thank You for the gifts I often pass without noticing: food, shelter, friendship, the work of others, and moments of beauty. Help gratitude make me generous rather than comfortable. Remember those who are without what they need, and show me how to share what I have. Let my thanks become kindness in action today. Amen.",
       "reflection": "Psalm 103 remembers God’s mercy and compassion. Its invitation to remember can help us notice both the gifts we have received and the people through whom those gifts have come.",
-      "practice": "Thank one person directly and share something useful with someone who needs it."
+      "practice": "Thank one person directly and share something useful with someone who needs it.",
+      "topic": "gratitude"
     },
     {
       "slug": "prayer-for-guidance",
@@ -94,7 +99,8 @@
       },
       "prayer": "Lord, I need wisdom for the choices in front of me. Help me listen carefully, seek good counsel, and be honest about what I do not know. Keep me from choosing only what is easiest or most flattering. Give me patience to gather what I need, courage to act responsibly, and humility to change direction when I am wrong. Amen.",
       "reflection": "James speaks about wisdom within a passage on trials and perseverance. Asking for guidance can include taking time, learning the facts, and listening to wise people; prayer need not replace thoughtful action.",
-      "practice": "Write down the choice, what you know, and one question to ask a trusted adviser."
+      "practice": "Write down the choice, what you know, and one question to ask a trusted adviser.",
+      "topic": "work-provision"
     },
     {
       "slug": "prayer-for-strength",
@@ -110,7 +116,8 @@
       },
       "prayer": "Faithful God, I feel the limits of my energy and understanding. Give me strength for what is mine to do, and humility to ask for help. Help me take a needed rest without guilt. Encourage those who care for others, work under pressure, or carry unseen burdens. Let me meet this day with a steady heart and practical kindness. Amen.",
       "reflection": "Isaiah 40 speaks comfort to weary people and points beyond their own resources. Renewed strength can look like patience, support, or the ability to take the next small step.",
-      "practice": "Choose one essential task and one realistic opportunity to rest."
+      "practice": "Choose one essential task and one realistic opportunity to rest.",
+      "topic": "strength"
     },
     {
       "slug": "prayer-for-family",
@@ -126,7 +133,1538 @@
       },
       "prayer": "Father, teach our family to listen before answering and to speak without cruelty. Help us care for children, honour the vulnerable, and make room for one another’s needs. Give courage for honest apologies and wisdom for healthy boundaries. Be near to those who are separated, grieving, or missing home. Let our care extend beyond our own household. Amen.",
       "reflection": "Colossians 3 describes compassion, kindness, humility, and patience. These are practices to return to, not proof that a family will never struggle or need help from others.",
-      "practice": "Offer one specific act of care and give someone your undivided attention."
+      "practice": "Offer one specific act of care and give someone your undivided attention.",
+      "topic": "family"
+    },
+    {
+      "slug": "prayer-courage-for-a-difficult-conversation",
+      "title": "Courage for a difficult conversation",
+      "category": "Strength",
+      "topic": "strength",
+      "summary": "James calls believers to listen before speaking.",
+      "scripture": {
+        "book": "james",
+        "chapter": 1,
+        "verse": 19,
+        "text": "Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:",
+        "ref": "James 1:19"
+      },
+      "prayer": "Father, help me enter this conversation without rehearsing an argument. Give me courage to speak honestly and patience to hear what I would rather avoid. Keep my words clear and kind. When I feel defensive, remind me to pause before replying. Lead us toward understanding rather than winning. Amen.",
+      "reflection": "James calls believers to listen before speaking. Courage and restraint can belong in the same conversation.",
+      "practice": "Write the one thing you need to communicate without blame."
+    },
+    {
+      "slug": "prayer-strength-when-you-are-exhausted",
+      "title": "Strength when you are exhausted",
+      "category": "Strength",
+      "topic": "strength",
+      "summary": "Isaiah describes God giving strength to the weary.",
+      "scripture": {
+        "book": "isaiah",
+        "chapter": 40,
+        "verse": 29,
+        "text": "He giveth power to the faint; and to them that have no might he increaseth strength.",
+        "ref": "Isaiah 40:29"
+      },
+      "prayer": "Lord, I am tired in ways that a full calendar cannot explain. I bring You the responsibilities I have carried and the energy I do not have. Help me accept rest without shame, ask for practical help, and choose what truly needs doing today. Sustain me through the next small step. Amen.",
+      "reflection": "Isaiah describes God giving strength to the weary. Receiving help is consistent with trusting God, rather than proof of failure.",
+      "practice": "Set aside one nonessential task and make room to rest."
+    },
+    {
+      "slug": "prayer-courage-to-begin-again",
+      "title": "Courage to begin again",
+      "category": "Strength",
+      "topic": "strength",
+      "summary": "Lamentations speaks of renewed mercy within deep suffering.",
+      "scripture": {
+        "book": "lamentations",
+        "chapter": 3,
+        "verse": 23,
+        "text": "They are new every morning: great is thy faithfulness.",
+        "ref": "Lamentations 3:23"
+      },
+      "prayer": "Merciful God, yesterday did not go as I hoped. Help me face what went wrong without deciding that nothing can change. Give me courage to apologize, learn, and try again. Let this new beginning be humble and honest. Teach me to recognize Your faithfulness in ordinary acts of perseverance. Amen.",
+      "reflection": "Lamentations speaks of renewed mercy within deep suffering. A fresh start need not deny the pain that came before it.",
+      "practice": "Choose one repair or restart you can make today."
+    },
+    {
+      "slug": "prayer-strength-for-a-demanding-day",
+      "title": "Strength for a demanding day",
+      "category": "Strength",
+      "topic": "strength",
+      "summary": "The refuge of Psalm 46 is present amid upheaval.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 46,
+        "verse": 1,
+        "text": "God is our refuge and strength, a very present help in trouble.",
+        "ref": "Psalms 46:1"
+      },
+      "prayer": "God, the day ahead feels larger than my resources. Help me separate what is urgent from what is merely loud. Give me steadiness for each responsibility and grace when interruptions come. Remind me that I can work faithfully without controlling every outcome. Be my refuge in the middle of the day. Amen.",
+      "reflection": "The refuge of Psalm 46 is present amid upheaval. Prayer can accompany real responsibilities without promising an effortless day.",
+      "practice": "List your three essential tasks and leave space between them."
+    },
+    {
+      "slug": "prayer-perseverance-when-progress-is-slow",
+      "title": "Perseverance when progress is slow",
+      "category": "Strength",
+      "topic": "strength",
+      "summary": "Paul encourages persistence in doing good.",
+      "scripture": {
+        "book": "galatians",
+        "chapter": 6,
+        "verse": 9,
+        "text": "And let us not be weary in well doing: for in due season we shall reap, if we faint not.",
+        "ref": "Galatians 6:9"
+      },
+      "prayer": "Lord, I have worked for change and see little progress. Protect me from bitterness and from measuring my worth by quick results. Help me keep doing what is good, adjust what is unwise, and notice small signs of growth. Renew my willingness to serve when recognition is absent. Amen.",
+      "reflection": "Paul encourages persistence in doing good. Perseverance includes wise adjustment and rest; it does not require ignoring harmful circumstances.",
+      "practice": "Record one small sign of progress you might otherwise overlook."
+    },
+    {
+      "slug": "prayer-strength-to-ask-for-help",
+      "title": "Strength to ask for help",
+      "category": "Strength",
+      "topic": "strength",
+      "summary": "Ecclesiastes values companionship and shared effort.",
+      "scripture": {
+        "book": "ecclesiastes",
+        "chapter": 4,
+        "verse": 9,
+        "text": "Two are better than one; because they have a good reward for their labour.",
+        "ref": "Ecclesiastes 4:9"
+      },
+      "prayer": "Father, I find it easier to appear capable than to admit a need. Give me the humility to say where I am struggling. Lead me toward trustworthy people who can share the load. Help me receive their care gratefully and respect their limits. Teach me that needing others is part of being human. Amen.",
+      "reflection": "Ecclesiastes values companionship and shared effort. Asking for help can be an act of wisdom rather than a loss of dignity.",
+      "practice": "Ask a trusted person for one specific form of help."
+    },
+    {
+      "slug": "prayer-courage-to-do-what-is-right",
+      "title": "Courage to do what is right",
+      "category": "Strength",
+      "topic": "strength",
+      "summary": "Micah brings justice, mercy and humility together.",
+      "scripture": {
+        "book": "micah",
+        "chapter": 6,
+        "verse": 8,
+        "text": "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?",
+        "ref": "Micah 6:8"
+      },
+      "prayer": "God of justice, show me what faithfulness requires when the convenient choice is not the honest one. Give me courage without arrogance and conviction without cruelty. Help me consider the people affected by my decisions. Let my conduct reflect justice, mercy, and humility, even when nobody is watching. Amen.",
+      "reflection": "Micah brings justice, mercy and humility together. Doing right concerns how we treat people as well as the decision itself.",
+      "practice": "Identify who may be affected before making your next decision."
+    },
+    {
+      "slug": "prayer-strength-through-a-long-season",
+      "title": "Strength through a long season",
+      "category": "Strength",
+      "topic": "strength",
+      "summary": "Romans connects hope, patience and continuing prayer.",
+      "scripture": {
+        "book": "romans",
+        "chapter": 12,
+        "verse": 12,
+        "text": "Rejoicing in hope; patient in tribulation; continuing instant in prayer;",
+        "ref": "Romans 12:12"
+      },
+      "prayer": "Lord, this difficulty has lasted longer than I expected. Meet me in the repetition of waiting, appointments, work, and unanswered questions. Give me hope that can coexist with weariness. Keep me connected to people who care. Help me remain patient in trouble and honest in prayer. Amen.",
+      "reflection": "Romans connects hope, patience and continuing prayer. Faithfulness over time may look quiet rather than dramatic.",
+      "practice": "Arrange a regular check-in with someone you trust."
+    },
+    {
+      "slug": "prayer-courage-when-you-feel-inadequate",
+      "title": "Courage when you feel inadequate",
+      "category": "Strength",
+      "topic": "strength",
+      "summary": "Paul describes grace meeting weakness.",
+      "scripture": {
+        "book": "2-corinthians",
+        "chapter": 12,
+        "verse": 9,
+        "text": "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me.",
+        "ref": "2 Corinthians 12:9"
+      },
+      "prayer": "Lord Jesus, I see the gap between what is needed and what I can offer. Keep me from pretending I am limitless. Help me contribute the abilities I have and learn what I do not know. Let Your grace steady me when comparison makes me small. Use my imperfect effort for good. Amen.",
+      "reflection": "Paul describes grace meeting weakness. This is an invitation to dependence, not a demand to hide limitations or refuse support.",
+      "practice": "Name one useful contribution you can make with your present abilities."
+    },
+    {
+      "slug": "prayer-strength-to-keep-a-promise",
+      "title": "Strength to keep a promise",
+      "category": "Strength",
+      "topic": "strength",
+      "summary": "Jesus calls for truthful, dependable speech.",
+      "scripture": {
+        "book": "matthew",
+        "chapter": 5,
+        "verse": 37,
+        "text": "But let your communication be, Yea, yea; Nay, nay: for whatsoever is more than these cometh of evil.",
+        "ref": "Matthew 5:37"
+      },
+      "prayer": "Faithful God, help me honor the commitment I made when keeping it becomes inconvenient. Give me honesty about what I can do and courage to communicate if circumstances have changed. Protect me from empty assurances. Make my words dependable and my actions considerate toward the people relying on me. Amen.",
+      "reflection": "Jesus calls for truthful, dependable speech. Keeping commitments also involves honest communication when a promise needs to be reconsidered.",
+      "practice": "Confirm the next practical step in a commitment you have made."
+    },
+    {
+      "slug": "prayer-for-someone-who-is-ill",
+      "title": "For someone who is ill",
+      "category": "Healing",
+      "topic": "healing",
+      "summary": "Psalm 34 speaks of God's nearness to the brokenhearted.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 34,
+        "verse": 18,
+        "text": "The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.",
+        "ref": "Psalms 34:18"
+      },
+      "prayer": "Compassionate God, be near to the person I love who is unwell. Give comfort in pain and strength for the decisions ahead. Guide the people providing care and help us listen carefully to their advice. Let our loved one feel accompanied, valued, and remembered throughout this uncertain time. Amen.",
+      "reflection": "Psalm 34 speaks of God's nearness to the brokenhearted. Prayer offers companionship without predicting the course of an illness.",
+      "practice": "Send a gentle message that does not require a reply."
+    },
+    {
+      "slug": "prayer-before-surgery",
+      "title": "Before surgery",
+      "category": "Healing",
+      "topic": "healing",
+      "summary": "Psalm 121 directs trust toward the Maker of heaven and earth.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 121,
+        "verse": 2,
+        "text": "My help cometh from the LORD , which made heaven and earth.",
+        "ref": "Psalms 121:2"
+      },
+      "prayer": "Lord, I bring You my fear as surgery approaches. Help me ask the questions I need answered and understand the instructions I have been given. Give skill and attentiveness to the surgical team. Support those waiting for news, and let me receive their care without feeling I must reassure everyone. Amen.",
+      "reflection": "Psalm 121 directs trust toward the Maker of heaven and earth. Trust can sit alongside careful preparation and honest questions.",
+      "practice": "Write down a question for your care team before your appointment."
+    },
+    {
+      "slug": "prayer-during-recovery",
+      "title": "During recovery",
+      "category": "Healing",
+      "topic": "healing",
+      "summary": "Isaiah's image of renewed strength encourages patient trust.",
+      "scripture": {
+        "book": "isaiah",
+        "chapter": 40,
+        "verse": 31,
+        "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.",
+        "ref": "Isaiah 40:31"
+      },
+      "prayer": "God of patience, recovery feels slower than I hoped. Help me respect the limits of my body and follow the guidance of those caring for me. Guard me from comparing my progress with someone else's. Give me encouragement for small improvements and companionship when the days feel repetitive. Amen.",
+      "reflection": "Isaiah's image of renewed strength encourages patient trust. It does not set a timetable for physical recovery.",
+      "practice": "Notice one small improvement or one need to discuss with your team."
+    },
+    {
+      "slug": "prayer-for-a-caregiver",
+      "title": "For a caregiver",
+      "category": "Healing",
+      "topic": "healing",
+      "summary": "Bearing one another's burdens includes supporting caregivers.",
+      "scripture": {
+        "book": "galatians",
+        "chapter": 6,
+        "verse": 2,
+        "text": "Bear ye one another’s burdens, and so fulfil the law of Christ.",
+        "ref": "Galatians 6:2"
+      },
+      "prayer": "Lord, You see the practical work and quiet worry of caring for another person. Give me tenderness when I am tired and honesty when I need relief. Help me share responsibilities before resentment grows. Surround both of us with trustworthy support, and remind me that receiving care matters too. Amen.",
+      "reflection": "Bearing one another's burdens includes supporting caregivers. Compassion is strengthened when care is shared rather than carried alone.",
+      "practice": "Ask someone to cover one caregiving task or a short break."
+    },
+    {
+      "slug": "prayer-living-with-ongoing-pain",
+      "title": "Living with ongoing pain",
+      "category": "Healing",
+      "topic": "healing",
+      "summary": "Psalm 13 gives language to prolonged distress.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 13,
+        "verse": 1,
+        "text": "How long wilt thou forget me, O LORD ? for ever? how long wilt thou hide thy face from me?",
+        "ref": "Psalms 13:1"
+      },
+      "prayer": "God, pain has changed my days and tested my patience. I bring You the frustration I sometimes hide. Help me explain what I need and keep seeking appropriate care. Let me find moments of comfort without pretending everything is well. Stay near when relief is uncertain and words are difficult. Amen.",
+      "reflection": "Psalm 13 gives language to prolonged distress. Honest lament makes room for pain instead of requiring a cheerful appearance.",
+      "practice": "Tell a trusted person one practical way pain affects your day."
+    },
+    {
+      "slug": "prayer-waiting-for-test-results",
+      "title": "Waiting for test results",
+      "category": "Healing",
+      "topic": "healing",
+      "summary": "Paul invites honest requests and thanksgiving.",
+      "scripture": {
+        "book": "philippians",
+        "chapter": 4,
+        "verse": 6,
+        "text": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.",
+        "ref": "Philippians 4:6"
+      },
+      "prayer": "Father, my thoughts keep racing ahead of the facts. Help me return to what I know today and prepare the questions I may need to ask. Give me calm company in the waiting. Hold my fear gently, and help me seek clear information from the people responsible for my care. Amen.",
+      "reflection": "Paul invites honest requests and thanksgiving. Bringing fear to God does not require certainty about the result.",
+      "practice": "Choose a person to contact while you wait for reliable information."
+    },
+    {
+      "slug": "prayer-for-healthcare-workers",
+      "title": "For healthcare workers",
+      "category": "Healing",
+      "topic": "healing",
+      "summary": "Colossians speaks of wholehearted work.",
+      "scripture": {
+        "book": "colossians",
+        "chapter": 3,
+        "verse": 23,
+        "text": "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;",
+        "ref": "Colossians 3:23"
+      },
+      "prayer": "Lord, strengthen those who care for people through long shifts and difficult decisions. Give them attention to detail, compassion for each patient, and courage to ask for support. Protect time for rest and honest conversation. Help workplaces value their wellbeing as well as the service they provide. Amen.",
+      "reflection": "Colossians speaks of wholehearted work. Caring work also needs humane conditions, rest and mutual support.",
+      "practice": "Thank a healthcare worker for a specific act of care."
+    },
+    {
+      "slug": "prayer-when-treatment-is-difficult",
+      "title": "When treatment is difficult",
+      "category": "Healing",
+      "topic": "healing",
+      "summary": "Psalm 23 describes companionship through a dark valley.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 23,
+        "verse": 4,
+        "text": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
+        "ref": "Psalms 23:4"
+      },
+      "prayer": "Shepherd of my life, walk with me through the part of treatment I dread. Help me describe side effects honestly and follow sound guidance. Give me courage for today rather than the whole journey at once. Let trusted people sit with me in the hard hours and help me feel less alone. Amen.",
+      "reflection": "Psalm 23 describes companionship through a dark valley. Its comfort is God's presence rather than a promise that difficulty disappears.",
+      "practice": "Prepare one comfort item or supportive contact for your next visit."
+    },
+    {
+      "slug": "prayer-for-a-friend-in-hospital",
+      "title": "For a friend in hospital",
+      "category": "Healing",
+      "topic": "healing",
+      "summary": "Jesus identifies visiting the sick as an expression of care.",
+      "scripture": {
+        "book": "matthew",
+        "chapter": 25,
+        "verse": 36,
+        "text": "Naked, and ye clothed me: I was sick, and ye visited me: I was in prison, and ye came unto me.",
+        "ref": "Matthew 25:36"
+      },
+      "prayer": "Lord Jesus, remember my friend in hospital, especially in the hours when visitors have gone. Give comfort amid unfamiliar sounds and routines. Help the staff understand their needs, and show me how to offer practical support without overwhelming them. Let my friend know they are more than a diagnosis. Amen.",
+      "reflection": "Jesus identifies visiting the sick as an expression of care. Thoughtful presence respects a person's energy and wishes.",
+      "practice": "Ask which kind of visit or practical help would be welcome."
+    },
+    {
+      "slug": "prayer-for-grief-after-a-loss",
+      "title": "For grief after a loss",
+      "category": "Healing",
+      "topic": "healing",
+      "summary": "Jesus speaks blessing over those who mourn.",
+      "scripture": {
+        "book": "matthew",
+        "chapter": 5,
+        "verse": 4,
+        "text": "Blessed are they that mourn: for they shall be comforted.",
+        "ref": "Matthew 5:4"
+      },
+      "prayer": "God of comfort, someone I love is gone and ordinary moments feel different. Help me grieve without comparing my tears or my silence with anyone else's. Give me people who can listen without rushing me. Hold the memories that bring both joy and pain, and accompany me through today. Amen.",
+      "reflection": "Jesus speaks blessing over those who mourn. Grief deserves companionship and time rather than pressure to move on.",
+      "practice": "Share a memory with someone who will listen kindly."
+    },
+    {
+      "slug": "prayer-before-a-journey",
+      "title": "Before a journey",
+      "category": "Protection",
+      "topic": "protection",
+      "summary": "Psalm 121 describes God's care in going out and coming in.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 121,
+        "verse": 8,
+        "text": "The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore.",
+        "ref": "Psalms 121:8"
+      },
+      "prayer": "Lord, watch over our journey and help us prepare wisely. Give alertness to those driving, patience when plans change, and consideration for everyone sharing the road. Help us travel with care rather than hurry. Be near to those staying behind, and guide us toward a safe and thoughtful arrival. Amen.",
+      "reflection": "Psalm 121 describes God's care in going out and coming in. Prayer accompanies practical attention to travel and safety.",
+      "practice": "Check your route, rest and essential travel arrangements."
+    },
+    {
+      "slug": "prayer-for-children-away-from-home",
+      "title": "For children away from home",
+      "category": "Protection",
+      "topic": "protection",
+      "summary": "The psalm expresses trust in God's keeping.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 121,
+        "verse": 7,
+        "text": "The LORD shall preserve thee from all evil: he shall preserve thy soul.",
+        "ref": "Psalms 121:7"
+      },
+      "prayer": "Father, I cannot accompany my children into every room or conversation. Help me entrust them to Your care while remaining attentive and available. Give them wise companions and courage to ask for help. Teach me to listen without panic and guide without controlling every part of their growing lives. Amen.",
+      "reflection": "The psalm expresses trust in God's keeping. Loving protection includes open conversation and age-appropriate independence.",
+      "practice": "Remind a child whom they can contact when they need help."
+    },
+    {
+      "slug": "prayer-for-people-working-at-night",
+      "title": "For people working at night",
+      "category": "Protection",
+      "topic": "protection",
+      "summary": "Psalm 4 connects rest with trust.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 4,
+        "verse": 8,
+        "text": "I will both lay me down in peace, and sleep: for thou, LORD , only makest me dwell in safety.",
+        "ref": "Psalms 4:8"
+      },
+      "prayer": "Lord, remember those working while others sleep. Give them alertness for their responsibilities, good judgment when tired, and colleagues who look out for one another. Help them find proper rest when their shift ends. Support the families whose routines are shaped by work through the night. Amen.",
+      "reflection": "Psalm 4 connects rest with trust. People who work at night need both attentive support and protected time to sleep.",
+      "practice": "Offer practical help that protects someone's rest after a night shift."
+    },
+    {
+      "slug": "prayer-for-wisdom-in-unsafe-situations",
+      "title": "For wisdom in unsafe situations",
+      "category": "Protection",
+      "topic": "protection",
+      "summary": "Proverbs praises recognizing danger and taking refuge.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 22,
+        "verse": 3,
+        "text": "A prudent man foreseeth the evil, and hideth himself: but the simple pass on, and are punished.",
+        "ref": "Proverbs 22:3"
+      },
+      "prayer": "God of wisdom, help me recognize danger without dismissing my concern. Give me courage to move toward safety and seek trustworthy help. Keep me from confusing endurance with an obligation to remain where harm is happening. Guide the people helping me and strengthen my next careful decision. Amen.",
+      "reflection": "Proverbs praises recognizing danger and taking refuge. Seeking safety is compatible with faith and good judgment.",
+      "practice": "Identify a trusted person or safe place you can reach."
+    },
+    {
+      "slug": "prayer-for-a-household-s-safety",
+      "title": "For a household's safety",
+      "category": "Protection",
+      "topic": "protection",
+      "summary": "Proverbs associates a well-established house with wisdom.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 24,
+        "verse": 3,
+        "text": "Through wisdom is an house builded; and by understanding it is established:",
+        "ref": "Proverbs 24:3"
+      },
+      "prayer": "Lord, help our home become a place of care and responsibility. Make us attentive to repairs, safe routines, and the needs of vulnerable people. Guard our speech as well as our surroundings. Teach us to notice problems early and to seek practical help rather than assume everything will take care of itself. Amen.",
+      "reflection": "Proverbs associates a well-established house with wisdom. Household care includes both practical preparation and considerate relationships.",
+      "practice": "Check one household safety task you have been postponing."
+    },
+    {
+      "slug": "prayer-for-emergency-responders",
+      "title": "For emergency responders",
+      "category": "Protection",
+      "topic": "protection",
+      "summary": "Psalm 82 calls for helping the vulnerable.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 82,
+        "verse": 4,
+        "text": "Deliver the poor and needy: rid them out of the hand of the wicked.",
+        "ref": "Psalms 82:4"
+      },
+      "prayer": "God of mercy, support those responding when someone is in danger. Give them skill, clear communication, and care for the people whose worst moments they enter. Protect their judgment under pressure. Provide support after difficult incidents and help their teams look after one another with humility and respect. Amen.",
+      "reflection": "Psalm 82 calls for helping the vulnerable. Those who respond to danger also need care and accountability.",
+      "practice": "Remember responders and affected families in your prayer today."
+    },
+    {
+      "slug": "prayer-for-safety-at-work",
+      "title": "For safety at work",
+      "category": "Protection",
+      "topic": "protection",
+      "summary": "Proverbs encourages careful attention to the path ahead.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 4,
+        "verse": 26,
+        "text": "Ponder the path of thy feet, and let all thy ways be established.",
+        "ref": "Proverbs 4:26"
+      },
+      "prayer": "Lord, help us take the safety of our workplace seriously. Give us courage to report hazards and patience to follow procedures even when rushed. Let leaders listen when someone raises a concern. Make us responsible for our own choices and attentive to colleagues whose work puts them at risk. Amen.",
+      "reflection": "Proverbs encourages careful attention to the path ahead. Thoughtful preparation can protect both ourselves and the people around us.",
+      "practice": "Report or address one workplace concern through the proper channel."
+    },
+    {
+      "slug": "prayer-for-online-wisdom",
+      "title": "For online wisdom",
+      "category": "Protection",
+      "topic": "protection",
+      "summary": "Proverbs connects companionship with wisdom.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 13,
+        "verse": 20,
+        "text": "He that walketh with wise men shall be wise: but a companion of fools shall be destroyed.",
+        "ref": "Proverbs 13:20"
+      },
+      "prayer": "Father, guide my choices in the spaces I enter online. Help me recognize manipulation, protect personal information, and treat others with dignity. Give me wisdom about whom to trust and courage to step away from harmful conversations. Make me willing to check a claim before I pass it on. Amen.",
+      "reflection": "Proverbs connects companionship with wisdom. The people and voices we welcome can shape our decisions online as well as offline.",
+      "practice": "Review one privacy setting or verify a claim before sharing it."
+    },
+    {
+      "slug": "prayer-for-a-community-facing-danger",
+      "title": "For a community facing danger",
+      "category": "Protection",
+      "topic": "protection",
+      "summary": "Psalm 46 speaks of refuge amid upheaval.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 46,
+        "verse": 1,
+        "text": "God is our refuge and strength, a very present help in trouble.",
+        "ref": "Psalms 46:1"
+      },
+      "prayer": "Lord, be near to our neighbors during this unsettling time. Guide those sharing reliable information and coordinating practical help. Give us calm attention to instructions and generosity toward people who need support. Keep rumors from deepening fear. Help us care for those who might otherwise be overlooked. Amen.",
+      "reflection": "Psalm 46 speaks of refuge amid upheaval. Community care includes reliable information and practical attention to vulnerable neighbors.",
+      "practice": "Check official information and contact a neighbor who may need help."
+    },
+    {
+      "slug": "prayer-for-boundaries-that-protect-peace",
+      "title": "For boundaries that protect peace",
+      "category": "Protection",
+      "topic": "protection",
+      "summary": "Guarding the heart involves wise attention to what shapes life.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 4,
+        "verse": 23,
+        "text": "Keep thy heart with all diligence; for out of it are the issues of life.",
+        "ref": "Proverbs 4:23"
+      },
+      "prayer": "God, help me recognize when a boundary is needed. Give me words that are clear without cruelty and firmness without resentment. Free me from promising more than I can responsibly give. Teach me to respect other people's limits as well as my own, and to seek help where patterns of harm continue. Amen.",
+      "reflection": "Guarding the heart involves wise attention to what shapes life. Boundaries can serve care, honesty and sustainable relationships.",
+      "practice": "Write a respectful sentence for a boundary you need to communicate."
+    },
+    {
+      "slug": "prayer-when-anxious-thoughts-return",
+      "title": "When anxious thoughts return",
+      "category": "Peace",
+      "topic": "peace",
+      "summary": "Peter invites believers to entrust their cares to God.",
+      "scripture": {
+        "book": "1-peter",
+        "chapter": 5,
+        "verse": 7,
+        "text": "Casting all your care upon him; for he careth for you.",
+        "ref": "1 Peter 5:7"
+      },
+      "prayer": "Caring Father, my mind returns to the same worries again and again. Help me name what troubles me without being ashamed. Give me patience with my body and a gentle focus for the next few minutes. Lead me toward supportive people and the help I need. Receive what I cannot solve tonight. Amen.",
+      "reflection": "Peter invites believers to entrust their cares to God. Recurring anxiety does not mean that a person has failed to pray properly.",
+      "practice": "Pause and name one concern and one support available today."
+    },
+    {
+      "slug": "prayer-before-sleep-when-your-mind-is-busy",
+      "title": "Before sleep when your mind is busy",
+      "category": "Peace",
+      "topic": "peace",
+      "summary": "The psalm's rest grows from trust.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 4,
+        "verse": 8,
+        "text": "I will both lay me down in peace, and sleep: for thou, LORD , only makest me dwell in safety.",
+        "ref": "Psalms 4:8"
+      },
+      "prayer": "Lord, the room is quiet but my thoughts are not. Help me set down the conversations and unfinished tasks I keep replaying. Give me permission to stop working on tomorrow for a while. Bring comfort to my body and patience if sleep is slow. Stay near through this ordinary night. Amen.",
+      "reflection": "The psalm's rest grows from trust. A peaceful bedtime practice can make room for prayer without guaranteeing immediate sleep.",
+      "practice": "Write tomorrow's first task down and set the list aside."
+    },
+    {
+      "slug": "prayer-peace-after-a-disagreement",
+      "title": "Peace after a disagreement",
+      "category": "Peace",
+      "topic": "peace",
+      "summary": "Romans asks us to pursue peace as far as it depends on us.",
+      "scripture": {
+        "book": "romans",
+        "chapter": 12,
+        "verse": 18,
+        "text": "If it be possible, as much as lieth in you, live peaceably with all men.",
+        "ref": "Romans 12:18"
+      },
+      "prayer": "God of peace, help me see this disagreement clearly. Show me where I need to apologize and where I need to explain a concern. Keep me from rehearsing the other person's faults while ignoring my own. Guide us toward a fair conversation, with space to cool down when needed. Amen.",
+      "reflection": "Romans asks us to pursue peace as far as it depends on us. Reconciliation also involves another person's choices and appropriate boundaries.",
+      "practice": "Wait until you can speak calmly before sending a response."
+    },
+    {
+      "slug": "prayer-when-the-news-feels-overwhelming",
+      "title": "When the news feels overwhelming",
+      "category": "Peace",
+      "topic": "peace",
+      "summary": "Jesus offers peace to troubled disciples.",
+      "scripture": {
+        "book": "john",
+        "chapter": 14,
+        "verse": 27,
+        "text": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
+        "ref": "John 14:27"
+      },
+      "prayer": "Lord Jesus, I feel weighed down by events I cannot change alone. Help me stay informed without consuming more than I can carry. Turn concern into a useful act of care. Let me step away from the screen without becoming indifferent, and return with wisdom rather than fear. Amen.",
+      "reflection": "Jesus offers peace to troubled disciples. His words invite grounded trust in a world that still contains real difficulty.",
+      "practice": "Choose one reliable news check-in and one practical act of care."
+    },
+    {
+      "slug": "prayer-peace-in-an-uncertain-season",
+      "title": "Peace in an uncertain season",
+      "category": "Peace",
+      "topic": "peace",
+      "summary": "Isaiah connects peace with trust.",
+      "scripture": {
+        "book": "isaiah",
+        "chapter": 26,
+        "verse": 3,
+        "text": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.",
+        "ref": "Isaiah 26:3"
+      },
+      "prayer": "Faithful God, I want clarity that is not available yet. Help me live responsibly within what I know today. Keep uncertainty from swallowing every good thing around me. Give me people who can think with me, and steady my attention when imagined outcomes crowd out the present moment. Amen.",
+      "reflection": "Isaiah connects peace with trust. Trust need not pretend to know what will happen or avoid thoughtful preparation.",
+      "practice": "Separate today's known facts from possibilities you cannot yet confirm."
+    },
+    {
+      "slug": "prayer-for-a-quiet-moment-at-work",
+      "title": "For a quiet moment at work",
+      "category": "Peace",
+      "topic": "peace",
+      "summary": "Stillness in Psalm 46 recognizes God's sovereignty amid turmoil.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 46,
+        "verse": 10,
+        "text": "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth.",
+        "ref": "Psalms 46:10"
+      },
+      "prayer": "Lord, meet me between one task and the next. Help me slow my reply, release unnecessary tension, and remember the person behind each request. Give me a clear mind for the work in front of me. Let this brief pause make room for patience rather than another demand on myself. Amen.",
+      "reflection": "Stillness in Psalm 46 recognizes God's sovereignty amid turmoil. A short pause can help us return to work more attentively.",
+      "practice": "Take a brief screen break before beginning the next task."
+    },
+    {
+      "slug": "prayer-when-you-feel-alone",
+      "title": "When you feel alone",
+      "category": "Peace",
+      "topic": "peace",
+      "summary": "Psalm 139 describes God's presence beyond familiar places.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 139,
+        "verse": 10,
+        "text": "Even there shall thy hand lead me, and thy right hand shall hold me.",
+        "ref": "Psalms 139:10"
+      },
+      "prayer": "God, loneliness makes the day feel smaller and heavier. Remind me that my life matters even when nobody sees this hour. Give me courage to reach toward connection without expecting one conversation to fix everything. Lead me to people and places where friendship can grow slowly and safely. Amen.",
+      "reflection": "Psalm 139 describes God's presence beyond familiar places. Human connection remains a meaningful need rather than a spiritual weakness.",
+      "practice": "Send a simple invitation or message to someone trustworthy."
+    },
+    {
+      "slug": "prayer-peace-while-waiting-for-a-decision",
+      "title": "Peace while waiting for a decision",
+      "category": "Peace",
+      "topic": "peace",
+      "summary": "Waiting in Psalm 37 is linked to trust.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 37,
+        "verse": 7,
+        "text": "Rest in the LORD , and wait patiently for him: fret not thyself because of him who prospereth in his way, because of the man who bringeth wicked devices to pass.",
+        "ref": "Psalms 37:7"
+      },
+      "prayer": "Lord, I have done what I can and now must wait. Keep me from checking for news so often that I lose the whole day. Help me prepare for more than one outcome without living inside every possibility. Give me useful work, gentle company, and rest while the answer is still unknown. Amen.",
+      "reflection": "Waiting in Psalm 37 is linked to trust. Patience can include a practical rhythm that limits unhelpful checking.",
+      "practice": "Choose a reasonable time to check for the next update."
+    },
+    {
+      "slug": "prayer-when-you-regret-your-words",
+      "title": "When you regret your words",
+      "category": "Peace",
+      "topic": "peace",
+      "summary": "Proverbs emphasizes the effect of a gentle answer.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 15,
+        "verse": 1,
+        "text": "A soft answer turneth away wrath: but grievous words stir up anger.",
+        "ref": "Proverbs 15:1"
+      },
+      "prayer": "Father, I wish I could take back what I said. Help me face the hurt without turning shame into another excuse. Give me courage to apologize plainly, listen to the effect of my words, and change my response next time. Let repair begin with honesty rather than a defense of my intentions. Amen.",
+      "reflection": "Proverbs emphasizes the effect of a gentle answer. Repair after harsh words requires listening as well as a softer tone.",
+      "practice": "Offer an apology without adding a justification."
+    },
+    {
+      "slug": "prayer-peace-at-the-end-of-the-week",
+      "title": "Peace at the end of the week",
+      "category": "Peace",
+      "topic": "peace",
+      "summary": "Jesus invites the burdened to come to Him.",
+      "scripture": {
+        "book": "matthew",
+        "chapter": 11,
+        "verse": 28,
+        "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+        "ref": "Matthew 11:28"
+      },
+      "prayer": "Jesus, I bring You the work I finished and the work still waiting. Help me stop measuring the week only by achievement. Receive my disappointment, gratitude, and tiredness. Teach me to rest in ways that renew attention to the people I love and to the life You have given me. Amen.",
+      "reflection": "Jesus invites the burdened to come to Him. Rest is a response to that invitation, not a reward reserved for perfect productivity.",
+      "practice": "Mark the end of work with a simple restful routine."
+    },
+    {
+      "slug": "prayer-for-your-children",
+      "title": "For your children",
+      "category": "Family",
+      "topic": "family",
+      "summary": "Proverbs highlights the importance of a child's formation.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 22,
+        "verse": 6,
+        "text": "Train up a child in the way he should go: and when he is old, he will not depart from it.",
+        "ref": "Proverbs 22:6"
+      },
+      "prayer": "Father, help me care for my children with attention rather than assumption. Teach me to listen to their questions and guide them with patience. Let our home make room for learning, mistakes, and forgiveness. Bring trustworthy people into their lives, and show me where my own example needs to change. Amen.",
+      "reflection": "Proverbs highlights the importance of a child's formation. Guidance is a sustained responsibility, not a formula guaranteeing every future choice.",
+      "practice": "Ask a child an open question and listen without interrupting."
+    },
+    {
+      "slug": "prayer-for-aging-parents",
+      "title": "For aging parents",
+      "category": "Family",
+      "topic": "family",
+      "summary": "Honoring parents includes dignity and practical care.",
+      "scripture": {
+        "book": "exodus",
+        "chapter": 20,
+        "verse": 12,
+        "text": "Honour thy father and thy mother: that thy days may be long upon the land which the LORD thy God giveth thee.",
+        "ref": "Exodus 20:12"
+      },
+      "prayer": "Lord, help me honor my parents as their needs change. Give me patience with repeated conversations and wisdom about decisions we must share. Let me respect their dignity while speaking honestly about care. Show our family how to divide responsibilities fairly and seek help before anyone becomes overwhelmed. Amen.",
+      "reflection": "Honoring parents includes dignity and practical care. Changing needs may require honest conversations and shared responsibility.",
+      "practice": "Discuss one practical need with your parent or another caregiver."
+    },
+    {
+      "slug": "prayer-for-a-new-parent",
+      "title": "For a new parent",
+      "category": "Family",
+      "topic": "family",
+      "summary": "James invites those who lack wisdom to ask.",
+      "scripture": {
+        "book": "james",
+        "chapter": 1,
+        "verse": 5,
+        "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
+        "ref": "James 1:5"
+      },
+      "prayer": "God, these new responsibilities bring joy, fatigue, and questions I did not expect. Help me learn without demanding perfection from myself. Give me trustworthy advice and people willing to help with ordinary tasks. In interrupted sleep and unfamiliar routines, remind me that love grows through small acts of care. Amen.",
+      "reflection": "James invites those who lack wisdom to ask. New parents can seek both spiritual strength and reliable practical guidance.",
+      "practice": "Accept or request help with one ordinary household task."
+    },
+    {
+      "slug": "prayer-for-siblings-to-understand-each-other",
+      "title": "For siblings to understand each other",
+      "category": "Family",
+      "topic": "family",
+      "summary": "Ephesians connects kindness with forgiveness.",
+      "scripture": {
+        "book": "ephesians",
+        "chapter": 4,
+        "verse": 32,
+        "text": "And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ’s sake hath forgiven you.",
+        "ref": "Ephesians 4:32"
+      },
+      "prayer": "Lord, help our family look beyond old roles and repeated arguments. Give siblings room to grow and change. Teach us to speak directly instead of carrying complaints through others. Where jealousy or hurt has gathered, lead us toward kindness, fair boundaries, and a willingness to begin listening again. Amen.",
+      "reflection": "Ephesians connects kindness with forgiveness. Understanding within families grows through concrete changes in speech and conduct.",
+      "practice": "Ask a sibling about their present life rather than an old assumption."
+    },
+    {
+      "slug": "prayer-for-a-child-starting-school",
+      "title": "For a child starting school",
+      "category": "Family",
+      "topic": "family",
+      "summary": "Psalm 56 gives words for trust in fear.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 56,
+        "verse": 3,
+        "text": "What time I am afraid, I will trust in thee.",
+        "ref": "Psalms 56:3"
+      },
+      "prayer": "Father, be near to this child as a new school day begins. Give courage to ask questions, kindness toward classmates, and a trusted adult to turn to when something feels wrong. Help us listen after school with patience. Let learning be accompanied by encouragement rather than constant pressure to perform. Amen.",
+      "reflection": "Psalm 56 gives words for trust in fear. A child can feel nervous and still take a brave next step.",
+      "practice": "Name the trusted adults a child can approach at school."
+    },
+    {
+      "slug": "prayer-for-a-family-meal",
+      "title": "For a family meal",
+      "category": "Family",
+      "topic": "family",
+      "summary": "Psalm 145 describes dependence on God's provision.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 145,
+        "verse": 15,
+        "text": "The eyes of all wait upon thee; and thou givest them their meat in due season.",
+        "ref": "Psalms 145:15"
+      },
+      "prayer": "Generous God, thank You for the food before us and for the work that brought it to this table. Help us receive it with gratitude and remember people who do not have enough. Let our conversation be kind. Make this ordinary meal a place of welcome, attention, and shared care. Amen.",
+      "reflection": "Psalm 145 describes dependence on God's provision. Giving thanks can also awaken responsibility toward people facing hunger.",
+      "practice": "Put distractions aside for a few minutes of shared conversation."
+    },
+    {
+      "slug": "prayer-for-a-single-parent",
+      "title": "For a single parent",
+      "category": "Family",
+      "topic": "family",
+      "summary": "Psalm 68 names God's care for vulnerable households.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 68,
+        "verse": 5,
+        "text": "A father of the fatherless, and a judge of the widows, is God in his holy habitation.",
+        "ref": "Psalms 68:5"
+      },
+      "prayer": "Lord, You see the decisions, practical work, and worry I carry. Give me wisdom for today and trustworthy support for the moments I cannot manage alone. Help me care for my children without neglecting my own need for rest. Let our family be surrounded by kindness rather than judgment. Amen.",
+      "reflection": "Psalm 68 names God's care for vulnerable households. A caring community can reflect that concern through practical support.",
+      "practice": "Ask someone dependable for one concrete form of support."
+    },
+    {
+      "slug": "prayer-for-a-family-facing-change",
+      "title": "For a family facing change",
+      "category": "Family",
+      "topic": "family",
+      "summary": "Isaiah speaks of God's presence through deep waters.",
+      "scripture": {
+        "book": "isaiah",
+        "chapter": 43,
+        "verse": 2,
+        "text": "When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee: when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.",
+        "ref": "Isaiah 43:2"
+      },
+      "prayer": "God, our familiar routines are changing and each of us responds differently. Help us speak about what we fear and what we need. Give patience to those who adjust quickly and those who need more time. Keep us attentive to one another while we learn how this new season will work. Amen.",
+      "reflection": "Isaiah speaks of God's presence through deep waters. The passage does not deny hardship but offers companionship within it.",
+      "practice": "Invite each family member to name one concern about the change."
+    },
+    {
+      "slug": "prayer-for-patience-at-home",
+      "title": "For patience at home",
+      "category": "Family",
+      "topic": "family",
+      "summary": "Colossians calls a community to bear with one another.",
+      "scripture": {
+        "book": "colossians",
+        "chapter": 3,
+        "verse": 13,
+        "text": "Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye.",
+        "ref": "Colossians 3:13"
+      },
+      "prayer": "Father, help me bring patience to the people who see me when I am tired. Interrupt my habit of speaking sharply over small frustrations. Give me words for what I need before resentment grows. Teach our household to make room for apologies, shared work, and the ordinary imperfections of living together. Amen.",
+      "reflection": "Colossians calls a community to bear with one another. Patience at home becomes practical through honesty, forgiveness and shared effort.",
+      "practice": "Pause before a familiar irritation becomes a sharp reply."
+    },
+    {
+      "slug": "prayer-for-a-family-member-far-away",
+      "title": "For a family member far away",
+      "category": "Family",
+      "topic": "family",
+      "summary": "Paul's thanksgiving for others crosses physical distance.",
+      "scripture": {
+        "book": "philippians",
+        "chapter": 1,
+        "verse": 3,
+        "text": "I thank my God upon every remembrance of you,",
+        "ref": "Philippians 1:3"
+      },
+      "prayer": "Lord, I miss the person who is far from our table today. Care for them in their own daily routines and surround them with good company. Help us remain connected without making distance a source of guilt. Give us gratitude for the relationship and wisdom about how to support one another. Amen.",
+      "reflection": "Paul's thanksgiving for others crosses physical distance. Connection can be sustained through intentional, considerate contact.",
+      "practice": "Send a message that shows interest rather than demanding a response."
+    },
+    {
+      "slug": "prayer-for-a-marriage-under-strain",
+      "title": "For a marriage under strain",
+      "category": "Relationships",
+      "topic": "relationships",
+      "summary": "Humility and patience in Ephesians describe respectful relationships.",
+      "scripture": {
+        "book": "ephesians",
+        "chapter": 4,
+        "verse": 2,
+        "text": "With all lowliness and meekness, with longsuffering, forbearing one another in love;",
+        "ref": "Ephesians 4:2"
+      },
+      "prayer": "Lord, help us face the strain between us honestly. Teach us to listen without preparing a defense and to speak without contempt. Show us where change and outside support are needed. Give us patience for meaningful repair, respect for each other's dignity, and courage to address harmful patterns rather than conceal them. Amen.",
+      "reflection": "Humility and patience in Ephesians describe respectful relationships. They do not ask a person to accept mistreatment or abandon safety.",
+      "practice": "Choose a calm time to discuss one concern without interruptions."
+    },
+    {
+      "slug": "prayer-for-the-courage-to-forgive",
+      "title": "For the courage to forgive",
+      "category": "Relationships",
+      "topic": "relationships",
+      "summary": "Forgiveness and restored trust are related but distinct.",
+      "scripture": {
+        "book": "colossians",
+        "chapter": 3,
+        "verse": 13,
+        "text": "Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye.",
+        "ref": "Colossians 3:13"
+      },
+      "prayer": "Merciful God, I bring You the hurt I keep carrying. Help me understand forgiveness without pretending the harm did not matter. Give me freedom from rehearsing revenge and wisdom about what trust would require. Let healing proceed honestly, with room for boundaries, accountability, and the support I need. Amen.",
+      "reflection": "Forgiveness and restored trust are related but distinct. Colossians calls for mercy without erasing responsibility for harmful conduct.",
+      "practice": "Write what you need to release and what still requires a boundary."
+    },
+    {
+      "slug": "prayer-for-a-friendship-growing-distant",
+      "title": "For a friendship growing distant",
+      "category": "Relationships",
+      "topic": "relationships",
+      "summary": "Proverbs values faithful friendship in difficulty.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 17,
+        "verse": 17,
+        "text": "A friend loveth at all times, and a brother is born for adversity.",
+        "ref": "Proverbs 17:17"
+      },
+      "prayer": "Father, I am unsure how to understand the distance in this friendship. Help me reach out with kindness rather than accusation. Give us room to speak honestly about change, busyness, or hurt. Let me value what we have shared without demanding that every season of friendship look the same. Amen.",
+      "reflection": "Proverbs values faithful friendship in difficulty. Friendships also need attention, honest communication and freedom from unspoken demands.",
+      "practice": "Send a kind invitation with room for the other person to decline."
+    },
+    {
+      "slug": "prayer-to-apologize-sincerely",
+      "title": "To apologize sincerely",
+      "category": "Relationships",
+      "topic": "relationships",
+      "summary": "Jesus gives reconciliation practical urgency.",
+      "scripture": {
+        "book": "matthew",
+        "chapter": 5,
+        "verse": 24,
+        "text": "Leave there thy gift before the altar, and go thy way; first be reconciled to thy brother, and then come and offer thy gift.",
+        "ref": "Matthew 5:24"
+      },
+      "prayer": "Lord, help me stop arranging excuses for the hurt I caused. Give me courage to name my action clearly and listen to its effect. Keep me from asking for quick reassurance. Show me what repair is possible and help me follow through even if forgiveness takes longer than I would like. Amen.",
+      "reflection": "Jesus gives reconciliation practical urgency. A sincere apology includes responsibility and willingness to repair what can be repaired.",
+      "practice": "Name the action you regret without using the word but."
+    },
+    {
+      "slug": "prayer-when-trust-has-been-damaged",
+      "title": "When trust has been damaged",
+      "category": "Relationships",
+      "topic": "relationships",
+      "summary": "Proverbs values truthfulness.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 12,
+        "verse": 22,
+        "text": "Lying lips are abomination to the LORD : but they that deal truly are his delight.",
+        "ref": "Proverbs 12:22"
+      },
+      "prayer": "God of truth, help me see clearly what happened and what needs to change. Protect me from both denial and bitterness. Give me wise support as I decide what trust can safely look like now. Let honest words be followed by consistent actions, and give me patience with decisions that take time. Amen.",
+      "reflection": "Proverbs values truthfulness. Rebuilding trust depends on trustworthy conduct over time, not only a promise or a single conversation.",
+      "practice": "Identify a concrete change needed before trust can grow."
+    },
+    {
+      "slug": "prayer-for-kindness-toward-a-difficult-neighbor",
+      "title": "For kindness toward a difficult neighbor",
+      "category": "Relationships",
+      "topic": "relationships",
+      "summary": "Seeking peace can include clear requests and fair arrangements.",
+      "scripture": {
+        "book": "romans",
+        "chapter": 12,
+        "verse": 18,
+        "text": "If it be possible, as much as lieth in you, live peaceably with all men.",
+        "ref": "Romans 12:18"
+      },
+      "prayer": "Lord, help me treat my neighbor as a person rather than a recurring irritation. Give me a respectful way to address the problem and patience to hear their concern. Keep me from gossip and unnecessary escalation. Guide us toward practical arrangements that allow both households to live with dignity. Amen.",
+      "reflection": "Seeking peace can include clear requests and fair arrangements. Romans recognizes that we cannot control another person's response.",
+      "practice": "Describe the practical problem without attacking your neighbor's character."
+    },
+    {
+      "slug": "prayer-for-a-person-you-disagree-with",
+      "title": "For a person you disagree with",
+      "category": "Relationships",
+      "topic": "relationships",
+      "summary": "James describes wisdom through its character as well as its claims.",
+      "scripture": {
+        "book": "james",
+        "chapter": 3,
+        "verse": 17,
+        "text": "But the wisdom that is from above is first pure, then peaceable, gentle, and easy to be intreated, full of mercy and good fruits, without partiality, and without hypocrisy.",
+        "ref": "James 3:17"
+      },
+      "prayer": "God of wisdom, help me listen carefully to a person whose view differs from mine. Keep conviction from becoming contempt. Show me where I misunderstand and where I should speak clearly. Let my response be fair, peaceable, and open to learning, without pretending that every difference is unimportant. Amen.",
+      "reflection": "James describes wisdom through its character as well as its claims. How we disagree can reveal what guides us.",
+      "practice": "Summarize the other person's view fairly before responding."
+    },
+    {
+      "slug": "prayer-for-healthy-boundaries-in-friendship",
+      "title": "For healthy boundaries in friendship",
+      "category": "Relationships",
+      "topic": "relationships",
+      "summary": "Galatians speaks both of sharing burdens and personal responsibility.",
+      "scripture": {
+        "book": "galatians",
+        "chapter": 6,
+        "verse": 5,
+        "text": "For every man shall bear his own burden.",
+        "ref": "Galatians 6:5"
+      },
+      "prayer": "Father, teach me to care for my friend without assuming responsibility for every choice they make. Give me honest words about what I can offer. Help me respect their agency and my own limits. Let our friendship make room for mutual care rather than guilt, pressure, or constant availability. Amen.",
+      "reflection": "Galatians speaks both of sharing burdens and personal responsibility. Healthy friendship can hold those responsibilities together.",
+      "practice": "Clarify one limit kindly and offer what you can realistically give."
+    },
+    {
+      "slug": "prayer-for-reconciliation-in-a-family",
+      "title": "For reconciliation in a family",
+      "category": "Relationships",
+      "topic": "relationships",
+      "summary": "Honoring others requires attention to their dignity.",
+      "scripture": {
+        "book": "romans",
+        "chapter": 12,
+        "verse": 10,
+        "text": "Be kindly affectioned one to another with brotherly love; in honour preferring one another;",
+        "ref": "Romans 12:10"
+      },
+      "prayer": "Lord, our family has carried old hurts into new conversations. Help us listen to what each person experienced rather than settle for familiar versions of the story. Give us courage for apology and patience for change. Guide us toward appropriate help where we cannot make progress alone. Amen.",
+      "reflection": "Honoring others requires attention to their dignity. Family reconciliation is a process of listening and changed behavior, not forced closeness.",
+      "practice": "Begin with one manageable conversation rather than every old conflict."
+    },
+    {
+      "slug": "prayer-for-a-new-friendship",
+      "title": "For a new friendship",
+      "category": "Relationships",
+      "topic": "relationships",
+      "summary": "Hospitality begins with making room for others.",
+      "scripture": {
+        "book": "hebrews",
+        "chapter": 13,
+        "verse": 2,
+        "text": "Be not forgetful to entertain strangers: for thereby some have entertained angels unawares.",
+        "ref": "Hebrews 13:2"
+      },
+      "prayer": "Generous God, help me notice the person I might otherwise pass by. Give me courage to introduce myself and patience to let friendship grow naturally. Teach me to be curious without prying and welcoming without pressure. Let small acts of attention make room for genuine companionship and mutual care. Amen.",
+      "reflection": "Hospitality begins with making room for others. Hebrews encourages openness without requiring instant familiarity or complete trust.",
+      "practice": "Introduce yourself or invite someone into a simple shared activity."
+    },
+    {
+      "slug": "prayer-guidance-for-a-new-job",
+      "title": "Guidance for a new job",
+      "category": "Work & provision",
+      "topic": "work-provision",
+      "summary": "Proverbs encourages acknowledging God in our paths.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 3,
+        "verse": 6,
+        "text": "In all thy ways acknowledge him, and he shall direct thy paths.",
+        "ref": "Proverbs 3:6"
+      },
+      "prayer": "Lord, guide me as I consider this opportunity. Help me ask clear questions about the work, the people, and the responsibilities involved. Give me honesty about my abilities and the needs of my household. Let excitement and fear make room for thoughtful judgment rather than rushing the decision. Amen.",
+      "reflection": "Proverbs encourages acknowledging God in our paths. Discernment can involve prayer, reliable information and counsel from people who know us.",
+      "practice": "Write three questions that will help you evaluate the role."
+    },
+    {
+      "slug": "prayer-when-you-are-looking-for-work",
+      "title": "When you are looking for work",
+      "category": "Work & provision",
+      "topic": "work-provision",
+      "summary": "The psalm asks God to establish human work.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 90,
+        "verse": 17,
+        "text": "And let the beauty of the LORD our God be upon us: and establish thou the work of our hands upon us; yea, the work of our hands establish thou it.",
+        "ref": "Psalms 90:17"
+      },
+      "prayer": "Father, job searching has tested my confidence. Help me prepare carefully, describe my experience honestly, and keep learning where I need to grow. Give me encouragement after unanswered applications and practical support for the needs of today. Keep my worth from becoming tied to an employer's decision. Amen.",
+      "reflection": "The psalm asks God to establish human work. A person's dignity is not suspended while they seek employment.",
+      "practice": "Choose one useful application or follow-up rather than checking endlessly."
+    },
+    {
+      "slug": "prayer-before-a-job-interview",
+      "title": "Before a job interview",
+      "category": "Work & provision",
+      "topic": "work-provision",
+      "summary": "Asking for wisdom can shape both preparation and conversation.",
+      "scripture": {
+        "book": "james",
+        "chapter": 1,
+        "verse": 5,
+        "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
+        "ref": "James 1:5"
+      },
+      "prayer": "Lord, steady my thoughts before this interview. Help me listen to each question and answer with clarity rather than pretend to know everything. Give me curiosity about the role and courage to ask what matters. Whatever the outcome, help me learn from the conversation and treat everyone respectfully. Amen.",
+      "reflection": "Asking for wisdom can shape both preparation and conversation. An interview is an opportunity to learn as well as to be evaluated.",
+      "practice": "Prepare one honest example and one thoughtful question."
+    },
+    {
+      "slug": "prayer-for-financial-difficulty",
+      "title": "For financial difficulty",
+      "category": "Work & provision",
+      "topic": "work-provision",
+      "summary": "The request for daily bread names real material need.",
+      "scripture": {
+        "book": "matthew",
+        "chapter": 6,
+        "verse": 11,
+        "text": "Give us this day our daily bread.",
+        "ref": "Matthew 6:11"
+      },
+      "prayer": "Father, the bills and decisions before me feel heavy. Help me see the situation clearly and take one practical step rather than hide from it. Lead me toward trustworthy advice and available support. Give our household honest conversations about needs, and keep fear from driving choices that deepen the difficulty. Amen.",
+      "reflection": "The request for daily bread names real material need. Prayer can accompany practical planning and seeking appropriate assistance.",
+      "practice": "List essential expenses and one source of trustworthy help."
+    },
+    {
+      "slug": "prayer-before-an-exam",
+      "title": "Before an exam",
+      "category": "Work & provision",
+      "topic": "work-provision",
+      "summary": "Proverbs locates wisdom in God.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 2,
+        "verse": 6,
+        "text": "For the LORD giveth wisdom: out of his mouth cometh knowledge and understanding.",
+        "ref": "Proverbs 2:6"
+      },
+      "prayer": "Lord, help me use the preparation I have made. Steady my attention so I can read carefully and begin with what I understand. Keep comparison from overwhelming my thinking. Give me honesty in my work and perspective about the result. Help me remember that one exam does not define my whole future. Amen.",
+      "reflection": "Proverbs locates wisdom in God. Seeking understanding includes preparation, integrity and a realistic perspective on assessment.",
+      "practice": "Prepare your materials and give yourself time to arrive calmly."
+    },
+    {
+      "slug": "prayer-for-integrity-in-your-work",
+      "title": "For integrity in your work",
+      "category": "Work & provision",
+      "topic": "work-provision",
+      "summary": "The honest balance in Proverbs speaks against unfair dealing.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 11,
+        "verse": 1,
+        "text": "A false balance is abomination to the LORD : but a just weight is his delight.",
+        "ref": "Proverbs 11:1"
+      },
+      "prayer": "God of truth, help me do my work honestly when shortcuts would be easier. Give me courage to report errors, fairness toward customers and colleagues, and humility when I need correction. Keep me attentive to the consequences of small decisions. Let reliability matter more to me than appearing successful. Amen.",
+      "reflection": "The honest balance in Proverbs speaks against unfair dealing. Integrity applies to the ordinary details through which others depend on us.",
+      "practice": "Correct one mistake or clarify one claim before passing work along."
+    },
+    {
+      "slug": "prayer-when-work-feels-discouraging",
+      "title": "When work feels discouraging",
+      "category": "Work & provision",
+      "topic": "work-provision",
+      "summary": "Wholehearted work does not require pretending every workplace is healthy.",
+      "scripture": {
+        "book": "colossians",
+        "chapter": 3,
+        "verse": 23,
+        "text": "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;",
+        "ref": "Colossians 3:23"
+      },
+      "prayer": "Lord, I am struggling to see meaning in the work before me. Help me notice the people it serves and the skills I am developing. Give me wisdom about changes I can make and support for what I cannot change immediately. Keep discouragement from turning into careless treatment of others. Amen.",
+      "reflection": "Wholehearted work does not require pretending every workplace is healthy. Meaning and wise decisions can be sought together.",
+      "practice": "Name one person helped by your work and one improvement to pursue."
+    },
+    {
+      "slug": "prayer-for-colleagues-in-conflict",
+      "title": "For colleagues in conflict",
+      "category": "Work & provision",
+      "topic": "work-provision",
+      "summary": "A gentle answer can lower the temperature of conflict.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 15,
+        "verse": 1,
+        "text": "A soft answer turneth away wrath: but grievous words stir up anger.",
+        "ref": "Proverbs 15:1"
+      },
+      "prayer": "Father, help our team address conflict without gossip or humiliation. Give each person space to explain the practical concern. Teach us to separate disagreement about work from attacks on character. Help leaders respond fairly and make expectations clear. Let the next conversation reduce confusion rather than deepen division. Amen.",
+      "reflection": "A gentle answer can lower the temperature of conflict. Clear processes and fair leadership also matter in resolving workplace disputes.",
+      "practice": "Bring one specific example and a practical request to the discussion."
+    },
+    {
+      "slug": "prayer-for-wisdom-in-a-business-decision",
+      "title": "For wisdom in a business decision",
+      "category": "Work & provision",
+      "topic": "work-provision",
+      "summary": "Proverbs values counsel in planning.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 15,
+        "verse": 22,
+        "text": "Without counsel purposes are disappointed: but in the multitude of counsellors they are established.",
+        "ref": "Proverbs 15:22"
+      },
+      "prayer": "Lord, help me examine this decision beyond its most attractive promise. Give me honest numbers, sound counsel, and attention to the people who may bear the risk. Keep ambition from silencing questions. Let me act with fairness and accept that a wise decision sometimes means waiting or declining. Amen.",
+      "reflection": "Proverbs values counsel in planning. Wise judgment listens to evidence and considers consequences rather than relying on enthusiasm alone.",
+      "practice": "Ask a knowledgeable person to challenge one assumption in your plan."
+    },
+    {
+      "slug": "prayer-for-rest-after-work",
+      "title": "For rest after work",
+      "category": "Work & provision",
+      "topic": "work-provision",
+      "summary": "The Sabbath command recognizes limits within human life.",
+      "scripture": {
+        "book": "exodus",
+        "chapter": 20,
+        "verse": 10,
+        "text": "But the seventh day is the sabbath of the LORD thy God: in it thou shalt not do any work, thou, nor thy son, nor thy daughter, thy manservant, nor thy maidservant, nor thy cattle, nor thy stranger that is within thy gates:",
+        "ref": "Exodus 20:10"
+      },
+      "prayer": "God, help me leave work at a reasonable stopping point. I bring You what remains unfinished and the worry that I should always be available. Teach me to rest without apology and return with clearer attention. Give me time to care for my body, enjoy relationships, and receive life beyond productivity. Amen.",
+      "reflection": "The Sabbath command recognizes limits within human life. Rest belongs within a faithful rhythm rather than outside it.",
+      "practice": "Set a stopping time and communicate any necessary handover."
+    },
+    {
+      "slug": "prayer-hope-after-disappointment",
+      "title": "Hope after disappointment",
+      "category": "Hope",
+      "topic": "hope",
+      "summary": "Romans presents hope as a gift connected with trust.",
+      "scripture": {
+        "book": "romans",
+        "chapter": 15,
+        "verse": 13,
+        "text": "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost.",
+        "ref": "Romans 15:13"
+      },
+      "prayer": "God of hope, I had imagined a different outcome. Help me grieve the disappointment without closing myself to every future possibility. Give me patience before making new decisions and people who can listen without easy answers. Let hope return through honest conversation, small opportunities, and the care I receive today. Amen.",
+      "reflection": "Romans presents hope as a gift connected with trust. Hope can grow without minimizing the reality of disappointment.",
+      "practice": "Name the loss and one small possibility that remains open."
+    },
+    {
+      "slug": "prayer-while-waiting-for-an-answer",
+      "title": "While waiting for an answer",
+      "category": "Hope",
+      "topic": "hope",
+      "summary": "Psalm 27 links waiting with courage.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 27,
+        "verse": 14,
+        "text": "Wait on the LORD : be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD .",
+        "ref": "Psalms 27:14"
+      },
+      "prayer": "Lord, waiting has made me restless. Help me use this time well without pretending I can force the answer to arrive. Give me patience to prepare for what may come and courage to continue ordinary responsibilities. Keep me open to good counsel and attentive to life in the meantime. Amen.",
+      "reflection": "Psalm 27 links waiting with courage. Waiting need not mean withdrawing from the responsibilities and relationships of the present.",
+      "practice": "Choose one meaningful task that does not depend on the answer."
+    },
+    {
+      "slug": "prayer-when-plans-fall-apart",
+      "title": "When plans fall apart",
+      "category": "Hope",
+      "topic": "hope",
+      "summary": "Proverbs acknowledges both human planning and God's direction.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 16,
+        "verse": 9,
+        "text": "A man’s heart deviseth his way: but the LORD directeth his steps.",
+        "ref": "Proverbs 16:9"
+      },
+      "prayer": "Father, I do not know how to rearrange the plans that have changed. Help me distinguish what needs immediate attention from what can wait. Give me flexibility without losing sight of what matters. Bring wise people alongside me, and help me take the next step before demanding the whole route. Amen.",
+      "reflection": "Proverbs acknowledges both human planning and God's direction. Changed plans invite discernment rather than a claim to know why everything happened.",
+      "practice": "Identify the next necessary decision rather than rebuilding everything at once."
+    },
+    {
+      "slug": "prayer-for-faith-amid-questions",
+      "title": "For faith amid questions",
+      "category": "Hope",
+      "topic": "hope",
+      "summary": "The father in Mark brings mixed faith directly to Jesus.",
+      "scripture": {
+        "book": "mark",
+        "chapter": 9,
+        "verse": 24,
+        "text": "And straightway the father of the child cried out, and said with tears, Lord, I believe; help thou mine unbelief.",
+        "ref": "Mark 9:24"
+      },
+      "prayer": "Lord Jesus, I bring You both my trust and my questions. Help me speak honestly instead of using words that hide uncertainty. Give me patience to learn, courage to ask, and companions who respond with kindness. Keep my search for understanding rooted in humility and a willingness to listen. Amen.",
+      "reflection": "The father in Mark brings mixed faith directly to Jesus. Honest questions can be part of prayer rather than a barrier to it.",
+      "practice": "Write one question to explore with a thoughtful, trustworthy person."
+    },
+    {
+      "slug": "prayer-for-someone-beginning-again",
+      "title": "For someone beginning again",
+      "category": "Hope",
+      "topic": "hope",
+      "summary": "Isaiah's promise addresses God's people in a specific history.",
+      "scripture": {
+        "book": "isaiah",
+        "chapter": 43,
+        "verse": 19,
+        "text": "Behold, I will do a new thing; now it shall spring forth; shall ye not know it? I will even make a way in the wilderness, and rivers in the desert.",
+        "ref": "Isaiah 43:19"
+      },
+      "prayer": "God, beginning again feels hopeful and frightening. Help me carry forward what I have learned without letting every old mistake define the future. Give me realistic expectations and support for the changes I need to make. Let this beginning be shaped by patience, responsibility, and a renewed willingness to try. Amen.",
+      "reflection": "Isaiah's promise addresses God's people in a specific history. Its picture of a new way encourages trust without guaranteeing an easy restart.",
+      "practice": "Choose one routine that will support the change you are making."
+    },
+    {
+      "slug": "prayer-hope-during-a-long-wait",
+      "title": "Hope during a long wait",
+      "category": "Hope",
+      "topic": "hope",
+      "summary": "Romans recognizes hope for what is not yet seen.",
+      "scripture": {
+        "book": "romans",
+        "chapter": 8,
+        "verse": 25,
+        "text": "But if we hope for that we see not, then do we with patience wait for it .",
+        "ref": "Romans 8:25"
+      },
+      "prayer": "Lord, I am tired of measuring time by what has not happened. Help me remain honest about longing while receiving the life available today. Give me patience that is active rather than numb. Keep me connected to others and attentive to meaningful work, rest, and moments of ordinary joy. Amen.",
+      "reflection": "Romans recognizes hope for what is not yet seen. Patient hope can coexist with longing and care for present life.",
+      "practice": "Plan something meaningful that does not depend on the hoped-for outcome."
+    },
+    {
+      "slug": "prayer-when-you-feel-overlooked",
+      "title": "When you feel overlooked",
+      "category": "Hope",
+      "topic": "hope",
+      "summary": "Psalm 139 opens with being known by God.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 139,
+        "verse": 1,
+        "text": "O LORD , thou hast searched me, and known me .",
+        "ref": "Psalms 139:1"
+      },
+      "prayer": "Father, I feel unseen in the work I do and the needs I carry. Remind me that being unnoticed is not the same as being unimportant. Help me ask clearly for support or recognition where it is needed. Give me freedom to value quiet faithfulness without accepting unfair treatment in silence. Amen.",
+      "reflection": "Psalm 139 opens with being known by God. Being known can steady us while we seek fair recognition and human support.",
+      "practice": "Tell a trusted person about one effort or need they may not see."
+    },
+    {
+      "slug": "prayer-for-courage-after-rejection",
+      "title": "For courage after rejection",
+      "category": "Hope",
+      "topic": "hope",
+      "summary": "The psalm places God's care near wounded hearts.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 34,
+        "verse": 18,
+        "text": "The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.",
+        "ref": "Psalms 34:18"
+      },
+      "prayer": "Lord, rejection has made me question my value. Give me room to feel the hurt without turning one person's decision into a verdict on my life. Help me learn what is useful and set aside what is unfair. Surround me with honest encouragement as I decide where to try next. Amen.",
+      "reflection": "The psalm places God's care near wounded hearts. Hurt deserves compassion rather than pressure to move immediately to another goal.",
+      "practice": "Speak with someone who can help you assess the setback fairly."
+    },
+    {
+      "slug": "prayer-for-a-church-facing-change",
+      "title": "For a church facing change",
+      "category": "Hope",
+      "topic": "hope",
+      "summary": "Ephesians calls for care in preserving unity.",
+      "scripture": {
+        "book": "ephesians",
+        "chapter": 4,
+        "verse": 3,
+        "text": "Endeavouring to keep the unity of the Spirit in the bond of peace.",
+        "ref": "Ephesians 4:3"
+      },
+      "prayer": "God, guide our church through changes we do not all experience in the same way. Give leaders humility and members courage to ask clear questions. Keep concern from becoming rumor and loyalty from silencing honest discussion. Help us attend to people who feel displaced and serve our neighbors with renewed care. Amen.",
+      "reflection": "Ephesians calls for care in preserving unity. Unity is strengthened by honesty, patience and attention to people affected by change.",
+      "practice": "Ask a sincere question through an appropriate conversation rather than rumor."
+    },
+    {
+      "slug": "prayer-hope-at-the-start-of-a-week",
+      "title": "Hope at the start of a week",
+      "category": "Hope",
+      "topic": "hope",
+      "summary": "Renewed mercies are named in the midst of lament.",
+      "scripture": {
+        "book": "lamentations",
+        "chapter": 3,
+        "verse": 23,
+        "text": "They are new every morning: great is thy faithfulness.",
+        "ref": "Lamentations 3:23"
+      },
+      "prayer": "Faithful God, I do not know all this week will bring. Help me begin with gratitude rather than a demand to have everything controlled. Give me wisdom for commitments, room for interruptions, and courage for responsibilities I would rather avoid. Let me notice Your mercy in the people and moments before me. Amen.",
+      "reflection": "Renewed mercies are named in the midst of lament. The week can begin with trust without pretending that difficulties are absent.",
+      "practice": "Set one caring intention alongside your practical plans for the week."
+    },
+    {
+      "slug": "prayer-thanks-for-a-new-morning",
+      "title": "Thanks for a new morning",
+      "category": "Gratitude",
+      "topic": "gratitude",
+      "summary": "The psalm calls God's people to rejoice in His work.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 118,
+        "verse": 24,
+        "text": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
+        "ref": "Psalms 118:24"
+      },
+      "prayer": "Lord, thank You for the day opening before me. Help me receive it with attention instead of rushing past its gifts. Let me notice the people, resources, and opportunities I might assume will always be there. Turn gratitude into patient words and generous actions in the ordinary places I go. Amen.",
+      "reflection": "The psalm calls God's people to rejoice in His work. Gratitude can shape attention and conduct rather than remain only a feeling.",
+      "practice": "Name one gift before reaching for your usual morning task."
+    },
+    {
+      "slug": "prayer-thanks-for-people-who-help",
+      "title": "Thanks for people who help",
+      "category": "Gratitude",
+      "topic": "gratitude",
+      "summary": "Paul gives thanks when remembering others.",
+      "scripture": {
+        "book": "philippians",
+        "chapter": 1,
+        "verse": 3,
+        "text": "I thank my God upon every remembrance of you,",
+        "ref": "Philippians 1:3"
+      },
+      "prayer": "Father, thank You for the people whose care has supported me. Some have offered wise words, others practical help, and others a quiet presence. Keep me from treating their kindness as automatic. Help me thank them specifically, respect their limits, and become attentive to opportunities to care for them too. Amen.",
+      "reflection": "Paul gives thanks when remembering others. Remembering particular acts of care helps gratitude become personal and concrete.",
+      "practice": "Thank someone for a specific thing they did for you."
+    },
+    {
+      "slug": "prayer-gratitude-for-daily-food",
+      "title": "Gratitude for daily food",
+      "category": "Gratitude",
+      "topic": "gratitude",
+      "summary": "Daily bread names a shared human need.",
+      "scripture": {
+        "book": "matthew",
+        "chapter": 6,
+        "verse": 11,
+        "text": "Give us this day our daily bread.",
+        "ref": "Matthew 6:11"
+      },
+      "prayer": "Generous God, thank You for the food that sustains us today. Remember those facing uncertainty about their next meal. Help us use what we have without waste and share in practical ways where we can. Let our gratitude honor the labor of the many people who bring food to our table. Amen.",
+      "reflection": "Daily bread names a shared human need. Gratitude for provision can lead to attention to hunger and responsible use of resources.",
+      "practice": "Choose one way to reduce waste or support someone facing hunger."
+    },
+    {
+      "slug": "prayer-thanks-after-a-difficult-season",
+      "title": "Thanks after a difficult season",
+      "category": "Gratitude",
+      "topic": "gratitude",
+      "summary": "Psalm 126 remembers restoration with joy.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 126,
+        "verse": 3,
+        "text": "The LORD hath done great things for us; whereof we are glad.",
+        "ref": "Psalms 126:3"
+      },
+      "prayer": "Lord, as I look back, I see help I could not always recognize at the time. Thank You for people who stayed, for strength to continue, and for moments of relief. Let gratitude make room for what still hurts. Help me carry the lessons forward without pretending the season was easy. Amen.",
+      "reflection": "Psalm 126 remembers restoration with joy. Thanksgiving after hardship need not erase the wounds or questions that remain.",
+      "practice": "Record one source of support that helped you through difficulty."
+    },
+    {
+      "slug": "prayer-for-the-beauty-of-creation",
+      "title": "For the beauty of creation",
+      "category": "Gratitude",
+      "topic": "gratitude",
+      "summary": "Psalm 19 sees creation declaring God's glory.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 19,
+        "verse": 1,
+        "text": "The heavens declare the glory of God; and the firmament sheweth his handywork.",
+        "ref": "Psalms 19:1"
+      },
+      "prayer": "Creator God, slow my steps enough to notice the world beyond my tasks. Thank You for light, changing seasons, living things, and the places that refresh attention. Teach me to care for what I enjoy. Let wonder become responsibility in the way I use resources and share the earth with others. Amen.",
+      "reflection": "Psalm 19 sees creation declaring God's glory. Wonder can grow into care for the world rather than only appreciation of its beauty.",
+      "practice": "Spend a few attentive minutes outdoors or by a window."
+    },
+    {
+      "slug": "prayer-thanks-for-learning-something-new",
+      "title": "Thanks for learning something new",
+      "category": "Gratitude",
+      "topic": "gratitude",
+      "summary": "Proverbs receives wisdom as a gift.",
+      "scripture": {
+        "book": "proverbs",
+        "chapter": 2,
+        "verse": 6,
+        "text": "For the LORD giveth wisdom: out of his mouth cometh knowledge and understanding.",
+        "ref": "Proverbs 2:6"
+      },
+      "prayer": "God of wisdom, thank You for the chance to learn. I am grateful for teachers, patient explanations, and mistakes that have shown me a better way. Keep new knowledge from becoming pride. Help me use what I learn generously and remain willing to listen when someone else understands more than I do. Amen.",
+      "reflection": "Proverbs receives wisdom as a gift. Gratitude for learning encourages humility and responsible use of understanding.",
+      "practice": "Thank someone who taught you or share a useful skill kindly."
+    },
+    {
+      "slug": "prayer-gratitude-on-an-ordinary-day",
+      "title": "Gratitude on an ordinary day",
+      "category": "Gratitude",
+      "topic": "gratitude",
+      "summary": "Giving thanks in circumstances does not mean calling every event good.",
+      "scripture": {
+        "book": "1-thessalonians",
+        "chapter": 5,
+        "verse": 18,
+        "text": "In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
+        "ref": "1 Thessalonians 5:18"
+      },
+      "prayer": "Father, nothing remarkable may happen today, but much is still worth receiving with thanks. Help me notice clean water, a helpful conversation, a task completed, or a moment of rest. Keep me from waiting for extraordinary circumstances before I become grateful. Let ordinary gifts make me more considerate toward others. Amen.",
+      "reflection": "Giving thanks in circumstances does not mean calling every event good. It makes room to notice gifts without denying difficulty.",
+      "practice": "Write down three ordinary things you appreciated today."
+    },
+    {
+      "slug": "prayer-thanks-for-a-place-of-belonging",
+      "title": "Thanks for a place of belonging",
+      "category": "Gratitude",
+      "topic": "gratitude",
+      "summary": "Romans describes members belonging to one another.",
+      "scripture": {
+        "book": "romans",
+        "chapter": 12,
+        "verse": 5,
+        "text": "So we, being many, are one body in Christ, and every one members one of another.",
+        "ref": "Romans 12:5"
+      },
+      "prayer": "Lord, thank You for people among whom I can be known. Help me appreciate the work that makes a community welcoming. Show me who is still standing at its edges and how I can make room for them. Let belonging become a reason to serve rather than a boundary that excludes others. Amen.",
+      "reflection": "Romans describes members belonging to one another. Receiving community carries an invitation to contribute care and welcome.",
+      "practice": "Invite someone who may feel left out into a simple conversation."
+    },
+    {
+      "slug": "prayer-thanks-for-forgiveness",
+      "title": "Thanks for forgiveness",
+      "category": "Gratitude",
+      "topic": "gratitude",
+      "summary": "Confession in First John joins honesty with God's faithfulness.",
+      "scripture": {
+        "book": "1-john",
+        "chapter": 1,
+        "verse": 9,
+        "text": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.",
+        "ref": "1 John 1:9"
+      },
+      "prayer": "Merciful God, thank You that I can come honestly rather than hide behind an appearance of goodness. Help me receive forgiveness with humility and make amends where I have caused harm. Let gratitude change my conduct, soften my judgment of others, and strengthen my willingness to tell the truth. Amen.",
+      "reflection": "Confession in First John joins honesty with God's faithfulness. Receiving mercy can lead toward responsibility rather than avoidance of consequences.",
+      "practice": "Name one change that would make your apology practical."
+    },
+    {
+      "slug": "prayer-gratitude-before-sleep",
+      "title": "Gratitude before sleep",
+      "category": "Gratitude",
+      "topic": "gratitude",
+      "summary": "Psalm 92 pairs morning lovingkindness with nighttime faithfulness.",
+      "scripture": {
+        "book": "psalms",
+        "chapter": 92,
+        "verse": 2,
+        "text": "To shew forth thy lovingkindness in the morning, and thy faithfulness every night,",
+        "ref": "Psalms 92:2"
+      },
+      "prayer": "Father, before the day closes, help me remember a kindness I received and a moment worth keeping. Thank You for the care I noticed and the care I may have missed. Receive the unfinished parts of this day. Let gratitude quiet my attention without asking me to deny what was hard. Amen.",
+      "reflection": "Psalm 92 pairs morning lovingkindness with nighttime faithfulness. Evening thanksgiving can hold gratitude and unresolved difficulty together.",
+      "practice": "Recall one kindness from today and let it be enough for this moment."
     }
   ],
   "channelSongs": [

@@ -22,6 +22,7 @@ import { Nav } from './sections/Nav'
 const page = <K extends string>(load: () => Promise<Record<K, ComponentType<{ slug?: string }>>>, name: K) =>
   lazy(() => load().then((m) => ({ default: m[name] })))
 
+const PrayerReviewPage = page(() => import('./pages/PrayerReviewPage'), 'PrayerReviewPage')
 const PrayersPage = page(() => import('./pages/PrayerPages'), 'PrayersPage')
 const PrayerPage = page(() => import('./pages/PrayerPages'), 'PrayerPage')
 const ChannelSongPage = page(() => import('./pages/ChannelSongPage'), 'ChannelSongPage')
@@ -70,7 +71,9 @@ type Route = {
 
 const routes: Route[] = [
   { path: '/', title: brand.name, render: () => <Home /> },
+  { path: '/prayer-review', title: 'Prayer request review', render: () => <PrayerReviewPage /> },
   { path: '/prayers', title: 'Christian prayers', render: () => <PrayersPage /> },
+  { path: '/prayers/topic/:topic', title: 'Prayers by topic', render: p => <PrayersPage key={p.topic} slug={p.topic} /> },
   { path: '/prayers/:slug', title: p => discover.prayers.find(x => x.slug === p.slug)?.title ?? null, render: p => <PrayerPage key={p.slug} slug={p.slug} /> },
   { path: '/privacy', title: 'Privacy policy', render: () => <PolicyPage slug="privacy" /> },
   { path: '/terms', title: 'Terms of use', render: () => <PolicyPage slug="terms" /> },
@@ -143,7 +146,7 @@ export function App() {
     canonical.href = `https://${brand.domain}${path.startsWith('/read/') ? path.replace('/read/', '/bible/') : path}`
     let robots = document.head.querySelector<HTMLMetaElement>('meta[name=robots]')
     if (!robots) { robots = document.createElement('meta'); robots.name = 'robots'; document.head.appendChild(robots) }
-    robots.content = !hit || path === '/account' ? 'noindex,follow' : 'index,follow'
+    robots.content = !hit || path === '/account' || path === '/prayer-review' ? 'noindex,follow' : 'index,follow'
   }, [title, path])
 
   // On navigation: jump to the hash target (after the page renders) or the

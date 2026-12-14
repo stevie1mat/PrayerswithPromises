@@ -38,7 +38,7 @@ const paragraphs=values=>values.map(p).join('')
 const safeJson=v=>JSON.stringify(v).replace(/</g,'\\u003c')
 const template=readFileSync('dist/client/index.html','utf8')
 const renderer = await createServer({ configFile: false, server: { middlewareMode: true, hmr: false, ws: false, watch: null }, optimizeDeps: { noDiscovery: true }, appType: 'custom', esbuild: { jsx: 'automatic' } })
-let renderSearchGuide, homeMarkup, renderSongLanguage, renderArchiveSong, renderChannelSongs, renderChannelCompanion, renderPolicy, renderAbout
+let renderPrayers, renderPrayer, footerMarkup, renderSongs, renderSearchGuide, homeMarkup, renderSongLanguage, renderArchiveSong, renderChannelSongs, renderChannelCompanion, renderPolicy, renderAbout
 try {
  const rendered = await renderer.ssrLoadModule('/scripts/render-home.tsx')
  renderSearchGuide = rendered.renderSearchGuide
@@ -47,6 +47,10 @@ try {
  renderArchiveSong = rendered.renderArchiveSong
  renderPolicy = rendered.renderPolicy
  renderAbout = rendered.renderAbout
+ renderPrayers = rendered.renderPrayers
+ renderPrayer = rendered.renderPrayer
+ footerMarkup = rendered.renderFooter()
+ renderSongs = rendered.renderSongs
  renderChannelSongs = rendered.renderChannelSongs
  renderChannelCompanion = rendered.renderChannelCompanion
  homeMarkup = renderHome()
@@ -56,7 +60,7 @@ try {
 const publisher={ '@type':'Organization','@id':origin+'/#publisher',name:'Prayers With Promises',url:origin+'/',sameAs:[content.brand.youtube] }
 const website={ '@type':'WebSite','@id':origin+'/#website',name:site.name,alternateName:'prayerswithpromises.com',url:origin+'/',publisher:{'@id':publisher['@id']},inLanguage:'en' }
 const routes=new Map()
-const pageTitle=title=>title.includes(site.name)?title:`${title} | ${site.name}`
+const pageTitle=(title,path='')=>(/^\/songs\/.+/.test(path)||title.includes(site.name))?title:`${title} | ${site.name}`
 function add(path,title,description,body,{type='website',noindex=false,canonical=path,video,fullMarkup,inLanguage,channelVideos=[]}={}){
  const guide=searchGuides.find(x=>x.path===path)
  if(guide){title=guide.title;description=guide.description;body+=renderSearchGuide(path);type='article'}
@@ -68,9 +72,9 @@ function add(path,title,description,body,{type='website',noindex=false,canonical
  for(const v of channelVideos)graph.push({'@type':'VideoObject',name:v.youtubeTitle,description:`${v.title} on the Prayers With Promises YouTube channel.`,uploadDate:v.publishDate,duration:`PT${v.lengthSeconds}S`,thumbnailUrl:`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,embedUrl:`https://www.youtube.com/embed/${v.id}`,url:`https://www.youtube.com/watch?v=${v.id}`,publisher:{'@id':publisher['@id']}})
  if(type==='article')graph.push({'@type':inLanguage?'CreativeWork':'Article',headline:title,description,mainEntityOfPage:origin+canonical,...(guide?{image:origin+guide.image}:{}),publisher:{'@id':publisher['@id']},...(inLanguage?{inLanguage}:{author:{'@id':publisher['@id']}})})
  if(video)graph.push({'@type':'VideoObject',name:video.title,description:video.summary,uploadDate:video.uploadDate,duration:video.duration,thumbnailUrl:video.thumbnailUrl,embedUrl:`https://www.youtube.com/embed/${video.videoId}`,url:`https://www.youtube.com/watch?v=${video.videoId}`,publisher:{'@id':publisher['@id']}})
- let html=template.replace(/<title>[\s\S]*?<\/title>/,`<title>${e(pageTitle(title))}</title>`)
+ let html=template.replace(/<title>[\s\S]*?<\/title>/,`<title>${e(pageTitle(title,path))}</title>`)
  for(const key of ['description','og:description','twitter:description'])html=html.replace(new RegExp(`<meta\\s+(?:name|property)="${key}"\\s+content="[^"]*"\\s*\\/?>(?:\\s*)`),`<meta ${key.startsWith('og:')?'property':'name'}="${key}" content="${e(description)}" />\n`)
- for(const key of ['og:title','twitter:title'])html=html.replace(new RegExp(`<meta\\s+(?:name|property)="${key}"\\s+content="[^"]*"\\s*\\/?>`),`<meta ${key==='og:title'?'property':'name'}="${key}" content="${e(pageTitle(title))}" />`)
+ for(const key of ['og:title','twitter:title'])html=html.replace(new RegExp(`<meta\\s+(?:name|property)="${key}"\\s+content="[^"]*"\\s*\\/?>`),`<meta ${key==='og:title'?'property':'name'}="${key}" content="${e(pageTitle(title,path))}" />`)
  html=html.replace(/<meta name="robots"[^>]*>/,`<meta name="robots" content="${noindex?'noindex,follow':'index,follow'}" />`)
  html=html.replace(/<link rel="canonical"[^>]*>/,`<link rel="canonical" href="${e(origin+canonical)}" />`)
  html=html.replace(/<meta property="og:url"[^>]*>/,`<meta property="og:url" content="${e(origin+canonical)}" />`).replace(/<meta property="og:type"[^>]*>/,`<meta property="og:type" content="${type}" />`)
@@ -79,7 +83,7 @@ function add(path,title,description,body,{type='website',noindex=false,canonical
  }
  html=html.replaceAll(site.origin,origin)
  html=html.replace(/<script type="application\/ld\+json" id="publisher-schema">[\s\S]*?<\/script>/,`<script type="application/ld+json" id="publisher-schema">${safeJson({'@context':'https://schema.org','@graph':[publisher,website]})}</script><script type="application/ld+json" data-page="schema">${safeJson({'@context':'https://schema.org','@graph':graph.slice(2)})}</script>`)
- const markup=`<header class="border-b border-line bg-paper"><nav aria-label="Main" class="mx-auto flex max-w-[1140px] flex-wrap items-center gap-5 px-5 py-6"><a href="/" class="font-display text-[21px] font-medium text-ink">${e(site.name)}</a>${[['/prayers','Prayers'],['/songs','Songs'],['/bible','Bible'],['/quizzes','Quizzes'],['/kids','Kids'],['/about','About']].map(([href,label])=>link(href,label)).join(' ')}</nav></header><main id="main" class="mx-auto max-w-[1140px] px-5 py-14 sm:px-8"><p class="text-[12px] uppercase tracking-[0.14em] text-gold-ink">Prayers With Promises</p><h1 class="mt-3 font-display text-[44px] font-medium leading-[1.1] text-ink">${e(title)}</h1>${p(description)}${body}</main><footer class="border-t border-line px-5 py-10 text-center text-[14px] text-muted">${link(content.brand.youtube,'Prayers With Promises on YouTube')} · ${link('/read','Bible Reader')} · ${link('/about','Sources and privacy')}</footer>`
+ const markup=`<header class="border-b border-line bg-paper"><nav aria-label="Main" class="mx-auto flex max-w-[1140px] flex-wrap items-center gap-5 px-5 py-6"><a href="/" class="font-display text-[21px] font-medium text-ink">${e(site.name)}</a>${[['/prayers','Prayers'],['/songs','Songs'],['/bible','Bible'],['/quizzes','Quizzes'],['/kids','Kids'],['/about','About']].map(([href,label])=>link(href,label)).join(' ')}</nav></header><main id="main" class="mx-auto max-w-[1140px] px-5 py-14 sm:px-8"><p class="text-[12px] uppercase tracking-[0.14em] text-gold-ink">Prayers With Promises</p><h1 class="mt-3 font-display text-[44px] font-medium leading-[1.1] text-ink">${e(title)}</h1>${p(description)}${body}</main>${footerMarkup}`
  html=html.replace('<div id="root"></div>',`<div id="root">${fullMarkup || (path==='/'?homeMarkup:markup)}</div>`)
  const out=path==='/'?'dist/client/index.html':`dist/client${decodeURIComponent(path)}.html`
  mkdirSync(dirname(out),{recursive:true});writeFileSync(out,html)
@@ -87,14 +91,17 @@ function add(path,title,description,body,{type='website',noindex=false,canonical
 }
 add('/','Prayers With Promises — Prayers, Songs & Bible',content.brand.description,'')
 
-add('/prayers','Christian prayers for everyday life','Complete original prayers with Scripture, reflection and practical steps. No account or email required.',list(prayers.map(x=>({title:x.title,href:'/prayers/'+x.slug}))))
-for(const x of prayers)add('/prayers/'+x.slug,x.title,x.summary,h('Pray')+p(x.prayer)+h('Scripture to reflect on')+p(x.scripture.text)+link(`/bible/${x.scripture.book}/${x.scripture.chapter}#v${x.scripture.verse}`,x.scripture.ref+' · KJV')+p(x.reflection)+h('One small step')+p(x.practice)+h('More prayers')+list(prayers.filter(y=>y!==x).slice(0,4).map(y=>({title:y.title,href:'/prayers/'+y.slug}))),{type:'article'})
+add('/prayers','Christian prayers by topic for everyday life','Find Christian prayers for strength, healing, protection, peace, family, relationships, work, hope and gratitude. Share a prayer request without an account.','',{fullMarkup:renderPrayers()})
+for(const topic of read('src/prayerTopics.json'))add('/prayers/topic/'+topic.slug,'Prayers for '+topic.title.toLowerCase(),`${topic.description} Read ${prayers.filter(p=>p.topic===topic.slug).length} original prayers with KJV Scripture, reflections and practical steps.`,'',{fullMarkup:renderPrayers(topic.slug)})
+for(const x of prayers)add('/prayers/'+x.slug,x.title,x.summary,'',{type:'article',fullMarkup:renderPrayer(x.slug)})
+add('/prayer-review','Prayer request review','Private moderation of community prayer requests.',p('Moderator access is required. No prayer requests are included in this page.'),{noindex:true})
+
 const channelLinks=read('src/channel-song-links.json').entries
 add('/songs/channel','Christian songs from the Prayers With Promises YouTube channel','Watch Malayalam, Hindi and English Christian songs from Prayers With Promises, with full recordings, short clips and links to available lyrics.','',{fullMarkup:renderChannelSongs()})
-add('/songs','Malayalam, English and Hindi Christian songs','Browse Malayalam, English and Hindi Christian song lyrics, watch channel companions and read public-domain hymns. Free without login.',h('Christian songs by language')+list(['malayalam','english','hindi'].map(language=>({title:language[0].toUpperCase()+language.slice(1)+' Christian songs',href:'/songs/'+language})))+h('From our channel')+link('/songs/channel','All songs from our YouTube channel')+list(channelSongs.map(x=>({title:x.title,href:'/songs/'+x.slug})))+h('Public-domain hymns')+list(content.songs.map(x=>({title:x.title,href:'/songs/'+x.slug}))))
+add('/songs','Christian songs by language: Malayalam, English & Hindi','Choose Malayalam, English or Hindi Christian songs. Browse by title or first line and read song lyrics, verses and choruses freely without login.','',{fullMarkup:renderSongs()})
 for(const x of channelSongs)add('/songs/'+x.slug,x.title+' — Malayalam Christian song',x.summary,p(x.nativeTitle)+h('Watch the lyric video')+p('Load the video player in the interactive page, or watch directly on YouTube. The Scripture reflection below is available in full.')+link(`https://www.youtube.com/watch?v=${x.videoId}`,'Watch '+x.title+' on Prayers With Promises')+h('Read, listen, reflect')+p(x.reflection)+link(`/bible/${x.book}/${x.chapter}`,`Read ${x.book} ${x.chapter}`)+p('This is original companion reflection, not a claim about the songwriter’s intended meaning. Lyrics and recordings remain with their respective rights holders. No recording downloads are provided.')+h('Continue with a prayer')+link('/prayers/'+x.prayerSlug,prayers.find(p=>p.slug===x.prayerSlug).title),{type:'article',fullMarkup:renderChannelCompanion(x.slug),channelVideos:channelLinks.filter(v=>v.href==='/songs/'+x.slug)})
 for(const x of content.songs)add('/songs/'+x.slug,x.title+' — hymn lyrics and story',`Read ${x.title} by ${x.author}, with complete hymn words, the story behind the hymn and a Bible passage.`,p(`${x.author} · ${x.year}`)+x.verses.map(v=>p(v.replaceAll('\n',' '))+(x.refrain?p(x.refrain):'')).join('')+h('The story behind the hymn')+paragraphs(Array.isArray(x.story)?x.story:[x.story])+link(x.scripture.href,x.scripture.ref),{type:'article'})
-const { songLanguages, songPageSize, songHref, catalogHref } = await importTs('src/songCatalog.ts')
+const { songLanguages, songPageSize, songHref, catalogHref, songSeoTitle } = await importTs('src/songCatalog.ts')
 const songCatalog=Object.fromEntries(Object.keys(songLanguages).map(language=>[language,read(`public/song-library/${language}/index.json`).map(x=>read(`public/song-library/${language}/${x.slug}.json`))]))
 for(const [language,records] of Object.entries(songCatalog)) {
  const info=songLanguages[language]
@@ -104,7 +111,7 @@ for(const [language,records] of Object.entries(songCatalog)) {
  }
  for(const [i,song] of records.entries()) {
   const related=items.slice(Math.max(0,i-2),i+4).filter(x=>x.slug!==song.slug).slice(0,4)
-  add(songHref(song),song.title+' — '+info.name+' Christian song'+(song.channelOnly?' video':' lyrics'),song.channelOnly?`Watch ${song.title} on Prayers With Promises and explore more ${info.name} Christian songs.`:`Read ${song.title} lyrics in ${info.name}, with available verses and choruses. Free on Prayers With Promises.`,'',{type:'article',fullMarkup:renderArchiveSong(song,related),inLanguage:song.script,channelVideos:song.channelVideos||[]})
+  add(songHref(song),songSeoTitle(song),song.channelOnly?`Watch ${song.title} on Prayers With Promises and explore more ${info.name} Christian songs.`:`Read ${song.title} lyrics in ${info.name}, with available verses and choruses. Free on Prayers With Promises.`,'',{type:'article',fullMarkup:renderArchiveSong(song,related),inLanguage:song.script,channelVideos:song.channelVideos||[]})
  }
 }
 add('/quizzes','Bible quizzes with answers and Scripture references','Free Bible quizzes for adults, families and children, including book-by-book quizzes from our original archive. Play without signup and explore the Bible reference behind every answer.',list([...content.quizzes,...impQ].map(x=>({title:x.title,href:'/quizzes/'+x.slug}))))

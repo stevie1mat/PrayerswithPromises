@@ -5,6 +5,7 @@ import { getCookie } from 'hono/cookie'
    a small per-isolate rate limiter and response headers. */
 
 export type Env = {
+  PRAYER_MODERATOR_TOKEN?: string
   ASSETS: Fetcher
   DB?: D1Database
   GOOGLE_CLIENT_ID?: string

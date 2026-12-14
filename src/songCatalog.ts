@@ -11,3 +11,8 @@ export type ArchiveSong = { slug: string; title: string; language: SongLanguage;
 export type ArchiveSongMeta = Omit<ArchiveSong,'verses'|'romanized'|'videoUrl'|'related'|'channelVideos'>
 export const songHref = (song: Pick<ArchiveSong,'language'|'slug'>) => `/songs/${song.language}/${song.slug}`
 export const catalogHref = (language: SongLanguage, page = 1) => `/songs/${language}${page > 1 ? `/page/${page}` : ''}`
+
+// Keep complete song names; omit the brand suffix on individual song metadata.
+export function songSeoTitle(song: Pick<ArchiveSong, 'title' | 'language' | 'channelOnly'>) {
+  return `${song.title} — ${songLanguages[song.language].name} ${song.channelOnly ? 'song video' : 'lyrics'}`
+}

@@ -32,3 +32,12 @@ export const renderAbout = () => shell(<AboutPage />)
 
 import { SearchGuide } from '../src/components/SearchGuide'
 export const renderSearchGuide = (path: string) => renderToString(<SearchGuide path={path} />)
+
+import { SongsPage } from '../src/pages/SongsPage'
+export const renderSongs = () => shell(<SongsPage />)
+
+export const renderFooter = () => renderToString(<Footer />)
+
+import { PrayersPage, PrayerPage } from '../src/pages/PrayerPages'
+export const renderPrayers = (topicSlug?: string) => shell(<PrayersPage slug={topicSlug} />)
+export const renderPrayer = (slug: string) => shell(<PrayerPage slug={slug} />)

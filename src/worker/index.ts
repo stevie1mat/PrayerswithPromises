@@ -1,3 +1,4 @@
+import { listPrayerRequests, submitPrayerRequest, withdrawPrayerRequest, reviewPrayerRequests, cleanPrayerRequests } from './prayer-requests'
 import { Hono } from 'hono'
 import site from '../site.json'
 import { canonicalRedirect } from './canonical'
@@ -26,7 +27,7 @@ app.use('*', async (c, next) => {
   c.header('X-Frame-Options', 'DENY')
   c.header('Permissions-Policy', 'camera=(), microphone=(), geolocation=()')
   if (c.req.path.startsWith('/api/')) noStore(c)
-  if (c.req.path === '/account') {
+  if (c.req.path === '/account' || c.req.path === '/prayer-review') {
     noStore(c)
     c.header('X-Robots-Tag', 'noindex, nofollow')
     c.header('Referrer-Policy', 'no-referrer')
@@ -86,6 +87,11 @@ function requireCsrf(c: Parameters<typeof noStore>[0]) {
   return null
 }
 
+app.get('/api/prayer-requests', listPrayerRequests)
+app.post('/api/prayer-requests', submitPrayerRequest)
+app.post('/api/prayer-requests/withdraw', withdrawPrayerRequest)
+app.post('/api/prayer-requests/review', reviewPrayerRequests)
+
 app.get('/api/health', (c) => c.json({ ok: true }))
 
 app.get('/api/auth/session', (c) => sessionInfo(c))
@@ -142,7 +148,15 @@ app.post('/api/account/merge', async (c) => {
 
 app.all('/api/*', (c) => c.json({ error: 'Not found' }, 404))
 
-app.all('*', (c) => c.env.ASSETS.fetch(c.req.raw))
+app.all('*', (c) => {
+  // Vite serves the source entry at /; detail HTML exists only after a build.
+  if (import.meta.env.DEV && (c.req.path === '/prayers' || c.req.path.startsWith('/prayers/') || c.req.path === '/prayer-review')) {
+    const entry = new URL(c.req.url)
+    entry.pathname = '/'
+    return c.env.ASSETS.fetch(new Request(entry, c.req.raw))
+  }
+  return c.env.ASSETS.fetch(c.req.raw)
+})
 
 app.onError((error, c) => {
   console.error('worker error', error)
@@ -152,6 +166,6 @@ app.onError((error, c) => {
 
 export default Object.assign(app, {
   async scheduled(_event: ScheduledController, env: Env): Promise<void> {
-    await deliverRegistrationNotifications(env)
+    await Promise.all([deliverRegistrationNotifications(env), env.DB ? cleanPrayerRequests(env.DB) : Promise.resolve()])
   },
 })

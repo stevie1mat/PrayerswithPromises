@@ -416,3 +416,18 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Prayer requests move downward; focus/hover holds text still for reading. */
+.prayer-wall-viewport { max-height: 570px; overflow-y: auto; border-radius: 12px; }
+.prayer-wall-group { display: grid; gap: 14px; padding-bottom: 14px; }
+.prayer-wall-moving { height: 570px; overflow: hidden; }
+.prayer-wall-moving .prayer-wall-track { animation: prayer-wall-down var(--prayer-wall-duration, 80s) linear infinite; }
+.prayer-wall-viewport:hover .prayer-wall-track,
+.prayer-wall-viewport:focus-within .prayer-wall-track { animation-play-state: paused; }
+.prayer-wall-viewport:focus-visible { outline: 2px solid var(--color-flame-strong); outline-offset: 4px; }
+@keyframes prayer-wall-down { from { transform: translateY(-50%); } to { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  .prayer-wall-moving { overflow-y: auto; }
+  .prayer-wall-moving .prayer-wall-track { animation: none; transform: none; }
+  .prayer-wall-group[aria-hidden="true"] { display: none; }
+}

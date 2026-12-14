@@ -23,3 +23,6 @@ EMAIL_FROM="Prayers With Promises <noreply@auth.prayerswithpromises.com>"
 
 # Incoming webhook for new-registration alerts; keep the real URL secret.
 SLACK_REGISTRATION_WEBHOOK_URL=""
+
+# Optional community prayer wall: random moderator key, at least 32 characters.
+PRAYER_MODERATOR_TOKEN=
