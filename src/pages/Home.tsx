@@ -1,10 +1,12 @@
 import { ArrowRight, ArrowUpRight, BookOpen, Check, Feather, Music4, Play, Shield, Smile, Sun, Trophy } from 'lucide-react'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
+import { SHORTS_CHANNEL_URL, type ChannelShort } from '../lib/channel-shorts'
+import { matchShortPromise, shortPrayerText } from '../lib/short-promise'
 import { Button } from '../components/Button'
 import { Container } from '../components/Container'
 import { Reveal } from '../components/Reveal'
 import { Scaled } from '../components/Scaled'
-import { images, promiseVideo, quizzes, stories, todayPromise, verseOfDay } from '../content'
+import { images, quizzes, stories, todayPromise, verseOfDay } from '../content'
 import discover from '../discover.json'
 import { cx } from '../lib/cx'
 import { usePageMeta } from '../lib/meta'
@@ -24,7 +26,7 @@ function HeroCards(){
  </div>
 }
 function Hero(){return <section className="relative overflow-hidden" aria-labelledby="hero-title"><Container className="grid grid-cols-1 items-center gap-14 pb-16 pt-8 lg:grid-cols-[1fr_540px] lg:gap-10 lg:pb-20 lg:pt-[106px]"><div className="max-w-[560px]"><h1 id="hero-title" className="font-display text-[46px] leading-[1.08] tracking-[-0.03em] text-ink sm:text-[58px] lg:text-[62px]"><span className="block font-light">Prayers With</span><span className="block font-medium">Promises.</span></h1><p className="mt-7 max-w-[490px] text-[17px] leading-[1.6] text-muted">A quiet place for Christian prayers, Malayalam devotional songs, and the Bible. Continue from our YouTube channel into a moment of Scripture, reflection, or learning together.</p><div className="mt-9 flex flex-wrap gap-3.5"><Button href="/prayers" size="lg" arrow>Find a prayer</Button><Button href="/songs" size="lg" variant="outline">Explore songs</Button></div><p className="mt-6 flex items-center gap-2 text-[14px] text-ink"><Check className="size-4 text-flame-ink" /><span className="text-muted">Complete content. No login, email or payment required.</span></p></div><div className="mx-auto w-full max-w-[540px]"><Scaled width={540} height={430}><HeroCards /></Scaled></div></Container></section>}
-function PromiseVideo({video}:{video:{id:string;title:string;date:string;isToday:boolean}}){
+function PromiseVideo({video,stale}:{video:ChannelShort;stale:boolean}){
  const [loaded,setLoaded]=useState(false)
  return <div className="mx-auto w-full max-w-[248px]">
    {loaded
@@ -33,13 +35,32 @@ function PromiseVideo({video}:{video:{id:string;title:string;date:string;isToday
         <img src={`https://i.ytimg.com/vi/${video.id}/oardefault.jpg`} alt={`${video.title} — short prayer video`} width={720} height={1280} loading="lazy" className="size-full object-cover" />
         <span className="absolute inset-0 grid place-items-center bg-ink/10 transition-colors group-hover:bg-ink/20"><span className="grid size-16 place-items-center rounded-full bg-flame-strong text-white shadow-glow"><Play className="ml-0.5 size-7" aria-hidden /></span></span>
       </button>}
-   <p className="mt-4 text-[12px] font-medium uppercase tracking-[0.14em] text-gold-ink">{video.isToday?'Prayer short for today':'Latest prayer short'} · {video.date.slice(8)}/{video.date.slice(5,7)}</p>
-   <p className="mt-1.5 text-[13.5px] leading-snug text-muted">{video.title}</p>
+   <p className="mt-4 text-[12px] font-medium uppercase tracking-[0.14em] text-gold-ink">{stale?'Recent Short from our channel':'Latest Short from our channel'} · <time dateTime={video.publishedAt}>{new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(video.publishedAt))}</time></p>
+   <p className="mt-1.5 text-[13.5px] leading-snug text-muted">{video.title}</p><a href={`https://www.youtube.com/shorts/${video.id}`} className="mt-3 inline-block text-[13px] text-flame-ink">Watch on YouTube →</a>{stale&&<p className="mt-2 text-[12px] text-muted">The latest update is temporarily unavailable.</p>}
  </div>
 }
 function PromiseOfDay(){
- const {promise,index,total,date}=todayPromise()
- const video=promiseVideo()
+ const {promise:calendarPromise,date}=todayPromise()
+ const [short,setShort]=useState<{video:ChannelShort|null;stale:boolean}|null>(null)
+ const video=short?.video
+ const promise=video?matchShortPromise(video):calendarPromise
+ const prayer=video?shortPrayerText(video.description):null
+ useEffect(()=>{
+  let active=true
+  const controller=new AbortController()
+  const refresh=async()=>{
+   try{
+    const response=await fetch('/api/channel/latest-short',{signal:controller.signal})
+    if(!response.ok)throw new Error('Channel update unavailable')
+    const data=await response.json() as {video:ChannelShort|null;stale:boolean}
+    if(data.video&&(typeof data.video.description!=='string'||!/^[\w-]{11}$/.test(data.video.id)||!Number.isFinite(Date.parse(data.video.publishedAt))))throw new Error('Invalid video metadata')
+    if(active)setShort(data)
+   }catch{if(active)setShort(previous=>previous?{...previous,stale:true}:{video:null,stale:true})}
+  }
+  void refresh()
+  const interval=setInterval(()=>void refresh(),5*60_000)
+  return ()=>{active=false;controller.abort();clearInterval(interval)}
+ },[])
  return <section aria-labelledby="promise-title" className="pb-4">
   <Container>
    <Reveal>
@@ -47,18 +68,18 @@ function PromiseOfDay(){
      <div className="grid-dots pointer-events-none absolute inset-0 opacity-60 [mask-image:radial-gradient(70%_70%_at_85%_15%,black,transparent)]" />
      <div className="relative grid gap-10 lg:grid-cols-[1fr_248px] lg:gap-14">
       <div>
-       <h2 id="promise-title" className="font-display text-[12px] font-medium uppercase tracking-[0.16em] text-gold-ink">Promise for today</h2>
-       <p className="mt-2 text-[13px] text-muted">{date} · Promise {index+1} of {total}</p>
-       <h3 className="mt-5 text-balance font-display text-[26px] font-medium leading-[1.15] tracking-[-0.02em] text-ink sm:text-[32px]">{promise.theme}</h3>
-       <p className="reading-sm mt-4 text-[15px] italic text-flame-ink">{promise.prayer}</p>
-       <blockquote className="reading-sm mt-6 max-w-[620px] text-[22px] leading-[1.55] text-ink sm:text-[26px] lg:text-[28px]">“{promise.text}”</blockquote>
-       <p className="mt-6 max-w-[470px] text-[15px] leading-[1.72] text-muted">Start with the prayer above. Say it slowly, in your own words. Then read the verse and let it answer the prayer. When you are ready, watch the short film. It prays this same promise.</p>
+       <h2 id="promise-title" className="font-display text-[12px] font-medium uppercase tracking-[0.16em] text-gold-ink">{video?"Prayer and Scripture from our channel":'Promise for today'}</h2>
+       <p className="mt-2 text-[13px] text-muted">{date}{video?' · From Prayers With Promises':''}</p>
+       <h3 className="mt-5 text-balance font-display text-[26px] font-medium leading-[1.15] tracking-[-0.02em] text-ink sm:text-[32px]">{video?video.title.replace(/\s*\|.*$/,''):promise?.theme}</h3>
+       <p className="reading-sm mt-4 whitespace-pre-line text-[15px] italic leading-relaxed text-flame-ink">{prayer||promise?.prayer}</p>
+       {promise&&<><p className="mt-6 text-[12px] uppercase tracking-[0.1em] text-gold-ink">Scripture for this prayer · KJV</p><blockquote className="reading-sm mt-3 max-w-[620px] text-[22px] leading-[1.55] text-ink sm:text-[26px] lg:text-[28px]">“{promise.text}”</blockquote></>}
+       <p className="mt-6 max-w-[470px] text-[15px] leading-[1.72] text-muted">{video?(prayer?'Pray along with this Short from our channel. The prayer above comes from its published description.':'Pray along with this Short from our channel.'):'Read this promise and take a moment to pray.'}{video&&promise?' The Scripture shown supports this prayer’s theme.':''}</p>
        <div className="mt-5 flex flex-wrap items-center gap-4">
-        <Link href={promise.href} className="font-display text-[13px] text-muted hover:text-flame-ink">{promise.ref} · KJV</Link>
-        <Button href={promise.href} size="md" arrow>Read the verse in context</Button>
+        {promise&&<><Link href={promise.href} className="font-display text-[13px] text-muted hover:text-flame-ink">{promise.ref} · KJV</Link>
+        <Button href={promise.href} size="md" arrow>Read the verse in context</Button></>}
        </div>
       </div>
-      {video ? <div className="lg:border-l lg:border-flame-tint lg:pl-10"><PromiseVideo video={video} /></div> : null}
+      <aside aria-label="Latest Short from Prayers With Promises" className="lg:border-l lg:border-flame-tint lg:pl-10">{short?.video?<PromiseVideo key={short.video.id} video={short.video} stale={short.stale}/>:<div className="rounded-[18px] border border-flame-tint p-5"><h3 className="font-display text-[19px] text-ink">From our YouTube channel</h3><p role="status" className="mt-3 text-[14px] text-muted">{short?'Watch the newest Shorts on Prayers With Promises.':'Checking our latest Short…'}</p><a href={SHORTS_CHANNEL_URL} className="mt-4 inline-block text-[13px] text-flame-ink">Browse our Shorts →</a></div>}</aside>
      </div>
     </div>
    </Reveal>

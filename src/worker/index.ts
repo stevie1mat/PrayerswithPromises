@@ -1,6 +1,7 @@
 import { listPrayerRequests, submitPrayerRequest, withdrawPrayerRequest, reviewPrayerRequests, cleanPrayerRequests } from './prayer-requests'
 import { Hono } from 'hono'
 import site from '../site.json'
+import { latestChannelShort } from './channel-shorts'
 import { canonicalRedirect } from './canonical'
 
 import { accountsConfigured, currentUser, googleCallback, logout, sessionInfo, startGoogle } from './auth'
@@ -91,6 +92,8 @@ app.get('/api/prayer-requests', listPrayerRequests)
 app.post('/api/prayer-requests', submitPrayerRequest)
 app.post('/api/prayer-requests/withdraw', withdrawPrayerRequest)
 app.post('/api/prayer-requests/review', reviewPrayerRequests)
+
+app.get('/api/channel/latest-short', async (c) => c.json(await latestChannelShort()))
 
 app.get('/api/health', (c) => c.json({ ok: true }))
 

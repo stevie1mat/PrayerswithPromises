@@ -1,6 +1,5 @@
 import site from './site.json'
 import promiseData from './promises.json'
-import videoData from './promise-videos.json'
 
 /*
   Every word on the site lives here: the brand, the navigation, the verse of
@@ -212,24 +211,6 @@ export function todayPromise(date = new Date()) {
   const day = Math.floor((Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()) - start) / 86_400_000)
   const index = (day - 1) % promises.length
   return { promise: promises[index], index, total: promises.length, date: dateLabel(date) }
-}
-
-export type PromiseVideo = { id: string; title: string; date: string; isToday: boolean }
-
-/** Short prayer films, keyed by their publish date (UTC). */
-const promiseVideos: Record<string, { id: string; title: string }> = videoData
-
-/**
-  The short prayer for a date. Before a new film is published, the most recent
-  one stays here, so the section always has a video and picks up each new film
-  on its own date. Update src/promise-videos.json when a film goes public.
-*/
-export function promiseVideo(date = new Date()): PromiseVideo | null {
-  const today = new Date(Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate())).toISOString().slice(0, 10)
-  const dates = Object.keys(promiseVideos).sort()
-  const day = promiseVideos[today] ? today : dates.filter((d) => d < today).pop()
-  if (!day) return null
-  return { ...promiseVideos[day], date: day, isToday: day === today }
 }
 
 export const startHere = [
