@@ -577,5 +577,16 @@
       "url": "https://worshiptape.com/lyrics/yeshu-kitna-adbhut-hai-tu",
       "review": "Corroborated wording; surrounding source punctuation retained"
     }
+  },
+  {
+    "path": "/songs/hindi/ik-aag-har-dil-mein-jalana-hai",
+    "field": "verses",
+    "before": "संसार की आशा भरी, नज़्ारें हम ही पर है",
+    "after": "संसार की आशा भरी, नज़रें हम ही पर हैं",
+    "source": {
+      "archivePath": "/songs/hindi/ek-aag-har-dil-mai",
+      "url": "https://www.yeshukegeet.com/ek-aag-har-dil-mai",
+      "review": "Matches intact supplied duplicate and public reference; removes malformed vowel/virama sequence and restores plural agreement."
+    }
   }
 ]

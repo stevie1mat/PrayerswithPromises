@@ -23,7 +23,9 @@ for(const language of ['hindi','malayalam','english']) {
 for(const fix of read('src/song-encoding-corrections.json')) {
  const song=read(`public/song-library/${fix.path.split('/').slice(2).join('/')}.json`)
  assert.equal(song.script,'hi')
- assert.deepEqual(song.verses,cleanVerses(fix.verses))
+ const expected=cleanVerses(fix.verses)
+ for(const repair of read('src/song-line-corrections.json').filter(item=>item.path===fix.path&&item.field==='verses'))for(const verse of expected)verse.lines=verse.lines.map(line=>line===repair.before?repair.after:line)
+ assert.deepEqual(song.verses,expected,'Font recovery plus reviewed word repairs must survive builds')
  if(fix.romanized)assert.deepEqual(song.romanized,fix.romanized,'Readable supplied Romanization must not be font-converted')
 }
 for(const fix of read('src/song-line-corrections.json')) {
@@ -37,4 +39,4 @@ for(const item of read('src/song-resource-notes.json')) {
  if(item.readingNote)for(const text of item.readingNote.paragraphs)assert(html.includes(escape(text)))
  for(const resource of item.resources||[])assert(html.includes(escape(resource.url)))
 }
-console.log(`Readability verified for ${count} archive entries: encoding/debris scan, corrected HTML, catalog metadata, 122 font recoveries and 55 word repairs. This is not a complete linguistic accuracy review.`)
+console.log(`Readability verified for ${count} archive entries: encoding/debris scan, corrected HTML, catalog metadata, 122 font recoveries and ${read('src/song-line-corrections.json').length} word repairs. This is not a complete linguistic accuracy review.`)

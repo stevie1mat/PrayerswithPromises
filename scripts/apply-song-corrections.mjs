@@ -1,8 +1,9 @@
 // Apply reviewed text corrections after import and before every production build.
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs'
 import { cleanVerses } from './song-text.mjs'
+import { applySongRecordingPolicy } from './song-recording-policy.mjs'
 const read = path => JSON.parse(readFileSync(path,'utf8'))
-for (const correction of read('src/song-lyric-corrections.json')) {
+for (const correction of [...read('src/song-lyric-corrections.json'),...read('src/song-malayalam-corrections.json')]) {
  const [, , language, slug] = correction.path.split('/')
  const dir = `public/song-library/${language}`
  const file = `${dir}/${slug}.json`
@@ -19,7 +20,7 @@ for (const correction of read('src/song-lyric-corrections.json')) {
   for (const related of item.related||[]) if(related.slug===slug) Object.assign(related,{script:song.script,firstLine:song.firstLine})
   writeFileSync(path,JSON.stringify(item))
  }
- console.log('Applied checked Hindi and Romanized text:',correction.path)
+ console.log('Applied source-checked lyric correction:',correction.path)
 }
 
 // Unicode recovery snapshots, reviewed from the source's Shusha/Kruti Dev text.
@@ -53,6 +54,16 @@ for(const fix of read('src/song-line-corrections.json')) {
  writeFileSync(path,JSON.stringify(song))
 }
 
+// Reviewed archive-only structure repairs: bilingual sections and preserved credits.
+for(const fix of read('src/song-layout-corrections.json')) {
+ const path=`public/song-library/${fix.path.split('/').slice(2).join('/')}.json`
+ const song=read(path)
+ song.verses=fix.verses
+ if(fix.romanized)song.romanized=fix.romanized
+ song.credits=fix.credits
+ writeFileSync(path,JSON.stringify(song))
+}
+
 // Apply conservative source-markup cleanup to the complete library, including
 // first-line cards. This also runs after every reimport.
 for (const language of ['hindi','malayalam','english']) {
@@ -60,6 +71,7 @@ for (const language of ['hindi','malayalam','english']) {
  const songs=new Map()
  for(const file of readdirSync(dir).filter(f=>f.endsWith('.json')&&f!=='index.json')) {
   const path=`${dir}/${file}`,song=read(path),before=JSON.stringify(song)
+  applySongRecordingPolicy(song)
   song.verses=cleanVerses(song.verses)
   if(song.romanized)song.romanized=cleanVerses(song.romanized)
   if(song.verses.length)song.firstLine=song.verses[0].lines[0]

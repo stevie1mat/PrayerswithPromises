@@ -16,6 +16,7 @@ class Page(HTMLParser):
 root=Path('dist/client')
 urls={e.text for e in ET.parse(root/'sitemap.xml').findall('.//{*}loc')}
 count=0
+mapping=json.loads(Path('src/channel-song-links.json').read_text())
 search_titles={x['path']:x['title'] for x in json.loads(Path('src/search-performance-meta.json').read_text())}
 for language in ('malayalam','english','hindi'):
  items=json.loads((root/'song-library'/language/'index.json').read_text())
@@ -42,6 +43,12 @@ for language in ('malayalam','english','hindi'):
   assert ' | Prayers With Promises' not in title,(route,'Redundant song title suffix')
   assert 'https://wa.me/' in html and 'mailto:?' in html,(route,'Missing sharing links')
   assert record['title'] in text
+  approved={v['id'] for v in mapping['entries'] if v['href']==route or route in v.get('also',[])}
+  assert record.get('videoUrl','')=='',(route,'Archive recording URL must not be published')
+  assert {v['id'] for v in record.get('channelVideos',[])}==approved,(route,'Incorrect own-channel mapping')
+  assert 'Recording linked in the archive' not in html,(route,'Third-party recording fallback restored')
+  published=set(re.findall(r'(?:youtube(?:-nocookie)?\.com/(?:watch\?v=|embed/)|i\.ytimg\.com/vi/)([\w-]{11})',html))
+  assert published<=approved,(route,'Unapproved recording or thumbnail on song page',published-approved)
   for section in ('verses','romanized'):
    for verse in record.get(section,[]):
     for line in verse['lines']:assert line in text,(route,'missing lyric line',line)

@@ -1,5 +1,6 @@
 // Apply the reviewed public-channel mapping after a lyric import. Never writes to YouTube.
 import { readFileSync,writeFileSync,readdirSync } from 'node:fs'
+import { applySongRecordingPolicy } from './song-recording-policy.mjs'
 const read=p=>JSON.parse(readFileSync(p,'utf8'))
 const {entries,channel,capturedAt}=read('src/channel-song-links.json')
 const catalog={}
@@ -12,8 +13,7 @@ for(const language of ['malayalam','english','hindi']) {
   records.push({slug,title:entry.title,language,script:language==='malayalam'?'ml-Latn':language==='hindi'?'hi-Latn':'en',category:'From our channel',firstLine:`Watch ${entry.title} on Prayers With Promises.`,verses:[],videoUrl:'',channelOnly:true})
  }
  for(const record of records) {
-  const href=`/songs/${language}/${record.slug}`
-  record.channelVideos=entries.filter(x=>x.href===href||x.also?.includes(href)).map(({id,title,youtubeTitle,href,language,publishDate,lengthSeconds,kind})=>({id,title,youtubeTitle,href,language,publishDate,lengthSeconds,kind}))
+  applySongRecordingPolicy(record)
  }
  records.sort((a,b)=>a.title.localeCompare(b.title,'en'))
  const metadata=records.map(({verses,romanized,videoUrl,related,channelVideos,...meta})=>({...meta,hasChannelVideo:!!channelVideos.length}))

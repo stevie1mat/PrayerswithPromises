@@ -1,0 +1,756 @@
+[
+  {
+    "path": "/songs/hindi/jhoomte-hai-taare",
+    "reason": "Separate supplied bilingual lyrics and credits; preserve archive wording.",
+    "verses": [
+      {
+        "label": "",
+        "lines": [
+          "झूमती है ये ज़मीन झूमता है आसमान",
+          "झूमते हैं तारे सारे",
+          "झूमता है ये जहान"
+        ]
+      },
+      {
+        "label": "1",
+        "lines": [
+          "झूमती है रात आज ख़ुशियों का है ये समा",
+          "आया मसीह, आया मसीह"
+        ]
+      },
+      {
+        "label": "2",
+        "lines": [
+          "पैग़ाम मुहब्बत का लेके वो आया",
+          "हमको बचाने दुनिया में आया ×2"
+        ]
+      },
+      {
+        "label": "3",
+        "lines": [
+          "पापों से मुक्ति दिलाने वो आया",
+          "आया मसीह, आया मसीह"
+        ]
+      },
+      {
+        "label": "4",
+        "lines": [
+          "जीवन की ज्योति जलाने वो आया",
+          "मुक्ति की राह दिखाने वो आया ×2"
+        ]
+      },
+      {
+        "label": "5",
+        "lines": [
+          "ख़ुदा से मिलाने ज़मीन पे वो आया",
+          "आया मसीह, आया मसीह"
+        ]
+      }
+    ],
+    "credits": [
+      "Singers: Shawn Milton, Shanon Milton",
+      "Composition: Rajinald Vijay Milton",
+      "Lyrics: Rajinald Vijay Milton",
+      "Music: Rajinald Vijay Milton, Shawn Milton"
+    ],
+    "romanized": [
+      {
+        "label": "",
+        "lines": [
+          "JHOOMTI HAI YE ZAMEEN"
+        ]
+      },
+      {
+        "label": "1",
+        "lines": [
+          "JHOOMTA HAI AASMAAN"
+        ]
+      },
+      {
+        "label": "2",
+        "lines": [
+          "JHOOMTE HAI TAARE SAARE"
+        ]
+      },
+      {
+        "label": "3",
+        "lines": [
+          "JHOOMTA HAI YE JAHAAN"
+        ]
+      },
+      {
+        "label": "4",
+        "lines": [
+          "JHOOMTI HAI RAAT AAJ"
+        ]
+      },
+      {
+        "label": "5",
+        "lines": [
+          "KHUSHIYON KA HAI YE SAMA"
+        ]
+      },
+      {
+        "label": "6",
+        "lines": [
+          "AAYA MASIH, AAYA MASIH"
+        ]
+      },
+      {
+        "label": "7",
+        "lines": [
+          "PAIGAAM MUHABBAT KA"
+        ]
+      },
+      {
+        "label": "8",
+        "lines": [
+          "LEKE VO AAYA"
+        ]
+      },
+      {
+        "label": "9",
+        "lines": [
+          "HUMKO BACHAANE"
+        ]
+      },
+      {
+        "label": "10",
+        "lines": [
+          "DUNIYA MEIN AAYA X2"
+        ]
+      },
+      {
+        "label": "11",
+        "lines": [
+          "PAPON SE MUKTI DILANE VO AAYA"
+        ]
+      },
+      {
+        "label": "12",
+        "lines": [
+          "AAYA MASIH, AAYA MASIH"
+        ]
+      },
+      {
+        "label": "13",
+        "lines": [
+          "JEEVAN KI JYOTI"
+        ]
+      },
+      {
+        "label": "14",
+        "lines": [
+          "JALAANE VO AAYA"
+        ]
+      },
+      {
+        "label": "15",
+        "lines": [
+          "MUKTI KI RAH"
+        ]
+      },
+      {
+        "label": "16",
+        "lines": [
+          "DIKHANE VO AAYA X2"
+        ]
+      },
+      {
+        "label": "17",
+        "lines": [
+          "KHUDA SE MILANE ZAMEEN PE VO AAYA"
+        ]
+      },
+      {
+        "label": "18",
+        "lines": [
+          "AAYA MASIH, AAYA MASIH"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/songs/hindi/janma-hai-raja",
+    "reason": "Separate supplied bilingual lyrics and credits; preserve archive wording.",
+    "verses": [
+      {
+        "label": "",
+        "lines": [
+          "जनमा है जनमा है जनमा है राजा"
+        ]
+      },
+      {
+        "label": "1",
+        "lines": [
+          "जनमा है येशु मसीह"
+        ]
+      },
+      {
+        "label": "2",
+        "lines": [
+          "खुशियाँ ही खुशियाँ ज़मीन पे है लाया"
+        ]
+      },
+      {
+        "label": "3",
+        "lines": [
+          "जनमा है येशु मसीह"
+        ]
+      },
+      {
+        "label": "4",
+        "lines": [
+          "पहला अंतरा:"
+        ]
+      },
+      {
+        "label": "5",
+        "lines": [
+          "चरवाहे जब पहरा देते"
+        ]
+      },
+      {
+        "label": "6",
+        "lines": [
+          "ठंडी ठंडी रातों में X2"
+        ]
+      },
+      {
+        "label": "7",
+        "lines": [
+          "डर गए वो उजियाले से"
+        ]
+      },
+      {
+        "label": "8",
+        "lines": [
+          "दूतों ने पैगाम सुनाया X2"
+        ]
+      },
+      {
+        "label": "9",
+        "lines": [
+          "दूतों ने दूतों ने आके बताया"
+        ]
+      },
+      {
+        "label": "10",
+        "lines": [
+          "जनमा है येशु मसीह"
+        ]
+      },
+      {
+        "label": "11",
+        "lines": [
+          "दूसरा अंतरा:"
+        ]
+      },
+      {
+        "label": "12",
+        "lines": [
+          "ऊँटों पे जब तीन मज़ूसी"
+        ]
+      },
+      {
+        "label": "13",
+        "lines": [
+          "पीछे आए तारे के X2"
+        ]
+      },
+      {
+        "label": "14",
+        "lines": [
+          "तारा उनको लेकर पहुँचा"
+        ]
+      },
+      {
+        "label": "15",
+        "lines": [
+          "चम चमाती चरनी में X2"
+        ]
+      },
+      {
+        "label": "16",
+        "lines": [
+          "तारे ने तारे ने राह दिखाई"
+        ]
+      },
+      {
+        "label": "17",
+        "lines": [
+          "पहुँचे थे तीन मज़ूसी"
+        ]
+      }
+    ],
+    "credits": [
+      "Singers: Shawn Milton, Shanon Milton",
+      "Composition: Rajinald Vijay Milton",
+      "Lyrics: Rajinald Vijay Milton",
+      "Music: Rajinald Vijay Milton, Shawn Milton"
+    ],
+    "romanized": [
+      {
+        "label": "",
+        "lines": [
+          "JANMA HAI JANMA HAI JANMA HAI RAJA"
+        ]
+      },
+      {
+        "label": "1",
+        "lines": [
+          "JANMA HAI YESHU MASIH"
+        ]
+      },
+      {
+        "label": "2",
+        "lines": [
+          "KHUSHIYA HI KHUSHIYA ZAMEEN PE HAI LAYA"
+        ]
+      },
+      {
+        "label": "3",
+        "lines": [
+          "JANMA HAI YESHU MASIH"
+        ]
+      },
+      {
+        "label": "4",
+        "lines": [
+          "CHARWAHE JAB PEHRA DETE"
+        ]
+      },
+      {
+        "label": "5",
+        "lines": [
+          "THANDI THANDI RAATO MEI X2"
+        ]
+      },
+      {
+        "label": "6",
+        "lines": [
+          "DAR GAYE WO UJIYALE SE"
+        ]
+      },
+      {
+        "label": "7",
+        "lines": [
+          "DOOTON NE PAIGAM SUNAYA X2"
+        ]
+      },
+      {
+        "label": "8",
+        "lines": [
+          "DOOTON NE DOOTON NE AAKE BATAYA"
+        ]
+      },
+      {
+        "label": "9",
+        "lines": [
+          "JANMA HAI YESHU MASIH"
+        ]
+      },
+      {
+        "label": "10",
+        "lines": [
+          "UNTHO PE JAB TEEN MAJOOSI"
+        ]
+      },
+      {
+        "label": "11",
+        "lines": [
+          "PEECHE AAYE TAARE KE X2"
+        ]
+      },
+      {
+        "label": "12",
+        "lines": [
+          "TAARA UNKO LEKE POHOCHA"
+        ]
+      },
+      {
+        "label": "13",
+        "lines": [
+          "CHAM CHAMATI CHARNI MEIN X2"
+        ]
+      },
+      {
+        "label": "14",
+        "lines": [
+          "TAARE NE TAARE NE RAAH DIKHAYI"
+        ]
+      },
+      {
+        "label": "15",
+        "lines": [
+          "POHOCHE THE TEEN MAJOOSI"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/songs/hindi/basera",
+    "reason": "Separate supplied bilingual lyrics and credits; preserve archive wording.",
+    "verses": [
+      {
+        "label": "",
+        "lines": [
+          "Hogaya Deewana"
+        ]
+      },
+      {
+        "label": "1",
+        "lines": [
+          "Hua Mein Parwaana"
+        ]
+      },
+      {
+        "label": "2",
+        "lines": [
+          "Hoke Aawara"
+        ]
+      },
+      {
+        "label": "3",
+        "lines": [
+          "Ghumoon Banjara"
+        ]
+      },
+      {
+        "label": "4",
+        "lines": [
+          "Hogaya Deewana"
+        ]
+      },
+      {
+        "label": "5",
+        "lines": [
+          "Hua Mein Parwaana"
+        ]
+      },
+      {
+        "label": "6",
+        "lines": [
+          "Tujhpe Mein Hara"
+        ]
+      },
+      {
+        "label": "7",
+        "lines": [
+          "Dekhe Zamaana"
+        ]
+      },
+      {
+        "label": "8",
+        "lines": [
+          "Tujhme Ho Mera Basera"
+        ]
+      },
+      {
+        "label": "9",
+        "lines": [
+          "Tujhme Ho Mera Savera"
+        ]
+      },
+      {
+        "label": "10",
+        "lines": [
+          "Hogaya Deewana"
+        ]
+      },
+      {
+        "label": "11",
+        "lines": [
+          "Hua Mein Parwaana"
+        ]
+      },
+      {
+        "label": "12",
+        "lines": [
+          "Tujhpe Mein Hara"
+        ]
+      },
+      {
+        "label": "13",
+        "lines": [
+          "Dekhe Zamaana"
+        ]
+      },
+      {
+        "label": "14",
+        "lines": [
+          "Hogaya Deewana"
+        ]
+      },
+      {
+        "label": "15",
+        "lines": [
+          "Hua Mein Parwaana"
+        ]
+      },
+      {
+        "label": "16",
+        "lines": [
+          "Tujhpe Mein Hara"
+        ]
+      },
+      {
+        "label": "17",
+        "lines": [
+          "Dekhe Zamaana"
+        ]
+      },
+      {
+        "label": "18",
+        "lines": [
+          "Mera Bas Chale Agar Jo"
+        ]
+      },
+      {
+        "label": "19",
+        "lines": [
+          "Saamne Girke Tere"
+        ]
+      },
+      {
+        "label": "20",
+        "lines": [
+          "Sajda Karoon Main"
+        ]
+      },
+      {
+        "label": "21",
+        "lines": [
+          "Haye Haye Haye"
+        ]
+      },
+      {
+        "label": "22",
+        "lines": [
+          "Uss Mariyam Ke Jaisa Main"
+        ]
+      },
+      {
+        "label": "23",
+        "lines": [
+          "Pairon Pe Girke Tere"
+        ]
+      },
+      {
+        "label": "24",
+        "lines": [
+          "Itra Maloon Main"
+        ]
+      },
+      {
+        "label": "25",
+        "lines": [
+          "Haye Haye Haye"
+        ]
+      },
+      {
+        "label": "26",
+        "lines": [
+          "Jiss Din Rahunga Tere Saamne"
+        ]
+      },
+      {
+        "label": "27",
+        "lines": [
+          "Rooh Ba Rooh"
+        ]
+      },
+      {
+        "label": "28",
+        "lines": [
+          "Dhalkar Teri Surat Mein"
+        ]
+      },
+      {
+        "label": "29",
+        "lines": [
+          "Lagoonga Main Hu Ba Hoo"
+        ]
+      },
+      {
+        "label": "30",
+        "lines": [
+          "Duniya Ko Rab Se Sab Chahiye"
+        ]
+      },
+      {
+        "label": "31",
+        "lines": [
+          "Mujhko Toh Rab Se"
+        ]
+      },
+      {
+        "label": "32",
+        "lines": [
+          "Rab Chahiye"
+        ]
+      },
+      {
+        "label": "33",
+        "lines": [
+          "Tujhse Mila Toh I Got Sense Of Reality"
+        ]
+      },
+      {
+        "label": "34",
+        "lines": [
+          "Tu Hi Hai Satya - Ab Karta Nahi Fallacy"
+        ]
+      },
+      {
+        "label": "35",
+        "lines": [
+          "I Got The Saviour That’s Living Inside Of Me"
+        ]
+      },
+      {
+        "label": "36",
+        "lines": [
+          "Udta Hoon Eagle Like I’m Feeling No Gravity"
+        ]
+      },
+      {
+        "label": "37",
+        "lines": [
+          "Family Varis Hoon Swarg Ka - Khuda Ki Legacy"
+        ]
+      },
+      {
+        "label": "38",
+        "lines": [
+          "Blood Of The Deity Faizaan - E - Mohabbat Ne"
+        ]
+      },
+      {
+        "label": "39",
+        "lines": [
+          "Badle Mentality Tu Hi Toh Sanity Tu Hi Awaaragi"
+        ]
+      },
+      {
+        "label": "40",
+        "lines": [
+          "Tu Zaroorat Nahi - Zaroori Hai Mujhko"
+        ]
+      },
+      {
+        "label": "41",
+        "lines": [
+          "In Saason Ka Haqq Bhi Hai Tujhko"
+        ]
+      },
+      {
+        "label": "42",
+        "lines": [
+          "Tujhse Mila Toh Main Mila Hoon Khudko"
+        ]
+      },
+      {
+        "label": "43",
+        "lines": [
+          "Teri Ye Khushboo - Kamal Hai Haa"
+        ]
+      },
+      {
+        "label": "44",
+        "lines": [
+          "Tujhme Jina Nahi Rehne Hai Mujhko"
+        ]
+      },
+      {
+        "label": "45",
+        "lines": [
+          "Meri Manzil Ka Rah Bhi Ab Tu"
+        ]
+      },
+      {
+        "label": "46",
+        "lines": [
+          "Tha Me Banjara Maine Na Koi Thikana"
+        ]
+      },
+      {
+        "label": "47",
+        "lines": [
+          "Banaa Hai Mera Ab Ghar Tu"
+        ]
+      },
+      {
+        "label": "48",
+        "lines": [
+          "Tujhme Ho Mera Basera"
+        ]
+      },
+      {
+        "label": "49",
+        "lines": [
+          "Tujhme Ho Mera Savera"
+        ]
+      },
+      {
+        "label": "50",
+        "lines": [
+          "Hogaya Deewana"
+        ]
+      },
+      {
+        "label": "51",
+        "lines": [
+          "Hua Mein Parwaana"
+        ]
+      },
+      {
+        "label": "52",
+        "lines": [
+          "Hoke Aawara"
+        ]
+      },
+      {
+        "label": "53",
+        "lines": [
+          "Ghumoon Banjara"
+        ]
+      },
+      {
+        "label": "54",
+        "lines": [
+          "Hogaya Deewana"
+        ]
+      },
+      {
+        "label": "55",
+        "lines": [
+          "Hua Mein Parwaana"
+        ]
+      },
+      {
+        "label": "56",
+        "lines": [
+          "Tujhpe Mein Hara"
+        ]
+      },
+      {
+        "label": "57",
+        "lines": [
+          "Dekhe Zamaana"
+        ]
+      },
+      {
+        "label": "58",
+        "lines": [
+          "Deewana, Deewana, Deewana Hoon Jo Tera"
+        ]
+      }
+    ],
+    "credits": [
+      "WRITTEN BY AJAY GADANI, DEVIN DSOUZA, RJBMADZ, SUGIL CHILL.",
+      "PRODUCED BY ROSHAN TONY.",
+      "VOCALS : AJAY GADANI, DEVIN DSOUZA, RJBMADZ"
+    ]
+  }
+]
