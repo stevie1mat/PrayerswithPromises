@@ -1,0 +1,581 @@
+[
+  {
+    "path": "/songs/hindi/apni-rooh-se-bhar-de-lyrics-ankur-masih",
+    "field": "verses",
+    "before": "अपनी रूह स�� खुदा मेरे जीवन को भर दे",
+    "after": "अपनी रूह से खुदा मेरे जीवन को भर दे",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/a.json",
+      "id": "apni_rooh_se_bhar_de_lyrics_ankur_masih",
+      "line": "अपनी रूह से खुदा मेरे जीवन को भर दे"
+    }
+  },
+  {
+    "path": "/songs/hindi/apni-rooh-se-bhar-de-lyrics-ankur-masih",
+    "field": "verses",
+    "before": "प्यारे खुदा, मेरे ख��दा",
+    "after": "प्यारे खुदा, मेरे खुदा",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/a.json",
+      "id": "apni_rooh_se_bhar_de_lyrics_ankur_masih",
+      "line": "अपनी रूह से भर दे प्यारे खुदा, मेरे खुदा"
+    }
+  },
+  {
+    "path": "/songs/hindi/apni-rooh-se-bhar-de-lyrics-ankur-masih",
+    "field": "verses",
+    "before": "भर दे भर दे मुझको भर द���",
+    "after": "भर दे भर दे मुझको भर दे",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/a.json",
+      "id": "apni_rooh_se_bhar_de_lyrics_ankur_masih",
+      "line": "अपनी रूह से भर दे भर दे भर दे मुझको भर दे"
+    }
+  },
+  {
+    "path": "/songs/hindi/aye-khuda-kamal-ke-chashme-lyrics-hindi-christian-hymns",
+    "field": "verses",
+    "before": "तेरे फ़ज़�� की सिपास",
+    "after": "तेरे फ़ज़ल की सिपास",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/a.json",
+      "id": "aye_khuda_kamal_ke_chashme",
+      "line": "तेरे फ़ज़ल की सिपास"
+    }
+  },
+  {
+    "path": "/songs/hindi/dhanyawad-ke-saath-stuti-gaoonga",
+    "field": "verses",
+    "before": "माँगने से ज़्य���दा मिला मुझे",
+    "after": "माँगने से ज़्यादा मिला मुझे",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/d.json",
+      "id": "dhanyawad_ke_saath",
+      "line": "माँगने से ज़्यादा मिला मुझे"
+    }
+  },
+  {
+    "path": "/songs/hindi/gin-gin-ke-stuti-karu",
+    "field": "verses",
+    "before": "अब तक तूने सम्भ���ला मुझे, अपनी बाहों में लिए हुए |",
+    "after": "अब तक तूने सम्भाला मुझे, अपनी बाहों में लिए हुए |",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/g.json",
+      "id": "gin_gin_ke_stuti_karu",
+      "line": "अब तक तूने सम्भाला मुझे, अपनी बाहों में लिए हुए |"
+    }
+  },
+  {
+    "path": "/songs/hindi/humdum-mera-prabhu",
+    "field": "verses",
+    "before": "तेरा प्यार ��ै अपार, करू कैसे बयान",
+    "after": "तेरा प्यार है अपार, करू कैसे बयान",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/h.json",
+      "id": "humdum_mera_prabhu",
+      "line": "तेरा प्यार है अपार, करू कैसे बयान"
+    }
+  },
+  {
+    "path": "/songs/hindi/humdum-mera-prabhu",
+    "field": "verses",
+    "before": "खयालों मे�� मेरे, तू है हर लम्हा,",
+    "after": "खयालों में मेरे, तू है हर लम्हा,",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/h.json",
+      "id": "humdum_mera_prabhu",
+      "line": "खयालों में मेरे, तू है हर लम्हा,"
+    }
+  },
+  {
+    "path": "/songs/hindi/humdum-mera-prabhu",
+    "field": "verses",
+    "before": "वादा कि���ा है ये तूने,",
+    "after": "वादा किया है ये तूने,",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/h.json",
+      "id": "humdum_mera_prabhu",
+      "line": "वादा किया है ये तूने,"
+    }
+  },
+  {
+    "path": "/songs/hindi/kurbaan-hua-lyrics-shawn-milton-shanon-milton-hindi-good-friday-songs",
+    "field": "verses",
+    "before": "उस दर्द को तूने स���ा",
+    "after": "उस दर्द को तूने सहा",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/k.json",
+      "id": "kurbaan_hua",
+      "line": "उस दर्द को तूने सहा"
+    }
+  },
+  {
+    "path": "/songs/hindi/lahu-jo-yeshu-ke-badan-se",
+    "field": "verses",
+    "before": "बहा मैं ���ेरी शिफा को.....",
+    "after": "बहा मैं तेरी शिफा को.....",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/l.json",
+      "id": "lahu_jo_yeshu_ke_badan_se",
+      "line": "बहा मैं तेरी शिफा को....."
+    }
+  },
+  {
+    "path": "/songs/hindi/mara-tha-usko",
+    "field": "verses",
+    "before": "हमारे ही ��ापों कि ख़ातिर गवा दी",
+    "after": "हमारे ही पापों कि ख़ातिर गवा दी",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/m.json",
+      "id": "mara_tha_usko",
+      "line": "हमारे ही पापों कि ख़ातिर गवा दी"
+    }
+  },
+  {
+    "path": "/songs/hindi/na-daroonga-psalm-91",
+    "field": "verses",
+    "before": "पाऊँ म���ं पनाह – हर पल हर दिन",
+    "after": "पाऊँ मैं पनाह – हर पल हर दिन",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/e.json",
+      "id": "e0_a4_aa_e0_a4_b0_e0_a4_ae_e0_a4_aa_e0_a5_8d_e0_a4_b0_e0_a4_a7_e",
+      "line": "पाऊँ मैं पनाह – हर पल हर दिन"
+    }
+  },
+  {
+    "path": "/songs/hindi/na-to-bal-se",
+    "field": "verses",
+    "before": "ना शक्ती ��े",
+    "after": "ना शक्ती से",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/n.json",
+      "id": "na_to_bal_se",
+      "line": "ना तो बल से ना शक्ती से"
+    }
+  },
+  {
+    "path": "/songs/hindi/oho-masih-aaya",
+    "field": "verses",
+    "before": "गड़रिये ��ारी बारी",
+    "after": "गड़रिये बारी बारी",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/o.json",
+      "id": "oho_masih_aaya_zameen_par",
+      "line": "गड़रिये बारी बारी"
+    }
+  },
+  {
+    "path": "/songs/hindi/oho-masih-aaya",
+    "field": "verses",
+    "before": "इक लश्कर त��� आया आसमानी",
+    "after": "इक लश्कर तब आया आसमानी",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/o.json",
+      "id": "oho_masih_aaya_zameen_par",
+      "line": "इक लश्कर तब आया आसमानी"
+    }
+  },
+  {
+    "path": "/songs/hindi/param-pita-ki-hum-stuti-gaye",
+    "field": "verses",
+    "before": "दुनिया के खतरों में छोड़ा नह���ं,",
+    "after": "दुनिया के खतरों में छोड़ा नहीं,",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/p.json",
+      "id": "parama_pita_ke_ham_stuti",
+      "line": "दुनिया के खतरों में छोड़ा नहीं,"
+    }
+  },
+  {
+    "path": "/songs/hindi/parbaton-ko-dekhunga-main",
+    "field": "verses",
+    "before": "मेरा मदद���ार खुदा है",
+    "after": "मेरा मददगार खुदा है",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/p.json",
+      "id": "parbaton_ko_dekhunga_main",
+      "line": "मेरा मददगार खुदा है"
+    }
+  },
+  {
+    "path": "/songs/hindi/parbaton-ko-dekhunga-main",
+    "field": "verses",
+    "before": "प���्वतो को देखूंगा मै",
+    "after": "पर्वतो को देखूंगा मै",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/p.json",
+      "id": "parbaton_ko_dekhunga_main",
+      "line": "पर्वतो को देखूंगा मै"
+    }
+  },
+  {
+    "path": "/songs/hindi/parbaton-ko-dekhunga-main",
+    "field": "verses",
+    "before": "तुझे तन्हा न छोड़े���ा",
+    "after": "तुझे तन्हा न छोड़ेगा",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/p.json",
+      "id": "parbaton_ko_dekhunga_main",
+      "line": "तुझे तन्हा न छोड़ेगा"
+    }
+  },
+  {
+    "path": "/songs/hindi/prashansa-howe-prabhu-ki",
+    "field": "verses",
+    "before": "प्रशंसा ��ोवे प्रभु येशु की,",
+    "after": "प्रशंसा होवे प्रभु येशु की,",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/p.json",
+      "id": "prashansa_howe_prabhu_ki",
+      "line": "को : प्रशंसा होवे प्रभु येशु की,"
+    }
+  },
+  {
+    "path": "/songs/hindi/pyaro-himmat-bandho",
+    "field": "verses",
+    "before": "क्रूस का लो निशान जीतेंगे हम प्यारो हारेग�� शैतान",
+    "after": "क्रूस का लो निशान जीतेंगे हम प्यारो हारेगा शैतान",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/p.json",
+      "id": "pyaro_himmat_bandho",
+      "line": "क्रूस का लो निशान जीतेंगे हम प्यारो हारेगा शैतान"
+    }
+  },
+  {
+    "path": "/songs/hindi/rakh-tu-mujhko-mujhko",
+    "field": "verses",
+    "before": "मुझ क��� ऐ मसीह अपने जख्मी पहलू पास",
+    "after": "मुझ को ऐ मसीह अपने जख्मी पहलू पास",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/r.json",
+      "id": "rakh_tu_mujhko_mujhko_lyrics_tera_hoon_ae_rab_hindi_methodist_hy",
+      "line": "मुझ को ऐ मसीह अपने जख्मी पहलू पास"
+    }
+  },
+  {
+    "path": "/songs/hindi/rooh-e-paak-khudawand-aa-tu-aa-yeshu-ke-geet",
+    "field": "verses",
+    "before": "बारिश होगी रूहे पाक के बाद�� से",
+    "after": "बारिश होगी रूहे पाक के बादल से",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/r.json",
+      "id": "rooh_e_paak_khudawand_aa_tu_aa_yeshu_ke_geet",
+      "line": "बारिश होगी रूहे पाक के बादल से"
+    }
+  },
+  {
+    "path": "/songs/hindi/shukriya",
+    "field": "verses",
+    "before": "श���क्रिया शुक्रिया शुक्रिया येशु तेरा",
+    "after": "शुक्रिया शुक्रिया शुक्रिया येशु तेरा",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/s.json",
+      "id": "shukriya",
+      "line": "शुक्रिया शुक्रिया शुक्रिया येशु तेरा"
+    }
+  },
+  {
+    "path": "/songs/hindi/tera-hoon-main",
+    "field": "verses",
+    "before": "महिम��� करूँ ×2",
+    "after": "महिमा करूँ ×2",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/t.json",
+      "id": "tera_hoon_main",
+      "line": "महिमा करूँ ×2"
+    }
+  },
+  {
+    "path": "/songs/hindi/tera-pyar-hai-mahan",
+    "field": "verses",
+    "before": "तेरा प���यार है महान,",
+    "after": "तेरा प्यार है महान,",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/e.json",
+      "id": "e0_a4_a4_e0_a5_87_e0_a4_b0_e0_a4_be_e0_a4_aa_e0_a5_8d_e0_a4_af_e",
+      "line": "तेरा प्यार है महान,"
+    }
+  },
+  {
+    "path": "/songs/hindi/teri-aradhana-karu",
+    "field": "verses",
+    "before": "मेरी भी भक्ति तुझे ग्रहण ह���,",
+    "after": "मेरी भी भक्ति तुझे ग्रहण हो,",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/e.json",
+      "id": "e0_a4_a4_e0_a5_87_e0_a4_b0_e0_a5_80_e0_a4_86_e0_a4_b0_e0_a4_be_e",
+      "line": "मेरी भी भक्ति तुझे ग्रहण हो,"
+    }
+  },
+  {
+    "path": "/songs/hindi/tu-hi-data-vishwa-vidhata",
+    "field": "verses",
+    "before": "तेरी दु���िया सारी",
+    "after": "तेरी दुनिया सारी",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/t.json",
+      "id": "tu_hi_data_vishwa_vidhata",
+      "line": "तेरी दुनिया सारी"
+    }
+  },
+  {
+    "path": "/songs/hindi/tu-zindagi-hai",
+    "field": "verses",
+    "before": "तू आदत मेरी ह�� तू भरोसा मेरा",
+    "after": "तू आदत मेरी है तू भरोसा मेरा",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/t.json",
+      "id": "tu_zindagi_hai",
+      "line": "तू आदत मेरी है तू भरोसा मेरा"
+    }
+  },
+  {
+    "path": "/songs/hindi/yehova-ka-dhanyawad",
+    "field": "verses",
+    "before": "यहोवा का धन��यवाद",
+    "after": "यहोवा का धन्यवाद",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/e.json",
+      "id": "e0_a4_b0_e0_a4_be_e0_a4_9c_e0_a4_be_e0_a4_93_e0_a4_82_e0_a4_95_e",
+      "line": "1 यहोवा का धन्यवाद करो"
+    }
+  },
+  {
+    "path": "/songs/hindi/yehova-ka-dhanyawad",
+    "field": "verses",
+    "before": "पासबां हमारे तेरी राहो�� पे चले",
+    "after": "पासबां हमारे तेरी राहों पे चले",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/y.json",
+      "id": "yehova_ka_dhanyawad",
+      "line": "पासबां हमारे तेरी राहों पे चले"
+    }
+  },
+  {
+    "path": "/songs/hindi/yeshu-hai-sacha-gadariya",
+    "field": "verses",
+    "before": "शैत���न के हाथों से हमें छुड़ाता है",
+    "after": "शैतान के हाथों से हमें छुड़ाता है",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/y.json",
+      "id": "yeshu_hai_sacha_gadariya",
+      "line": "शैतान के हाथों से हमें छुड़ाता है"
+    }
+  },
+  {
+    "path": "/songs/hindi/yeshu-hai-sachcha-gadariya",
+    "field": "verses",
+    "before": "यीशु है सच��चा गडरिया",
+    "after": "यीशु है सच्चा गडरिया",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/y.json",
+      "id": "yeshu_hai_sacha_gadariya",
+      "line": "यीशु है सच्चा गडरिया"
+    }
+  },
+  {
+    "path": "/songs/hindi/yeshu-hai-sachcha-gadariya",
+    "field": "verses",
+    "before": "हरी चर���इयों में हमें चराता है",
+    "after": "हरी चराइयों में हमें चराता है",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/y.json",
+      "id": "yeshu_hai_sacha_gadariya",
+      "line": "हरी चराइयों में हमें चराता है"
+    }
+  },
+  {
+    "path": "/songs/hindi/yeshu-ka-naam-sukhdayi",
+    "field": "verses",
+    "before": "ये जीवन है, का���ज की पुड़िया,",
+    "after": "ये जीवन है, कागज की पुड़िया,",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/e.json",
+      "id": "e0_a4_af_e0_a5_80_e0_a4_b6_e0_a5_81_e0_a4_95_e0_a4_be_e0_a4_a8_e",
+      "line": "4 ये जीवन है, कागज की पुड़िया,"
+    }
+  },
+  {
+    "path": "/songs/hindi/yeshu-mere-saath-hai",
+    "field": "verses",
+    "before": "हा ह�� हालेलूया",
+    "after": "हा हा हालेलूया",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/y.json",
+      "id": "yeshu_hai_mere_saath",
+      "line": "हा हा हालेलूया"
+    }
+  },
+  {
+    "path": "/songs/hindi/yeshu-mere-saath-hai",
+    "field": "verses",
+    "before": "येशु तू है मेरे स���थ",
+    "after": "येशु तू है मेरे साथ",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/y.json",
+      "id": "yeshu_hai_mere_saath",
+      "line": "येशु तू है मेरे साथ"
+    }
+  },
+  {
+    "path": "/songs/hindi/yeshu-mere-saath-hai",
+    "field": "verses",
+    "before": "येश�� तू है मेरे साथ",
+    "after": "येशु तू है मेरे साथ",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/y.json",
+      "id": "yeshu_hai_mere_saath",
+      "line": "येशु तू है मेरे साथ"
+    }
+  },
+  {
+    "path": "/songs/hindi/yeshu-tu-mera-sahara-hai",
+    "field": "verses",
+    "before": "तु हि है सहा��ा मेरे खुदा (X2)",
+    "after": "तु हि है सहारा मेरे खुदा (X2)",
+    "source": {
+      "file": ".import/quiz-master-src/src/data/hindi-songs/y.json",
+      "id": "yeshu_tu_mera_sahara_hai",
+      "line": "तु हि है सहारा मेरे खुदा (X2)"
+    }
+  },
+  {
+    "path": "/songs/hindi/e0-a4-ae-e0-a5-88-e0-a4-82-e0-a4-85-e0-a4-aa-e0-a4-a8-e0-a4-be-e0-a4-9c-e0-a5-80-e0-a4-b5",
+    "field": "verses",
+    "before": "हूं। तुझको धोखा देकर मुझे शैतान की सत्��ा",
+    "after": "हूं। तुझको धोखा देकर मुझे शैतान की सत्ता",
+    "source": {
+      "review": "Contextual repair of a damaged Hindi word; surrounding wording retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/e0-a4-af-e0-a5-80-e0-a4-b6-e0-a5-81-e0-a4-86-e0-a4-af-e0-a4-be-e0-a4-ae-e0-a5-87-e0-a4-b0",
+    "field": "verses",
+    "before": "जब तक है जीवन में ये सां�� करूं मैं उसकी",
+    "after": "जब तक है जीवन में ये सांस करूं मैं उसकी",
+    "source": {
+      "review": "Contextual repair of a damaged Hindi word; surrounding wording retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/e0-a4-af-e0-a5-80-e0-a4-b6-e0-a5-81-e0-a4-a4-e0-a5-87-e0-a4-b0-e0-a4-be-e0-a4-a8-e0-a4-be",
+    "field": "verses",
+    "before": "धरती बोले ��ीशु",
+    "after": "धरती बोले यीशु",
+    "source": {
+      "review": "Contextual repair of a damaged Hindi word; surrounding wording retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/e0-a4-af-e0-a5-80-e0-a4-b6-e0-a5-81-e0-a4-b9-e0-a4-b0-e0-a4-b9-e0-a4-be-e0-a4-b2-e0-a4-ae",
+    "field": "verses",
+    "before": "तेरे बिना मैं अधूरा ह���ं। तेरे साथ ही",
+    "after": "तेरे बिना मैं अधूरा हूं। तेरे साथ ही",
+    "source": {
+      "review": "Contextual repair of a damaged Hindi word; surrounding wording retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/gao-gao-yeshu-munajjee-ke-geeten",
+    "field": "verses",
+    "before": "ताज व तख़्त का यीशु अब है हक़्क़द���र",
+    "after": "ताज व तख़्त का यीशु अब है हक़्क़दार",
+    "source": {
+      "review": "Contextual repair of a damaged Hindi word; surrounding wording retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/gar-kroos-ka-main-sipaahee-hoon",
+    "field": "verses",
+    "before": "ख़ास तेरे ��़ज़ल से",
+    "after": "ख़ास तेरे फ़ज़ल से",
+    "source": {
+      "review": "Contextual repair of a damaged Hindi word; surrounding wording retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/khalipan-se-mujhe-tune-ubhara-hai",
+    "field": "verses",
+    "before": "खालीपन से म��झे, तूने उभारा है",
+    "after": "खालीपन से मुझे, तूने उभारा है",
+    "source": {
+      "url": "https://worshiptape.com/lyrics/khalipan-se",
+      "review": "Corroborated wording; surrounding source punctuation retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/main-aashiq-tera",
+    "field": "verses",
+    "before": "मौत को तूने, हर��� दिया -2",
+    "after": "मौत को तूने, हरा दिया -2",
+    "source": {
+      "url": "https://songsofpraise.in/aashiq-tera/",
+      "review": "Corroborated wording; surrounding source punctuation retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/man-mandir-mein-basne",
+    "field": "verses",
+    "before": "प्रेम हमें अनमोल दिखाया , प���रेम की खातिर रक्त बहाया , क्रूस पर अपनी जान को देकर , मौत से हमें छुड़ाया । (2)",
+    "after": "प्रेम हमें अनमोल दिखाया , प्रेम की खातिर रक्त बहाया , क्रूस पर अपनी जान को देकर , मौत से हमें छुड़ाया । (2)",
+    "source": {
+      "review": "Contextual repair of a damaged Hindi word; surrounding wording retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/neele-asmaan-ke-paar",
+    "field": "verses",
+    "before": "हर एक वादा उसक��, होता है पूरा",
+    "after": "हर एक वादा उसका, होता है पूरा",
+    "source": {
+      "url": "https://www.shishyashram.com/en/wp-content/uploads/2018/09/yeeshu_bhakti_bhajan_2018_book.pdf",
+      "review": "Corroborated wording; surrounding source punctuation retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/rahon-mein-kante-agar-ho-lyrics-yeshu-masih-song",
+    "field": "verses",
+    "before": "स���सार के अंत तक ,",
+    "after": "संसार के अंत तक ,",
+    "source": {
+      "review": "Contextual repair of a damaged Hindi word; surrounding wording retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/shor-duniya-mein-lyrics-hindi-christmas-song-jaago-music",
+    "field": "verses",
+    "before": "तीस��ा अंतरा",
+    "after": "तीसरा अंतरा",
+    "source": {
+      "review": "Contextual repair of a damaged Hindi word; surrounding wording retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/song-0a8f576b8288",
+    "field": "verses",
+    "before": "आजा यु ज��ंदगी तू मेरी जान तेरे",
+    "after": "आजा यु जिंदगी तू मेरी जान तेरे",
+    "source": {
+      "review": "Contextual repair of a damaged Hindi word; surrounding wording retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/taarif-taarif-mil-ke-karo-sare",
+    "field": "verses",
+    "before": "सारी खताएं माफ़ वो ���रता",
+    "after": "सारी खताएं माफ़ वो करता",
+    "source": {
+      "review": "Contextual repair of a damaged Hindi word; surrounding wording retained"
+    }
+  },
+  {
+    "path": "/songs/hindi/yeshu-kitna-adbhut-hai-tu-lyrics",
+    "field": "verses",
+    "before": "अपना रूप मुझको दि���ा, सीने से मुझको लगा।",
+    "after": "अपना रूप मुझको दिखा, सीने से मुझको लगा।",
+    "source": {
+      "url": "https://worshiptape.com/lyrics/yeshu-kitna-adbhut-hai-tu",
+      "review": "Corroborated wording; surrounding source punctuation retained"
+    }
+  }
+]

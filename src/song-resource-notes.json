@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/songs/malayalam/nee-ente-sankethavum",
+    "readingNote": {
+      "heading": "English meaning of the Malayalam words",
+      "paragraphs": [
+        "The opening addresses God as the singer’s refuge and fortress, the Lord of their life. The next stanza expresses a desire to worship with the whole heart, seek God throughout life and serve with everything the singer has. The repeated Adiyanitha Deva is an expression of offering oneself before God.",
+        "The later stanzas address God as Saviour, healer, support, sustainer, comfort and a place of shelter. These are expressions of worship and dependence. This is an original English explanation of the supplied Malayalam words, rather than a published English song version or a translation fitted to the melody. The Manglish lyrics above represent Malayalam sounds using Roman letters."
+      ]
+    }
+  },
+  {
+    "path": "/songs/malayalam/swarga-nattil-en-priyan",
+    "resources": [
+      {
+        "label": "Swarga Naattil En Priyan chords — Songs of Praise",
+        "url": "https://www.songsofpraise.in/song.php?title=swarga-naattil-en-priyan",
+        "note": "External chord sheet for the matching opening line. The source provides transposition controls. Arrangements may differ from the recording linked above."
+      }
+    ]
+  }
+]

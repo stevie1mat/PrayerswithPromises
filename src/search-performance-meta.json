@@ -36,10 +36,10 @@
   },
   {
     "path": "/topics/death",
-    "title": "Bible verses about death (KJV)",
-    "description": "The Bible looks at death honestly and then looks past it. These verses comfort the dying and the grieving with resurrection hope. Read full KJV verses.",
-    "image": "/images/search/topics-death.png",
-    "alt": "Reading guide for Reading the verses about death: Psalms 23:4, John 11:25, 1 Corinthians 15:54."
+    "title": "Bible verses about death, grief and resurrection (KJV)",
+    "description": "Read KJV Bible verses about death and grief, with context from Psalm 23, John 11 and 1 Corinthians 15, plus passages for comforting someone who mourns.",
+    "image": "",
+    "alt": ""
   },
   {
     "path": "/songs/hindi/aanand-aanand-aanand-hai",
@@ -57,22 +57,22 @@
   },
   {
     "path": "/topics/holy-spirit",
-    "title": "Bible verses about the holy spirit (KJV)",
-    "description": "The Holy Spirit is the presence of God with his people: teacher, comforter and power for witness. These verses introduce his work. Read full KJV verses.",
-    "image": "/images/search/topics-holy-spirit.png",
-    "alt": "Reading guide for Reading the verses about the holy spirit: John 14:16, John 14:26, Acts 1:8."
+    "title": "Bible verses about the Holy Spirit: help, fruit and prayer (KJV)",
+    "description": "Read KJV passages about the Holy Spirit, including John 14, Romans 8, Galatians 5 and 1 Corinthians 12, with explanations that keep each passage in context.",
+    "image": "",
+    "alt": ""
   },
   {
     "path": "/dictionary/sea%2C%20the%20molten",
-    "title": "Molten sea in Solomon’s temple",
-    "description": "The molten sea was the large cast-metal basin made for Solomon’s temple. Molten describes how the bronze was cast, not a sea of lava. Its size.",
-    "image": "/images/search/dictionary-sea-the-molten.png",
-    "alt": "Reading guide for Read in context: molten sea in Solomon’s temple: 1 Kings 7:23, 2 Chronicles 4:6, Browse Easton’s Bible Dictionary."
+    "title": "Molten sea in the Bible: Solomon’s bronze basin",
+    "description": "What was the molten sea? Read about Solomon’s bronze basin, its twelve oxen, priestly washing and the temple passages in 1 Kings 7 and 2 Chronicles 4.",
+    "image": "",
+    "alt": ""
   },
   {
     "path": "/songs/english/camel-train",
-    "title": "Camel Train — English lyrics",
-    "description": "Read Camel Train lyrics in English. Available verses and choruses in their source order.",
+    "title": "Camel Train lyrics: “In the evening when the camel train comes in”",
+    "description": "Read Camel Train Christian song lyrics, its repeated wedding chorus and the Genesis 24 background, with a clear distinction between Scripture and song imagery.",
     "image": "",
     "alt": ""
   },
@@ -183,10 +183,10 @@
   },
   {
     "path": "/topics/repentance",
-    "title": "Bible verses about repentance (KJV)",
-    "description": "Repentance is a change of mind that turns the feet. The Bible presents it not as punishment but as the door home. Read full KJV verses with context and.",
-    "image": "/images/search/topics-repentance.png",
-    "alt": "Reading guide for Reading the verses about repentance: Acts 3:19, 2 Chronicles 7:14, 1 John 1:9."
+    "title": "Bible verses about repentance and turning to God (KJV)",
+    "description": "Read KJV scriptures about repentance, confession and returning to God, with context from Psalm 51, Luke 15, Acts 3 and 1 John 1.",
+    "image": "",
+    "alt": ""
   },
   {
     "path": "/dictionary/expiation",
@@ -246,10 +246,10 @@
   },
   {
     "path": "/dictionary/hebrew%20language",
-    "title": "What is Hebrew? Biblical language and Scripture",
-    "description": "Hebrew is a Semitic language and the principal language of the Old Testament, alongside its Aramaic portions. It is distinct from a translation such as.",
-    "image": "/images/search/dictionary-hebrew-language.png",
-    "alt": "Reading guide for Read in context: what is Hebrew? Biblical language and Scripture: Nehemiah 8:8, Acts 21:40, Browse Easton’s Bible Dictionary."
+    "title": "Hebrew language in the Bible: Hebrew, Aramaic and the KJV",
+    "description": "What is Hebrew? Understand biblical Hebrew, its relationship to Aramaic, and the difference between the original languages and an English Bible translation.",
+    "image": "",
+    "alt": ""
   },
   {
     "path": "/dictionary/pulse",
@@ -1342,5 +1342,117 @@
     "description": "Mount Gerizim is associated with covenant blessing and later with the Samaritan worship setting. Read its role alongside Mount Ebal in Deuteronomy and.",
     "image": "/images/search/dictionary-gerizim.png",
     "alt": "Reading guide for Read in context: mount Gerizim in Scripture: Deuteronomy 11:29, John 4:20, Browse Easton’s Bible Dictionary."
+  },
+  {
+    "path": "/dictionary/laish",
+    "title": "Laish — Bible dictionary",
+    "description": "A lion. (1.) A city of the Sidonians, in the extreme north of Palestine (Judg. 18:7, 14); called also Leshem (Josh. 19:47) and Dan (Judg. 18:7, 29; Jer. 8:",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/lapidoth",
+    "title": "Lapidoth — Bible dictionary",
+    "description": "Torches. Deborah is called “the wife of Lapidoth” (Judg. 4:4). Some have rendered the expression “a woman of a fiery spirit,” under the supposition that La",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/ossifrage",
+    "title": "Ossifrage — Bible dictionary",
+    "description": "Heb. peres = to “break” or “crush”, the lammer-geier, or bearded vulture, the largest of the whole vulture tribe. It was an unclean bird (Lev. 11:13; Deut.",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/hophni",
+    "title": "Hophni — Bible dictionary",
+    "description": "Pugilist or client, one of the two sons of Eli, the high priest (1 Sam. 1:3; 2:34), who, because he was “very old,” resigned to them the active duties of h",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/sirion",
+    "title": "Sirion — Bible dictionary",
+    "description": "A breastplate, the Sidonian name of Hermon (q.v.), Deut. 3:9; Ps. 29:6.",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/ibzan",
+    "title": "Ibzan — Bible dictionary",
+    "description": "Illustrious, the tenth judge of Israel (Judg. 12:8-10). He ruled seven years.",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/heshbon",
+    "title": "Heshbon — Bible dictionary",
+    "description": "Intelligence, a city ruled over by Sihon, king of the Amorites (Josh. 3:10; 13:17). It was taken by Moses (Num. 21:23-26), and became afterwards a Levitica",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/rechab",
+    "title": "Rechab — Bible dictionary",
+    "description": "Horseman, or chariot. (1.) One of Ishbosheth’s “captains of bands” or leaders of predatory troops (2 Sam. 4:2). (2.) The father of Jehonadab, who was the f",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/mattan",
+    "title": "Mattan — Bible dictionary",
+    "description": "Gift. (1.) A priest of Baal, slain before his altar during the reformation under Jehoiada (2 Kings 11:18). (2.) The son of Eleazar, and father of Jacob, wh",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/goel",
+    "title": "Goel — Bible dictionary",
+    "description": "In Hebrew the participle of the verb gaal, “to redeem.” It is rendered in the Authorized Version “kinsman,” Num. 5:8; Ruth 3:12; 4:1,6,8; “redeemer,” Job 1",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/rabshakeh",
+    "title": "Rabshakeh — Bible dictionary",
+    "description": "Chief of the princes, the name given to the chief cup-bearer or the vizier of the Assyrian court; one of Sennacherib’s messengers to Hezekiah. See the spee",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/niger",
+    "title": "Niger — Bible dictionary",
+    "description": "Black, a surname of Simeon (Acts 13:1). He was probably so called from his dark complexion.",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/ahaz",
+    "title": "Ahaz — Bible dictionary",
+    "description": "Possessor. (1.) A grandson of Jonathan (1 Chr. 8:35; 9:42). (2.) The son and successor of Jotham, king of Judah (2 Kings 16; Isa. 7-9; 2 Chr. 28). He gave ",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/libnah",
+    "title": "Libnah — Bible dictionary",
+    "description": "Transparency; whiteness. (1.) One of the stations of the Israelites in the wilderness (Num. 33:20, 21). (2.) One of the royal cities of the Canaanites take",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/joktan",
+    "title": "Joktan — Bible dictionary",
+    "description": "Little, the second of the two sons of Eber (Gen. 10:25; 1 Chr. 1:19). There is an Arab tradition that Joktan (Arab. Kahtan) was the progenitor of all the p",
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/gibeah",
+    "title": "Gibeah — Bible dictionary",
+    "description": "A hill or hill-town, “of Benjamin” (1 Sam. 13:15), better known as “Gibeah of Saul” (11:4; Isa. 10:29). It was here that the terrible outrage was committed",
+    "image": "",
+    "alt": ""
   }
 ]

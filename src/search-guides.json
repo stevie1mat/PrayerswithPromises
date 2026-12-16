@@ -435,5 +435,413 @@
         "label": "More Bible verses about worship"
       }
     ]
+  },
+  {
+    "path": "/dictionary/sea%2C%20the%20molten",
+    "title": "Molten sea in the Bible: Solomon’s bronze basin",
+    "description": "What was the molten sea? Read about Solomon’s bronze basin, its twelve oxen, priestly washing and the temple passages in 1 Kings 7 and 2 Chronicles 4.",
+    "image": "/images/search/dictionary-sea-the-molten.png",
+    "alt": "Reading guide for Read in context: molten sea in Solomon’s temple: 1 Kings 7:23, 2 Chronicles 4:6, Browse Easton’s Bible Dictionary.",
+    "caption": "Reading guide for Read in context: molten sea in Solomon’s temple: 1 Kings 7:23, 2 Chronicles 4:6, Browse Easton’s Bible Dictionary.",
+    "steps": [
+      "What was the molten sea?",
+      "What was the basin used for?",
+      "Read the full temple setting"
+    ],
+    "sections": [
+      {
+        "heading": "What was the molten sea?",
+        "paragraphs": [
+          "The molten sea was a large bronze basin made for Solomon’s temple in Jerusalem. In this expression, molten describes metal that has been melted and cast into a shape. It does not describe a natural ocean, a lake of lava, or the Red Sea. First Kings 7 places the basin among the furnishings made by the craftsman Hiram for the temple. Reading that setting first answers the most common question about the name.",
+          "The account describes a round vessel with a decorated rim, resting on twelve oxen. Three faced each direction: north, west, south and east. The arrangement belongs to the description of the temple furnishing; the passage does not instruct readers to build another basin or promise a special benefit from reproducing its shape."
+        ]
+      },
+      {
+        "heading": "What was the basin used for?",
+        "paragraphs": [
+          "Second Chronicles 4:6 distinguishes the large sea from the ten smaller lavers. The smaller vessels were used to wash things offered for the burnt offering, while the sea was for the priests to wash in. That distinction is more useful than treating all the temple basins as interchangeable. The furnishing served the worship and priestly practices of the temple, within Israel’s particular covenant setting.",
+          "First Kings 7:26 and Second Chronicles 4:5 give different capacity figures. A careful explanation should acknowledge both accounts rather than silently replacing one with the other. Various explanations have been proposed, including distinctions involving capacity and normal contents, but those proposals are interpretations. The central identification of the object as a large cast-metal basin does not depend on resolving the numerical difference."
+        ]
+      },
+      {
+        "heading": "Read the full temple setting",
+        "paragraphs": [
+          "Begin with 1 Kings 7:23–26 for the basin’s description, then continue through the movable stands and lavers. Compare 2 Chronicles 4:1–6 for the explicit statement about washing. Notice the altar, water vessels and other furnishings as parts of the larger temple account, rather than isolated objects whose significance can be decided from a modern English name alone.",
+          "The historical dictionary entry remains available above as a reference. These notes explain the term in current language and point back to the biblical passages. For further study, compare the account of the tabernacle laver in Exodus 30:17–21, keeping the earlier tabernacle and Solomon’s later temple distinct."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "1-kings 7:23",
+        "href": "/bible/1-kings/7#v23"
+      },
+      {
+        "label": "2-chronicles 4:6",
+        "href": "/bible/2-chronicles/4#v6"
+      },
+      {
+        "label": "exodus 30:17",
+        "href": "/bible/exodus/30#v17"
+      }
+    ],
+    "imageWidth": 1200,
+    "imageHeight": 360,
+    "imageLinks": [
+      {
+        "href": "/bible/1-kings/7#v23",
+        "label": "1 Kings 7:23"
+      },
+      {
+        "href": "/bible/2-chronicles/4#v6",
+        "label": "2 Chronicles 4:6"
+      },
+      {
+        "href": "/dictionary",
+        "label": "Browse Easton’s Bible Dictionary"
+      }
+    ]
+  },
+  {
+    "path": "/dictionary/hebrew%20language",
+    "title": "Hebrew language in the Bible: Hebrew, Aramaic and the KJV",
+    "description": "What is Hebrew? Understand biblical Hebrew, its relationship to Aramaic, and the difference between the original languages and an English Bible translation.",
+    "image": "/images/search/dictionary-hebrew-language.png",
+    "alt": "Reading guide for Read in context: what is Hebrew? Biblical language and Scripture: Nehemiah 8:8, Acts 21:40, Browse Easton’s Bible Dictionary.",
+    "caption": "Reading guide for Read in context: what is Hebrew? Biblical language and Scripture: Nehemiah 8:8, Acts 21:40, Browse Easton’s Bible Dictionary.",
+    "steps": [
+      "What is Hebrew?",
+      "Hebrew and Aramaic are related languages",
+      "How to study a Hebrew word carefully"
+    ],
+    "sections": [
+      {
+        "heading": "What is Hebrew?",
+        "paragraphs": [
+          "Hebrew is a Semitic language and the principal language of the Old Testament. Biblical Hebrew belongs to the ancient setting of Israel’s Scriptures. The Old Testament also contains portions in Aramaic, another Semitic language. Calling the whole collection Hebrew can be a useful shorthand, but it should not erase that linguistic distinction. The King James Version presented on this site is an English translation, rather than a Hebrew manuscript.",
+          "The word Hebrew can also identify a person or a people. Its use in a narrative therefore does not always introduce a comment about language. Read the whole sentence before deciding whether a passage concerns identity, ancestry, speech or writing. A dictionary entry offers a starting point; context determines the particular use."
+        ]
+      },
+      {
+        "heading": "Hebrew and Aramaic are related languages",
+        "paragraphs": [
+          "Ezra 4:7 introduces a letter written in the Syrian tongue in KJV wording, referring to the Aramaic setting of the correspondence. Daniel likewise contains material in more than one language. These examples help explain why an Old Testament introduction should distinguish Hebrew from Aramaic instead of calling every ancient language reference the same thing.",
+          "Older reference books sometimes use Chaldee for biblical Aramaic. That historical terminology can confuse readers who are looking for the relationship between the two names. The separate Chaldee language guide explains that older usage. Related languages can share features without being identical, and an ancient people’s name should not automatically be treated as a precise modern linguistic classification."
+        ]
+      },
+      {
+        "heading": "How to study a Hebrew word carefully",
+        "paragraphs": [
+          "Begin with a full passage in a reliable translation. Note who is speaking, what question is being answered and how the surrounding argument develops. Then compare a specialist lexicon or language resource. A word may have several uses, and a list of possible meanings does not mean that every possible meaning is active in every verse.",
+          "An English spelling of a Hebrew name is a transliteration: an attempt to represent sounds using another alphabet. It is not automatically a translation of the name’s meaning or a complete pronunciation guide. Modern spoken Hebrew also has its own history and usage. This page explains the biblical language setting; it does not supply a modern Hebrew course, pronunciation audio or a new translation of the Bible."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "ezra 4:7",
+        "href": "/bible/ezra/4#v7"
+      },
+      {
+        "label": "nehemiah 8:8",
+        "href": "/bible/nehemiah/8#v8"
+      },
+      {
+        "label": "acts 21:40",
+        "href": "/bible/acts/21#v40"
+      }
+    ],
+    "imageWidth": 1200,
+    "imageHeight": 360,
+    "imageLinks": [
+      {
+        "href": "/bible/nehemiah/8#v8",
+        "label": "Nehemiah 8:8"
+      },
+      {
+        "href": "/bible/acts/21#v40",
+        "label": "Acts 21:40"
+      },
+      {
+        "href": "/dictionary",
+        "label": "Browse Easton’s Bible Dictionary"
+      }
+    ]
+  },
+  {
+    "path": "/topics/death",
+    "title": "Bible verses about death, grief and resurrection (KJV)",
+    "description": "Read KJV Bible verses about death and grief, with context from Psalm 23, John 11 and 1 Corinthians 15, plus passages for comforting someone who mourns.",
+    "image": "/images/search/topics-death.png",
+    "alt": "Reading guide for Reading the verses about death: Psalms 23:4, John 11:25, 1 Corinthians 15:54.",
+    "caption": "Reading guide for Reading the verses about death: Psalms 23:4, John 11:25, 1 Corinthians 15:54.",
+    "steps": [
+      "Bible passages for grief",
+      "Jesus at the tomb of Lazarus",
+      "Resurrection hope and comforting others"
+    ],
+    "sections": [
+      {
+        "heading": "Bible passages for grief",
+        "paragraphs": [
+          "Bible verses about death include honest lament, practical care for mourners and hope in God. They do not all serve the same purpose. A psalm may give words to sorrow, a Gospel account may describe a grieving family, and a letter may explain Christian resurrection hope. Choosing a passage with its setting in view helps avoid turning a single sentence into an explanation for every loss.",
+          "Psalm 23 pictures the Lord as a shepherd and speaks of walking through the valley of the shadow of death. The confidence is in God’s presence within the valley. The psalm does not say that faithful people never enter frightening or painful circumstances. Read the whole poem, including its language of guidance, provision and companionship, rather than using one line to hurry someone past grief."
+        ]
+      },
+      {
+        "heading": "Jesus at the tomb of Lazarus",
+        "paragraphs": [
+          "John 11 places hope and sorrow together. Martha and Mary speak to Jesus after their brother Lazarus has died, and the account records Jesus weeping. His words about resurrection belong within that encounter, which also includes mourning, questions and the people who have come to comfort the sisters. Reading the chapter shows that tears and faith are not treated as mutually exclusive.",
+          "When sharing this passage with someone who mourns, offer its words gently. Listening, being present and helping with ordinary responsibilities may be more useful than giving a long explanation. Do not claim to know the reason for a particular death or suggest that sadness demonstrates weak faith. The narrative gives space to personal sorrow while directing readers toward Christ."
+        ]
+      },
+      {
+        "heading": "Resurrection hope and comforting others",
+        "paragraphs": [
+          "First Corinthians 15 discusses the resurrection of Christ and the resurrection of the dead. Its argument develops across the chapter, moving from the proclamation about Christ to questions about resurrection and the contrast between mortality and immortality. Read that argument before quoting its closing expressions of victory. Christian hope here concerns resurrection, not a denial that death is an enemy.",
+          "First Thessalonians 4:13–18 addresses believers worried about those who have died and ends by inviting mutual comfort. Its purpose is encouragement grounded in hope. For personal reading, choose one of these chapters, write down the question it addresses, and note what it actually promises. A brief prayer can name the person you miss and ask for strength to receive care and offer care today."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "psalms 23",
+        "href": "/bible/psalms/23"
+      },
+      {
+        "label": "john 11:35",
+        "href": "/bible/john/11#v35"
+      },
+      {
+        "label": "1-corinthians 15:20",
+        "href": "/bible/1-corinthians/15#v20"
+      },
+      {
+        "label": "1-thessalonians 4:13",
+        "href": "/bible/1-thessalonians/4#v13"
+      }
+    ],
+    "imageWidth": 1200,
+    "imageHeight": 360,
+    "imageLinks": [
+      {
+        "href": "/bible/psalms/23#v4",
+        "label": "Psalms 23:4"
+      },
+      {
+        "href": "/bible/john/11#v25",
+        "label": "John 11:25"
+      },
+      {
+        "href": "/bible/1-corinthians/15#v54",
+        "label": "1 Corinthians 15:54"
+      }
+    ]
+  },
+  {
+    "path": "/topics/repentance",
+    "title": "Bible verses about repentance and turning to God (KJV)",
+    "description": "Read KJV scriptures about repentance, confession and returning to God, with context from Psalm 51, Luke 15, Acts 3 and 1 John 1.",
+    "image": "/images/search/topics-repentance.png",
+    "alt": "Reading guide for Reading the verses about repentance: Acts 3:19, 2 Chronicles 7:14, 1 John 1:9.",
+    "caption": "Reading guide for Reading the verses about repentance: Acts 3:19, 2 Chronicles 7:14, 1 John 1:9.",
+    "steps": [
+      "What does repentance involve?",
+      "Confession and mercy",
+      "Returning with a changed direction"
+    ],
+    "sections": [
+      {
+        "heading": "What does repentance involve?",
+        "paragraphs": [
+          "In biblical teaching, repentance involves turning toward God and away from sin. It is more than feeling embarrassed about being caught, and it cannot be reduced to repeating a particular sentence. The passages collected here connect repentance with honest acknowledgment, seeking mercy and a changed direction. Read each passage within its covenant, narrative or pastoral setting before applying it to a particular situation.",
+          "Acts 3:19 calls hearers to repent and be converted. Read Peter’s wider address to see how that invitation is connected with Jesus and God’s promises. The verse is not a technique for obtaining an unrelated material reward. Its concern is the hearers’ response to God and the forgiveness described in the message."
+        ]
+      },
+      {
+        "heading": "Confession and mercy",
+        "paragraphs": [
+          "Psalm 51 gives language for acknowledging wrongdoing without making excuses. The prayer asks for cleansing and a renewed heart. It does not portray confession as informing God of something hidden from him. Instead, the speaker stops evading responsibility and appeals to divine mercy. Read the requests for renewal alongside the admission of sin, rather than treating either as the whole prayer.",
+          "First John 1:8–10 likewise joins honesty about sin with the promise of forgiveness and cleansing. It belongs within a letter concerned with fellowship, truth and walking in the light. The passage should not become permission to harm someone repeatedly while using a confession formula afterward. Honesty includes recognizing the actual damage and accepting the responsibilities that follow."
+        ]
+      },
+      {
+        "heading": "Returning with a changed direction",
+        "paragraphs": [
+          "Luke 15 describes a son returning to his father and a father receiving him. Read the whole chapter, including the older brother, because Jesus is addressing a dispute about receiving sinners. The story gives a powerful picture of welcome while also exposing resentment. Its details should serve that setting rather than being turned into a separate rule for every family conflict.",
+          "A useful reflection is to name the wrong specifically, ask for forgiveness and identify a concrete next step. That may include making restitution, changing a practice or seeking wise help. Where another person has been harmed, their safety and boundaries matter. The original prayer you offer can ask for humility and perseverance; it should remain distinct from the quoted KJV passages and should never claim that the Bible requires one fixed wording."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "acts 3:19",
+        "href": "/bible/acts/3#v19"
+      },
+      {
+        "label": "psalms 51",
+        "href": "/bible/psalms/51"
+      },
+      {
+        "label": "1-john 1:9",
+        "href": "/bible/1-john/1#v9"
+      },
+      {
+        "label": "luke 15",
+        "href": "/bible/luke/15"
+      }
+    ],
+    "imageWidth": 1200,
+    "imageHeight": 360,
+    "imageLinks": [
+      {
+        "href": "/bible/acts/3#v19",
+        "label": "Acts 3:19"
+      },
+      {
+        "href": "/bible/2-chronicles/7#v14",
+        "label": "2 Chronicles 7:14"
+      },
+      {
+        "href": "/bible/1-john/1#v9",
+        "label": "1 John 1:9"
+      }
+    ]
+  },
+  {
+    "path": "/topics/holy-spirit",
+    "title": "Bible verses about the Holy Spirit: help, fruit and prayer (KJV)",
+    "description": "Read KJV passages about the Holy Spirit, including John 14, Romans 8, Galatians 5 and 1 Corinthians 12, with explanations that keep each passage in context.",
+    "image": "/images/search/topics-holy-spirit.png",
+    "alt": "Reading guide for Reading the verses about the holy spirit: John 14:16, John 14:26, Acts 1:8.",
+    "caption": "Reading guide for Reading the verses about the holy spirit: John 14:16, John 14:26, Acts 1:8.",
+    "steps": [
+      "The Holy Spirit in Jesus’s teaching",
+      "Prayer, weakness and the fruit of the Spirit",
+      "Gifts and life together"
+    ],
+    "sections": [
+      {
+        "heading": "The Holy Spirit in Jesus’s teaching",
+        "paragraphs": [
+          "Bible passages about the Holy Spirit describe God’s work in teaching, helping, renewing and equipping believers. Their settings differ, so a verse about gifts should not be used as though it were a complete explanation of every Christian experience. Begin with a whole paragraph or chapter and notice what the writer is addressing. The KJV sometimes uses Holy Ghost where modern English commonly uses Holy Spirit.",
+          "In John 14, Jesus prepares his disciples for his departure and speaks about the Comforter. Read his promises alongside his teaching about love, obedience and peace. Comforter is part of the passage’s description of help and abiding presence, rather than a promise that the disciples will never encounter trouble. John 14–16 supplies a fuller setting for these sayings."
+        ]
+      },
+      {
+        "heading": "Prayer, weakness and the fruit of the Spirit",
+        "paragraphs": [
+          "Romans 8 connects the Spirit with life in Christ, adoption, hope and help in weakness. Verse 26 speaks specifically about weakness in prayer. It encourages dependence on God rather than demanding that people always find perfect words. Read the surrounding discussion of suffering and hope so that the encouragement is not separated from the difficulties Paul acknowledges.",
+          "Galatians 5 contrasts the works of the flesh with the fruit of the Spirit. The list includes love, joy, peace, longsuffering, gentleness, goodness, faith, meekness and temperance in KJV wording. Paul’s concern includes how believers live with one another. The list should not be used as a superficial test of whether someone appears cheerful during grief or illness."
+        ]
+      },
+      {
+        "heading": "Gifts and life together",
+        "paragraphs": [
+          "First Corinthians 12 addresses different gifts within one body. Paul emphasizes the common source of the gifts and the interdependence of the members. Read this chapter with chapters 13 and 14, where love and the building up of the community shape the discussion. A gift does not justify contempt for someone whose role is different or less visible.",
+          "For study, compare one passage about the Spirit’s help with one about conduct or community. Ask what each passage affirms and what it does not address. Christian traditions differ in their explanations of some gifts and experiences; these reading notes do not settle every denominational question. They provide a way to follow the biblical argument and to pray for wisdom, patience and love in ordinary relationships."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "john 14:26",
+        "href": "/bible/john/14#v26"
+      },
+      {
+        "label": "romans 8:26",
+        "href": "/bible/romans/8#v26"
+      },
+      {
+        "label": "galatians 5:22",
+        "href": "/bible/galatians/5#v22"
+      },
+      {
+        "label": "1-corinthians 12",
+        "href": "/bible/1-corinthians/12"
+      }
+    ],
+    "imageWidth": 1200,
+    "imageHeight": 360,
+    "imageLinks": [
+      {
+        "href": "/bible/john/14#v16",
+        "label": "John 14:16"
+      },
+      {
+        "href": "/bible/john/14#v26",
+        "label": "John 14:26"
+      },
+      {
+        "href": "/bible/acts/1#v8",
+        "label": "Acts 1:8"
+      }
+    ]
+  },
+  {
+    "path": "/songs/english/camel-train",
+    "title": "Camel Train lyrics: “In the evening when the camel train comes in”",
+    "description": "Read Camel Train Christian song lyrics, its repeated wedding chorus and the Genesis 24 background, with a clear distinction between Scripture and song imagery.",
+    "image": "/images/study/camel-train.png",
+    "alt": "Camel Train reading guide: the servant’s journey, Rebekah’s response and the meeting with Isaac in Genesis 24.",
+    "caption": "Genesis 24 supplies the narrative setting; the song develops a Christian interpretation of its wedding imagery.",
+    "steps": [
+      "The servant’s journey",
+      "Rebekah’s response",
+      "Meeting Isaac"
+    ],
+    "sections": [
+      {
+        "heading": "Which Camel Train song is this?",
+        "paragraphs": [
+          "This page contains the English Christian song Camel Train, whose chorus ends with the line used in the page title. The opening verse places the story beside an ancient well and names Eliezer, Isaac and Rebekah. Those details help distinguish it from other songs, travel descriptions or stories that use the same everyday phrase. The complete supplied stanzas and repeated chorus appear above, in the archive’s original order.",
+          "The recording link is the one supplied with this archive entry. It is an external YouTube link, and it is not presented as a recording owned by Prayers With Promises. Different performances may repeat a chorus, change the pace or use an arrangement that differs from the written text. This page does not supply a score, chords, an arrangement credit or an inferred songwriter attribution."
+        ]
+      },
+      {
+        "heading": "The story behind the wedding imagery",
+        "paragraphs": [
+          "Genesis 24 describes Abraham sending his servant to find a wife for Isaac. The servant travels with camels, prays beside a well and meets Rebekah. Her willingness to provide water is part of the encounter. The narrative continues through conversation with her household, her decision to leave and her eventual meeting with Isaac. Reading the whole chapter helps connect the journey, the family relationships and the wedding.",
+          "The song calls the servant Eliezer. Genesis 24 itself describes him by his role without naming him; Genesis 15:2 separately mentions Eliezer of Damascus. Identifying the two is a traditional interpretation, so the song’s name should not be presented as an explicit statement within Genesis 24. Distinguishing the written narrative from later interpretation allows readers to appreciate the song while checking its biblical background carefully."
+        ]
+      },
+      {
+        "heading": "Read the imagery alongside Scripture",
+        "paragraphs": [
+          "The later stanzas interpret the bride and bridegroom through Christian hope and the work of the Holy Spirit. That is the song’s devotional use of the story. It is distinct from a direct quotation of Genesis or a claim that every detail in the chapter has only one symbolic meaning. Revelation 19:7–9 provides a separate New Testament passage using wedding imagery.",
+          "For reflection, read Genesis 24 first and note what the characters actually say and do. Then reread the song and identify where it retells the narrative and where it moves into application. This approach keeps the original Bible account, the archive lyrics and personal reflection clear while giving each a useful place in worship or study."
+        ]
+      }
+    ],
+    "refs": [
+      {
+        "label": "The servant and Rebekah: Genesis 24",
+        "href": "/bible/genesis/24"
+      },
+      {
+        "label": "Eliezer named in Genesis 15:2",
+        "href": "/bible/genesis/15#v2"
+      },
+      {
+        "label": "Wedding imagery in Revelation 19:7–9",
+        "href": "/bible/revelation/19#v7"
+      }
+    ],
+    "imageWidth": 1200,
+    "imageHeight": 360,
+    "imageLinks": [
+      {
+        "label": "The servant and Rebekah: Genesis 24",
+        "href": "/bible/genesis/24"
+      },
+      {
+        "label": "Eliezer named in Genesis 15:2",
+        "href": "/bible/genesis/15#v2"
+      },
+      {
+        "label": "Wedding imagery in Revelation 19:7–9",
+        "href": "/bible/revelation/19#v7"
+      }
+    ]
   }
 ]

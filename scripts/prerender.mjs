@@ -118,7 +118,7 @@ add('/songs/channel','Christian songs from the Prayers With Promises YouTube cha
 add('/songs','Christian songs by language','Choose Malayalam, English or Hindi Christian songs. Browse by title or first line and read song lyrics, verses and choruses freely without login.','',{fullMarkup:renderSongs()})
 for(const x of channelSongs)add('/songs/'+x.slug,x.title+' — Malayalam Christian song',x.summary,p(x.nativeTitle)+h('Watch the lyric video')+p('Load the video player in the interactive page, or watch directly on YouTube. The Scripture reflection below is available in full.')+link(`https://www.youtube.com/watch?v=${x.videoId}`,'Watch '+x.title+' on Prayers With Promises')+h('Read, listen, reflect')+p(x.reflection)+link(`/bible/${x.book}/${x.chapter}`,`Read ${x.book} ${x.chapter}`)+p('This is original companion reflection, not a claim about the songwriter’s intended meaning. Lyrics and recordings remain with their respective rights holders. No recording downloads are provided.')+h('Continue with a prayer')+link('/prayers/'+x.prayerSlug,prayers.find(p=>p.slug===x.prayerSlug).title),{type:'article',fullMarkup:renderChannelCompanion(x.slug),channelVideos:channelLinks.filter(v=>v.href==='/songs/'+x.slug)})
 for(const x of content.songs)add('/songs/'+x.slug,x.title+' — hymn lyrics and story',`Read ${x.title} by ${x.author}, with complete hymn words, the story behind the hymn and a Bible passage.`,p(`${x.author} · ${x.year}`)+x.verses.map(v=>p(v.replaceAll('\n',' '))+(x.refrain?p(x.refrain):'')).join('')+h('The story behind the hymn')+paragraphs(Array.isArray(x.story)?x.story:[x.story])+link(x.scripture.href,x.scripture.ref),{type:'article'})
-const { songLanguages, songPageSize, songHref, catalogHref, songSeoTitle } = await importTs('src/songCatalog.ts')
+const { songLanguages, songPageSize, songHref, catalogHref, songSeoTitle, songTextLabel } = await importTs('src/songCatalog.ts')
 const songCatalog=Object.fromEntries(Object.keys(songLanguages).map(language=>[language,read(`public/song-library/${language}/index.json`).map(x=>read(`public/song-library/${language}/${x.slug}.json`))]))
 for(const [language,records] of Object.entries(songCatalog)) {
  const info=songLanguages[language]
@@ -128,7 +128,7 @@ for(const [language,records] of Object.entries(songCatalog)) {
  }
  for(const [i,song] of records.entries()) {
   const related=items.slice(Math.max(0,i-2),i+4).filter(x=>x.slug!==song.slug).slice(0,4)
-  add(songHref(song),songSeoTitle(song),song.channelOnly?`Watch ${song.title} on Prayers With Promises and explore more ${info.name} Christian songs.`:`Read ${song.title} lyrics in ${info.name}, with available verses and choruses. Free on Prayers With Promises.`,'',{type:'article',fullMarkup:renderArchiveSong(song,related),inLanguage:song.script,channelVideos:song.channelVideos||[]})
+  add(songHref(song),songSeoTitle(song),song.channelOnly?`Watch ${song.title} on Prayers With Promises and explore more ${info.name} Christian songs.`:`Read ${song.title} lyrics in ${songTextLabel(song)}, with available verses and choruses. Free on Prayers With Promises.`,'',{type:'article',fullMarkup:renderArchiveSong(song,related),inLanguage:song.script,channelVideos:song.channelVideos||[]})
  }
 }
 add('/quizzes','Bible quizzes with answers and Scripture references','Free Bible quizzes for adults, families and children, including book-by-book quizzes from our original archive. Play without signup and explore the Bible reference behind every answer.',list([...content.quizzes,...impQ].map(x=>({title:x.title,href:'/quizzes/'+x.slug}))))

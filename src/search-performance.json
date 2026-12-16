@@ -24,7 +24,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/devotions/begin-again",
@@ -56,7 +56,7 @@
     "heading": "Text and language notes",
     "paragraphs": [
       "The supplied opening line of Pawan hai woh prabhu hamara is “पावन है वह प्रभु हमारा”. Use it to check that this is the song you are looking for before reading the remaining verses. The archive preserves its supplied stanza order; a similarly named recording may use a different arrangement.",
-      "The Romanized Hindi section writes the Hindi words using Roman letters. It follows the Hindi text for readers who do not read Devanagari; it is not an English translation. The text has been checked against the cited songbooks."
+      "The Romanized Hindi section writes the Hindi words using Roman letters. It follows the Hindi text for readers who do not read Devanagari; it is not an English translation. See any cited text sources for the scope of source verification."
     ],
     "refs": [
       {
@@ -74,7 +74,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/jhoomte-hai-taare",
@@ -101,7 +101,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/aaradhna-ho-aaradhna",
@@ -128,37 +128,17 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/topics/death",
-    "title": "Bible verses about death (KJV)",
-    "description": "The Bible looks at death honestly and then looks past it. These verses comfort the dying and the grieving with resurrection hope. Read full KJV verses.",
-    "heading": "Reading the verses about death",
-    "paragraphs": [
-      "Scripture speaks about death through lament, hope, resurrection and care for those who grieve. Psalm 23 expresses God’s presence in a dark valley, while John 11 records Jesus weeping and speaking about life. These passages do not require a grieving person to hide sorrow. Read each promise with its audience and setting, and let the words offer companionship rather than a timetable for recovering from loss."
-    ],
-    "refs": [
-      {
-        "href": "/bible/psalms/23#v4",
-        "label": "Psalms 23:4"
-      },
-      {
-        "href": "/bible/john/11#v25",
-        "label": "John 11:25"
-      },
-      {
-        "href": "/bible/1-corinthians/15#v54",
-        "label": "1 Corinthians 15:54"
-      },
-      {
-        "href": "/topics",
-        "label": "Explore related Bible topics"
-      }
-    ],
-    "image": "/images/search/topics-death.png",
-    "alt": "Reading guide for Reading the verses about death: Psalms 23:4, John 11:25, 1 Corinthians 15:54.",
-    "sourceNote": "Original reading guidance by Prayers With Promises. Read alongside the linked Bible passages."
+    "title": "Bible verses about death, grief and resurrection (KJV)",
+    "description": "Read KJV Bible verses about death and grief, with context from Psalm 23, John 11 and 1 Corinthians 15, plus passages for comforting someone who mourns.",
+    "heading": "Continue your reading",
+    "paragraphs": [],
+    "refs": [],
+    "image": "",
+    "alt": ""
   },
   {
     "path": "/songs/hindi/aanand-aanand-aanand-hai",
@@ -185,7 +165,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/malayalam/nee-ente-sankethavum",
@@ -213,89 +193,37 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/topics/holy-spirit",
-    "title": "Bible verses about the holy spirit (KJV)",
-    "description": "The Holy Spirit is the presence of God with his people: teacher, comforter and power for witness. These verses introduce his work. Read full KJV verses.",
-    "heading": "Reading the verses about the holy spirit",
-    "paragraphs": [
-      "The passages describe the Spirit’s work in teaching, witness, prayer, holiness and the life of the church. John 14–16 belongs to Jesus’s farewell conversation with his disciples; Acts records the church’s public witness; Galatians 5 concerns the fruit of a Spirit-led life. Keeping those settings in view helps readers distinguish the Spirit’s work from a search for impressive experiences alone."
-    ],
-    "refs": [
-      {
-        "href": "/bible/john/14#v16",
-        "label": "John 14:16"
-      },
-      {
-        "href": "/bible/john/14#v26",
-        "label": "John 14:26"
-      },
-      {
-        "href": "/bible/acts/1#v8",
-        "label": "Acts 1:8"
-      },
-      {
-        "href": "/topics",
-        "label": "Explore related Bible topics"
-      }
-    ],
-    "image": "/images/search/topics-holy-spirit.png",
-    "alt": "Reading guide for Reading the verses about the holy spirit: John 14:16, John 14:26, Acts 1:8.",
-    "sourceNote": "Original reading guidance by Prayers With Promises. Read alongside the linked Bible passages."
+    "title": "Bible verses about the Holy Spirit: help, fruit and prayer (KJV)",
+    "description": "Read KJV passages about the Holy Spirit, including John 14, Romans 8, Galatians 5 and 1 Corinthians 12, with explanations that keep each passage in context.",
+    "heading": "Continue your reading",
+    "paragraphs": [],
+    "refs": [],
+    "image": "",
+    "alt": ""
   },
   {
     "path": "/dictionary/sea%2C%20the%20molten",
-    "title": "Molten sea in Solomon’s temple",
-    "description": "The molten sea was the large cast-metal basin made for Solomon’s temple. Molten describes how the bronze was cast, not a sea of lava. Its size.",
-    "heading": "Read in context: molten sea in Solomon’s temple",
-    "paragraphs": [
-      "The molten sea was the large cast-metal basin made for Solomon’s temple. Molten describes how the bronze was cast, not a sea of lava. Its size, supporting oxen and relationship to priestly washing distinguish it from the smaller movable basins."
-    ],
-    "refs": [
-      {
-        "href": "/bible/1-kings/7#v23",
-        "label": "1 Kings 7:23"
-      },
-      {
-        "href": "/bible/2-chronicles/4#v6",
-        "label": "2 Chronicles 4:6"
-      },
-      {
-        "href": "/dictionary",
-        "label": "Browse Easton’s Bible Dictionary"
-      }
-    ],
-    "image": "/images/search/dictionary-sea-the-molten.png",
-    "alt": "Reading guide for Read in context: molten sea in Solomon’s temple: 1 Kings 7:23, 2 Chronicles 4:6, Browse Easton’s Bible Dictionary.",
-    "sourceNote": "Original explanatory note. The historical Easton entry above is preserved; disputed identifications are not presented as settled facts."
+    "title": "Molten sea in the Bible: Solomon’s bronze basin",
+    "description": "What was the molten sea? Read about Solomon’s bronze basin, its twelve oxen, priestly washing and the temple passages in 1 Kings 7 and 2 Chronicles 4.",
+    "heading": "Continue your reading",
+    "paragraphs": [],
+    "refs": [],
+    "image": "",
+    "alt": ""
   },
   {
     "path": "/songs/english/camel-train",
-    "title": "Camel Train — English lyrics",
-    "description": "Read Camel Train lyrics in English. Available verses and choruses in their source order.",
-    "heading": "Text and language notes",
-    "paragraphs": [
-      "The supplied opening line of Camel Train is “’Twas a day in early springtime,”. Use it to check that this is the song you are looking for before reading the remaining verses. The archive preserves its supplied stanza order; a similarly named recording may use a different arrangement."
-    ],
-    "refs": [
-      {
-        "href": "/songs/english",
-        "label": "Browse English Christian songs"
-      },
-      {
-        "href": "/topics/worship",
-        "label": "Bible passages about worship"
-      },
-      {
-        "href": "/topics/thankfulness",
-        "label": "Bible passages about thanksgiving"
-      }
-    ],
+    "title": "Camel Train lyrics: “In the evening when the camel train comes in”",
+    "description": "Read Camel Train Christian song lyrics, its repeated wedding chorus and the Genesis 24 background, with a clear distinction between Scripture and song imagery.",
+    "heading": "Continue your reading",
+    "paragraphs": [],
+    "refs": [],
     "image": "",
-    "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "alt": ""
   },
   {
     "path": "/dictionary/ferry%20boat",
@@ -344,7 +272,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/topics/patience",
@@ -390,7 +318,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/song-c61f90c43cd8",
@@ -417,7 +345,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/dictionary/maccabees",
@@ -476,7 +404,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/aanand-hai-param-aanand-hai",
@@ -503,7 +431,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/e0-a4-ae-e0-a5-88-e0-a4-aa-e0-a5-82-e0-a4-9a-e0-a4-be-e0-a4-aa-e0-a5-8d-e0-a4-b0-e0-a4-ad",
@@ -530,7 +458,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/yeshu-masih-deta-khushi",
@@ -557,7 +485,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/prayers/prayer-for-guidance",
@@ -639,33 +567,13 @@
   },
   {
     "path": "/topics/repentance",
-    "title": "Bible verses about repentance (KJV)",
-    "description": "Repentance is a change of mind that turns the feet. The Bible presents it not as punishment but as the door home. Read full KJV verses with context and.",
-    "heading": "Reading the verses about repentance",
-    "paragraphs": [
-      "Repentance involves turning toward God rather than merely feeling embarrassed or afraid of consequences. The prophets call for a return expressed in changed ways, and the New Testament connects repentance with forgiveness and new life. Read calls to repent together with the invitations to mercy; this is not permission to manipulate another person through shame or threats."
-    ],
-    "refs": [
-      {
-        "href": "/bible/acts/3#v19",
-        "label": "Acts 3:19"
-      },
-      {
-        "href": "/bible/2-chronicles/7#v14",
-        "label": "2 Chronicles 7:14"
-      },
-      {
-        "href": "/bible/1-john/1#v9",
-        "label": "1 John 1:9"
-      },
-      {
-        "href": "/topics",
-        "label": "Explore related Bible topics"
-      }
-    ],
-    "image": "/images/search/topics-repentance.png",
-    "alt": "Reading guide for Reading the verses about repentance: Acts 3:19, 2 Chronicles 7:14, 1 John 1:9.",
-    "sourceNote": "Original reading guidance by Prayers With Promises. Read alongside the linked Bible passages."
+    "title": "Bible verses about repentance and turning to God (KJV)",
+    "description": "Read KJV scriptures about repentance, confession and returning to God, with context from Psalm 51, Luke 15, Acts 3 and 1 John 1.",
+    "heading": "Continue your reading",
+    "paragraphs": [],
+    "refs": [],
+    "image": "",
+    "alt": ""
   },
   {
     "path": "/dictionary/expiation",
@@ -804,7 +712,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/song-6a466506e890",
@@ -831,33 +739,17 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/dictionary/hebrew%20language",
-    "title": "What is Hebrew? Biblical language and Scripture",
-    "description": "Hebrew is a Semitic language and the principal language of the Old Testament, alongside its Aramaic portions. It is distinct from a translation such as.",
-    "heading": "Read in context: what is Hebrew? Biblical language and Scripture",
-    "paragraphs": [
-      "Hebrew is a Semitic language and the principal language of the Old Testament, alongside its Aramaic portions. It is distinct from a translation such as the King James Version. Ancient Hebrew, later written traditions and modern spoken Hebrew belong to a continuing but historically changing language."
-    ],
-    "refs": [
-      {
-        "href": "/bible/nehemiah/8#v8",
-        "label": "Nehemiah 8:8"
-      },
-      {
-        "href": "/bible/acts/21#v40",
-        "label": "Acts 21:40"
-      },
-      {
-        "href": "/dictionary",
-        "label": "Browse Easton’s Bible Dictionary"
-      }
-    ],
-    "image": "/images/search/dictionary-hebrew-language.png",
-    "alt": "Reading guide for Read in context: what is Hebrew? Biblical language and Scripture: Nehemiah 8:8, Acts 21:40, Browse Easton’s Bible Dictionary.",
-    "sourceNote": "Original explanatory note. The historical Easton entry above is preserved; disputed identifications are not presented as settled facts."
+    "title": "Hebrew language in the Bible: Hebrew, Aramaic and the KJV",
+    "description": "What is Hebrew? Understand biblical Hebrew, its relationship to Aramaic, and the difference between the original languages and an English Bible translation.",
+    "heading": "Continue your reading",
+    "paragraphs": [],
+    "refs": [],
+    "image": "",
+    "alt": ""
   },
   {
     "path": "/dictionary/pulse",
@@ -989,7 +881,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/aasmaan-bayan-karte",
@@ -1016,7 +908,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/mera-yeshu-masih-hai-gadariya",
@@ -1043,7 +935,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/dictionary/saffron",
@@ -1144,7 +1036,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/malayalam/daivathin-puthranam-yeshu",
@@ -1171,7 +1063,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/dictionary/mattock",
@@ -1224,7 +1116,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/bible/mark/5",
@@ -1303,7 +1195,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/plans/gospels-40",
@@ -1515,7 +1407,8 @@
     "description": "Chilion was one of Naomi and Elimelech’s sons and Orpah’s husband. His death forms part of the family’s bereavement in Moab. The narrative supplies these.",
     "heading": "Read in context: chilion in the book of Ruth",
     "paragraphs": [
-      "Chilion was one of Naomi and Elimelech’s sons and Orpah’s husband. His death forms part of the family’s bereavement in Moab. The narrative supplies these relationships; historical interpretations of his name’s meaning are distinct from a description of his character or the cause of his death."
+      "Chilion was one of Naomi and Elimelech’s sons and Orpah’s husband. His death forms part of the family’s bereavement in Moab. The narrative supplies these relationships; historical interpretations of his name’s meaning are distinct from a description of his character or the cause of his death.",
+      "For help pronouncing Chilion, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
     ],
     "refs": [
       {
@@ -1529,6 +1422,10 @@
       {
         "href": "/dictionary",
         "label": "Browse Easton’s Bible Dictionary"
+      },
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h3630/nasb95/wlc/0-3/",
+        "label": "Chilion: Hebrew pronunciation and word entry (external)"
       }
     ],
     "image": "/images/search/dictionary-chilion.png",
@@ -1794,7 +1691,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/e0-a4-aa-e0-a5-8d-e0-a4-b0-e0-a4-ad-e0-a5-81-e0-a4-af-e0-a5-80-e0-a4-b6-e0-a5-81-e0-a4-aa",
@@ -1821,7 +1718,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/mariyam-ka-dulara",
@@ -1848,7 +1745,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/about",
@@ -1924,7 +1821,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/tera-pyar-hai-mahan",
@@ -1951,7 +1848,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/malayalam/vandanam-yeshu-para",
@@ -1978,7 +1875,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/devotions",
@@ -2047,7 +1944,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/bible/leviticus/14",
@@ -2136,7 +2033,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/e0-a4-95-e0-a5-8d-e0-a4-af-e0-a4-be-e0-a4-a6-e0-a5-87-e0-a4-b8-e0-a4-95-e0-a4-a4-e0-a4-be",
@@ -2163,7 +2060,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/e0-a4-b0-e0-a5-82-e0-a4-b9-e0-a5-8d-e0-a4-8f-e0-a4-96-e0-a5-81-e0-a4-a6-e0-a4-95-e0-a4-aa",
@@ -2190,7 +2087,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/hindi/hazaaron-zubaane-gayein",
@@ -2217,7 +2114,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/topics/salvation",
@@ -2376,7 +2273,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/songs/malayalam/kodumkaattadichu-ala-uyarum",
@@ -2403,7 +2300,7 @@
     ],
     "image": "",
     "alt": "",
-    "sourceNote": "Lyrics and existing credits are unchanged. No writer, translation or recording attribution has been invented."
+    "sourceNote": "Source wording is retained with encoding recovery and reviewed text repairs where needed. Writer and recording credits are not inferred when absent."
   },
   {
     "path": "/topics/love",
@@ -3908,7 +3805,8 @@
     "description": "A terebinth is a tree associated with the lands of the Bible. English tree names in older translations and dictionaries do not always correspond exactly.",
     "heading": "Read in context: terebinth and tree names in Bible translations",
     "paragraphs": [
-      "A terebinth is a tree associated with the lands of the Bible. English tree names in older translations and dictionaries do not always correspond exactly to modern botanical labels. Compare the wording of a particular passage before assuming every KJV reference to an oak identifies the same species."
+      "A terebinth is a tree associated with the lands of the Bible. English tree names in older translations and dictionaries do not always correspond exactly to modern botanical labels. Compare the wording of a particular passage before assuming every KJV reference to an oak identifies the same species.",
+      "For help pronouncing Terebinth, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
     ],
     "refs": [
       {
@@ -3918,6 +3816,10 @@
       {
         "href": "/dictionary",
         "label": "Browse Easton’s Bible Dictionary"
+      },
+      {
+        "href": "https://www.collinsdictionary.com/us/dictionary/english/terebinth",
+        "label": "Terebinth: English dictionary pronunciation (external)"
       }
     ],
     "image": "/images/search/dictionary-terebinth.png",
@@ -4254,7 +4156,8 @@
     "description": "Hinnom names a valley associated with Jerusalem. Biblical accounts connect parts of its history with condemned worship and judgment. Its geographical.",
     "heading": "Read in context: the valley of Hinnom",
     "paragraphs": [
-      "Hinnom names a valley associated with Jerusalem. Biblical accounts connect parts of its history with condemned worship and judgment. Its geographical identity should be distinguished from the later theological use of Gehenna, although the names and their history are related."
+      "Hinnom names a valley associated with Jerusalem. Biblical accounts connect parts of its history with condemned worship and judgment. Its geographical identity should be distinguished from the later theological use of Gehenna, although the names and their history are related.",
+      "For help pronouncing Hinnom, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
     ],
     "refs": [
       {
@@ -4268,6 +4171,10 @@
       {
         "href": "/dictionary",
         "label": "Browse Easton’s Bible Dictionary"
+      },
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h2011/lxx/wlc/0-1/",
+        "label": "Hinnom: Hebrew pronunciation and word entry (external)"
       }
     ],
     "image": "/images/search/dictionary-hinnom.png",
@@ -4823,5 +4730,277 @@
     "image": "/images/search/dictionary-gerizim.png",
     "alt": "Reading guide for Read in context: mount Gerizim in Scripture: Deuteronomy 11:29, John 4:20, Browse Easton’s Bible Dictionary.",
     "sourceNote": "Original explanatory note. The historical Easton entry above is preserved; disputed identifications are not presented as settled facts."
+  },
+  {
+    "path": "/dictionary/laish",
+    "title": "Laish — Bible dictionary",
+    "description": "A lion. (1.) A city of the Sidonians, in the extreme north of Palestine (Judg. 18:7, 14); called also Leshem (Josh. 19:47) and Dan (Judg. 18:7, 29; Jer. 8:",
+    "heading": "Pronunciation reference for Laish",
+    "paragraphs": [
+      "For help pronouncing Laish, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h3919/rvr60/wlc",
+        "label": "Laish: Hebrew pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/lapidoth",
+    "title": "Lapidoth — Bible dictionary",
+    "description": "Torches. Deborah is called “the wife of Lapidoth” (Judg. 4:4). Some have rendered the expression “a woman of a fiery spirit,” under the supposition that La",
+    "heading": "Pronunciation reference for Lapidoth",
+    "paragraphs": [
+      "For help pronouncing Lapidoth, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h3941/esv/wlc/0-3/",
+        "label": "Lapidoth: Hebrew pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/ossifrage",
+    "title": "Ossifrage — Bible dictionary",
+    "description": "Heb. peres = to “break” or “crush”, the lammer-geier, or bearded vulture, the largest of the whole vulture tribe. It was an unclean bird (Lev. 11:13; Deut.",
+    "heading": "Pronunciation reference for Ossifrage",
+    "paragraphs": [
+      "For help pronouncing Ossifrage, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.collinsdictionary.com/us/dictionary/english/ossifrage",
+        "label": "Ossifrage: English dictionary pronunciation (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/hophni",
+    "title": "Hophni — Bible dictionary",
+    "description": "Pugilist or client, one of the two sons of Eli, the high priest (1 Sam. 1:3; 2:34), who, because he was “very old,” resigned to them the active duties of h",
+    "heading": "Pronunciation reference for Hophni",
+    "paragraphs": [
+      "For help pronouncing Hophni, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h2652/nasb95/wlc/",
+        "label": "Hophni: Hebrew pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/sirion",
+    "title": "Sirion — Bible dictionary",
+    "description": "A breastplate, the Sidonian name of Hermon (q.v.), Deut. 3:9; Ps. 29:6.",
+    "heading": "Pronunciation reference for Sirion",
+    "paragraphs": [
+      "For help pronouncing Sirion, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h8303/bbe/wlc/",
+        "label": "Sirion: Hebrew pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/ibzan",
+    "title": "Ibzan — Bible dictionary",
+    "description": "Illustrious, the tenth judge of Israel (Judg. 12:8-10). He ruled seven years.",
+    "heading": "Pronunciation reference for Ibzan",
+    "paragraphs": [
+      "For help pronouncing Ibzan, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h78/nasb95/wlc/0-2/",
+        "label": "Ibzan: Hebrew pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/heshbon",
+    "title": "Heshbon — Bible dictionary",
+    "description": "Intelligence, a city ruled over by Sihon, king of the Amorites (Josh. 3:10; 13:17). It was taken by Moses (Num. 21:23-26), and became afterwards a Levitica",
+    "heading": "Pronunciation reference for Heshbon",
+    "paragraphs": [
+      "For help pronouncing Heshbon, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h2809/bbe/wlc/",
+        "label": "Heshbon: Hebrew pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/rechab",
+    "title": "Rechab — Bible dictionary",
+    "description": "Horseman, or chariot. (1.) One of Ishbosheth’s “captains of bands” or leaders of predatory troops (2 Sam. 4:2). (2.) The father of Jehonadab, who was the f",
+    "heading": "Pronunciation reference for Rechab",
+    "paragraphs": [
+      "For help pronouncing Rechab, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h7394/esv/wlc/0-3/",
+        "label": "Rechab: Hebrew pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/mattan",
+    "title": "Mattan — Bible dictionary",
+    "description": "Gift. (1.) A priest of Baal, slain before his altar during the reformation under Jehoiada (2 Kings 11:18). (2.) The son of Eleazar, and father of Jacob, wh",
+    "heading": "Pronunciation reference for Mattan",
+    "paragraphs": [
+      "For help pronouncing Mattan, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h4977/rsv/wlc/0-1",
+        "label": "Mattan: Hebrew pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/goel",
+    "title": "Goel — Bible dictionary",
+    "description": "In Hebrew the participle of the verb gaal, “to redeem.” It is rendered in the Authorized Version “kinsman,” Num. 5:8; Ruth 3:12; 4:1,6,8; “redeemer,” Job 1",
+    "heading": "Pronunciation reference for Goel",
+    "paragraphs": [
+      "For help pronouncing Goel, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://search.biblegateway.com/resources/encyclopedia-of-the-bible/Goel",
+        "label": "Goel: pronunciation and encyclopedia entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/rabshakeh",
+    "title": "Rabshakeh — Bible dictionary",
+    "description": "Chief of the princes, the name given to the chief cup-bearer or the vizier of the Assyrian court; one of Sennacherib’s messengers to Hezekiah. See the spee",
+    "heading": "Pronunciation reference for Rabshakeh",
+    "paragraphs": [
+      "For help pronouncing Rabshakeh, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h7262/nasb20/wlc/0-1/",
+        "label": "Rabshakeh: Hebrew pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/niger",
+    "title": "Niger — Bible dictionary",
+    "description": "Black, a surname of Simeon (Acts 13:1). He was probably so called from his dark complexion.",
+    "heading": "Pronunciation reference for Niger",
+    "paragraphs": [
+      "For help pronouncing Niger, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/g3526/nasb20/tr/0-1",
+        "label": "Niger in Acts: Greek pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/ahaz",
+    "title": "Ahaz — Bible dictionary",
+    "description": "Possessor. (1.) A grandson of Jonathan (1 Chr. 8:35; 9:42). (2.) The son and successor of Jotham, king of Judah (2 Kings 16; Isa. 7-9; 2 Chr. 28). He gave ",
+    "heading": "Pronunciation reference for Ahaz",
+    "paragraphs": [
+      "For help pronouncing Ahaz, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h271/nasb95/wlc/0-7/",
+        "label": "Ahaz: Hebrew pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/libnah",
+    "title": "Libnah — Bible dictionary",
+    "description": "Transparency; whiteness. (1.) One of the stations of the Israelites in the wilderness (Num. 33:20, 21). (2.) One of the royal cities of the Canaanites take",
+    "heading": "Pronunciation reference for Libnah",
+    "paragraphs": [
+      "For help pronouncing Libnah, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h3841/wlc/wlc/0-1/",
+        "label": "Libnah: Hebrew pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/joktan",
+    "title": "Joktan — Bible dictionary",
+    "description": "Little, the second of the two sons of Eber (Gen. 10:25; 1 Chr. 1:19). There is an Arab tradition that Joktan (Arab. Kahtan) was the progenitor of all the p",
+    "heading": "Pronunciation reference for Joktan",
+    "paragraphs": [
+      "For help pronouncing Joktan, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h3355/lxx/wlc/",
+        "label": "Joktan: Hebrew pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
+  },
+  {
+    "path": "/dictionary/gibeah",
+    "title": "Gibeah — Bible dictionary",
+    "description": "A hill or hill-town, “of Benjamin” (1 Sam. 13:15), better known as “Gibeah of Saul” (11:4; Isa. 10:29). It was here that the terrible outrage was committed",
+    "heading": "Pronunciation reference for Gibeah",
+    "paragraphs": [
+      "For help pronouncing Gibeah, use the linked pronunciation reference. Hebrew and Greek word guides describe their own reading conventions; English pronunciations can vary. The reference opens on an external website."
+    ],
+    "refs": [
+      {
+        "href": "https://www.blueletterbible.org/lexicon/h1390/vul/wlc/",
+        "label": "Gibeah: Hebrew pronunciation and word entry (external)"
+      }
+    ],
+    "image": "",
+    "alt": ""
   }
 ]

@@ -2,6 +2,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import ts from 'typescript'
+import { cleanLyricLine } from './song-text.mjs'
 const importTs=async (path,site=false)=>{let code=readFileSync(path,'utf8').replace(/import migratedSongsData from ['"]\.\/migrated-songs\.json['"];?/, 'const migratedSongsData = [];');if(site)code=code.replace(/import site from ['"]\.\/site\.json['"];?/,`const site = ${readFileSync('src/site.json','utf8')};`);return import('data:text/javascript;base64,'+Buffer.from(ts.transpileModule(code,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2022}}).outputText).toString('base64'))}
 const core=(await importTs('src/content.ts',true)).songs
 const sourceSongs=(await importTs('.import/quiz-master-src/src/data/songs.ts')).songs
@@ -18,7 +19,7 @@ for(const [language,files] of Object.entries(groups)){
   const t=row.translations||{}
   if(language==='malayalam' && /hindi|english/i.test(t.malayalam?.lang||'')){audit.skipped.push({...source,reason:'Language label does not match Malayalam collection'});continue}
   const primary=language==='malayalam'?(t.malayalam_unicode||t.malayalam):t[language]
-  const verses=(primary?.lyrics||[]).map(v=>({label:clean(v.verse),lines:(v.lines||[]).flatMap(l=>String(l).split('\n')).map(clean).filter(Boolean)})).filter(v=>v.lines.length)
+  const verses=(primary?.lyrics||[]).map(v=>({label:clean(v.verse),lines:(v.lines||[]).flatMap(l=>String(l).split('\n')).map(clean).map(cleanLyricLine).filter(Boolean)})).filter(v=>v.lines.length)
   const lines=verses.flatMap(v=>v.lines)
   if(!clean(row.title)||new Set(lines).size<4||lines.join(' ').length<100){audit.skipped.push({...source,reason:'Incomplete lyric text; needs editorial review'});continue}
   const title=clean(row.title).replace(/\s*&\s*$/,'').trim()
@@ -38,7 +39,7 @@ for(const [language,files] of Object.entries(groups)){
   try{const u=new URL(row.videoUrl);if(['youtube.com','www.youtube.com','youtu.be'].includes(u.hostname)){const id=u.hostname==='youtu.be'?u.pathname.slice(1):u.pathname.startsWith('/embed/')?u.pathname.split('/')[2]:u.searchParams.get('v');if(/^[\w-]{11}$/.test(id||''))videoUrl='https://www.youtube.com/watch?v='+id}}catch{}
   // Secondary fields contain mismatched translations. Import primary text only.
   const record={slug,title,language,script:language==='malayalam'?(/[\u0D00-\u0D7F]/.test(lines.join(' '))?'ml':'ml-Latn'):language==='hindi'?(/[\u0900-\u097F]/.test(lines.join(' '))?'hi':'hi-Latn'):'en',category:clean(row.category),verses,videoUrl,firstLine:lines[0]}
-  if(language==='malayalam'&&t.malayalam_unicode&&t.malayalam){record.romanized=(t.malayalam.lyrics||[]).map(v=>({label:clean(v.verse),lines:(v.lines||[]).flatMap(l=>String(l).split('\n')).map(clean).filter(Boolean)})).filter(v=>v.lines.length)}
+  if(language==='malayalam'&&t.malayalam_unicode&&t.malayalam){record.romanized=(t.malayalam.lyrics||[]).map(v=>({label:clean(v.verse),lines:(v.lines||[]).flatMap(l=>String(l).split('\n')).map(clean).map(cleanLyricLine).filter(Boolean)})).filter(v=>v.lines.length)}
   records.push(record);audit.imported.push({...source,href})
  }
  records.sort((a,b)=>a.title.localeCompare(b.title,'en'))

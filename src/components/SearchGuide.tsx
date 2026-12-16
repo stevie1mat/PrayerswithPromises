@@ -1,3 +1,4 @@
+import { LinkedReadingDiagram } from './LinkedReadingDiagram'
 import guides from '../search-guides.json'
 import { Link } from '../lib/router'
 
@@ -8,7 +9,7 @@ export function SearchGuide({ path }: { path: string }) {
     <section aria-label="Bible study guide" className="mt-10 border-t border-line pt-8">
       <h2 className="font-display text-[26px] font-medium tracking-[-0.02em] text-ink">{guide.title}</h2>
       <figure className="my-6">
-        <img src={guide.image} alt={guide.alt} width={1000} height={420} loading="lazy" decoding="async" className="h-auto w-full rounded-[16px]" />
+        {guide.imageLinks ? <LinkedReadingDiagram image={guide.image} alt={guide.alt} refs={guide.imageLinks} /> : <img src={guide.image} alt={guide.alt} width={guide.imageWidth || 1000} height={guide.imageHeight || 420} loading="lazy" decoding="async" className="h-auto w-full rounded-[16px]" />}
         <figcaption className="mt-2 text-[13px] leading-relaxed text-muted">{guide.caption}</figcaption>
       </figure>
       <div className="prose-page text-[16.5px] leading-[1.85] text-body">

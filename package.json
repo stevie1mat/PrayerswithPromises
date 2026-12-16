@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "deploy": "npm run build && wrangler deploy --config dist/prayers_with_promises/wrangler.json",
     "typecheck": "tsc --noEmit",
-    "check:content": "node scripts/check-content.mjs && node scripts/check-topics.mjs && node scripts/check-search-guides.mjs && node scripts/check-import.mjs && python3 scripts/check-songs.py && node scripts/check-prayers.mjs && node scripts/check-search-performance.mjs && node scripts/check-reader-links.mjs && node scripts/check-song-corrections.mjs",
+    "check:content": "node scripts/check-content.mjs && node scripts/check-topics.mjs && node scripts/check-search-guides.mjs && node scripts/check-import.mjs && python3 scripts/check-songs.py && node scripts/check-prayers.mjs && node scripts/check-search-performance.mjs && node scripts/check-reader-links.mjs && node scripts/check-song-corrections.mjs && npm run check:lyrics && npm run check:diagrams",
     "check:import": "node scripts/check-import.mjs",
     "import:quiz-master": "node scripts/import-quizmaster.mjs",
     "build:promises": "node scripts/build-promises.mjs",
@@ -26,7 +26,9 @@
     "check:email": "node scripts/check-email-delivery.mjs",
     "check:prayers": "node scripts/check-prayers.mjs && node scripts/check-prayer-requests.mjs",
     "check:search-performance": "node scripts/check-search-performance.mjs",
-    "check:reader-links": "node scripts/check-reader-links.mjs"
+    "check:reader-links": "node scripts/check-reader-links.mjs",
+    "check:lyrics": "node scripts/audit-song-text.mjs --check && node scripts/check-song-readability.mjs",
+    "check:diagrams": "node scripts/check-linked-reading-diagrams.mjs"
   },
   "dependencies": {
     "hono": "^4.13.0",

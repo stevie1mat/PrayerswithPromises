@@ -7,12 +7,18 @@ export const songLanguages = {
 export type SongLanguage = keyof typeof songLanguages
 export const songPageSize = 48
 export function isSongLanguage(value: string): value is SongLanguage { return value in songLanguages }
-export type ArchiveSong = { slug: string; title: string; language: SongLanguage; script: string; category: string; lyricSources?: {label: string; url: string}[]; firstLine: string; channelOnly?: boolean; hasChannelVideo?: boolean; channelVideos?: ChannelSongVideo[]; related?: ArchiveSongMeta[]; romanized?: {label: string; lines: string[]}[]; verses: {label: string; lines: string[]}[]; videoUrl: string }
+export type ArchiveSong = { slug: string; title: string; language: SongLanguage; script: string; category: string; lyricSources?: {label: string; url: string}[]; readingNote?: {heading: string; paragraphs: string[]}; resources?: {label: string; url: string; note: string}[]; firstLine: string; channelOnly?: boolean; hasChannelVideo?: boolean; channelVideos?: ChannelSongVideo[]; related?: ArchiveSongMeta[]; romanized?: {label: string; lines: string[]}[]; verses: {label: string; lines: string[]; script?: string}[]; videoUrl: string }
 export type ArchiveSongMeta = Omit<ArchiveSong,'verses'|'romanized'|'videoUrl'|'related'|'channelVideos'>
 export const songHref = (song: Pick<ArchiveSong,'language'|'slug'>) => `/songs/${song.language}/${song.slug}`
 export const catalogHref = (language: SongLanguage, page = 1) => `/songs/${language}${page > 1 ? `/page/${page}` : ''}`
 
+export function songTextLabel(song: { language: SongLanguage; script?: string }) {
+  if(song.script==='en')return 'English'
+  if(song.script==='und-Beng')return 'Bengali-script'
+  return songLanguages[song.language].name
+}
+
 // Keep complete song names; omit the brand suffix on individual song metadata.
-export function songSeoTitle(song: Pick<ArchiveSong, 'title' | 'language' | 'channelOnly'>) {
-  return `${song.title} — ${songLanguages[song.language].name} ${song.channelOnly ? 'song video' : 'lyrics'}`
+export function songSeoTitle(song: Pick<ArchiveSong, 'title' | 'language' | 'channelOnly'> & {script?: string}) {
+  return `${song.title} — ${songTextLabel(song)} ${song.channelOnly ? 'song video' : 'lyrics'}`
 }

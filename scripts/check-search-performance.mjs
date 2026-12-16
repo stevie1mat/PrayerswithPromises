@@ -34,6 +34,11 @@ for (const item of data) {
     assert(html.includes(`alt="${escape(item.alt)}"`), `${item.path}: image alt`)
   }
   for (const ref of item.refs) {
+    if(ref.href.startsWith('https://')) {
+      assert(['www.blueletterbible.org','www.collinsdictionary.com','1828.mshaffer.com','search.biblegateway.com'].includes(new URL(ref.href).hostname))
+      assert(html.includes(escape(ref.href)),`${item.path}: external reference missing`)
+      continue
+    }
     const [path, hash] = ref.href.split('#')
     assert(manifest[path], `${item.path}: broken resource ${ref.href}`)
     assert(html.includes(`href="${escape(readerHref(ref.href))}"`), `${item.path}: missing resource`)
