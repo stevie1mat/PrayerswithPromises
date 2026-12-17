@@ -39,12 +39,12 @@ app.use('*', async (c, next) => {
   if (import.meta.env.PROD && c.res.headers.get('content-type')?.includes('text/html')) {
     c.header('Content-Security-Policy', [
       "default-src 'self'",
-      "script-src 'self'",
+      "script-src 'self' https://www.googletagmanager.com",
       "style-src 'self' 'unsafe-inline'", // Existing React and map layout styles.
       "img-src 'self' data: blob: https://i.ytimg.com https://lh3.googleusercontent.com",
       "font-src 'self'",
-      "connect-src 'self'",
-      'frame-src https://www.youtube-nocookie.com',
+      "connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com",
+      'frame-src https://www.youtube-nocookie.com https://www.googletagmanager.com',
       "object-src 'none'",
       "base-uri 'self'",
       "form-action 'none'",
